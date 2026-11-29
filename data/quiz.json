@@ -1,170 +1,185 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the phrase \"clawing back\" mean?",
+   "question": "In the summary, what does the word \"rebounded\" mean?",
    "options": [
-    "recovering after a loss",
-    "digging deeper into the ground",
-    "cutting costs sharply",
-    "increasing very quickly"
+    "It stayed the same",
+    "It went down sharply",
+    "It rose again after falling",
+    "It was unchanged for a long time"
    ],
-   "answer": 0,
-   "explain_en": "\"Clawing back\" means the index recovered after falling earlier.",
-   "explain_zh": "「clawing back」指的是指數在先前下跌後恢復。",
-   "news_title_en": "Taiex ends up 156 points, holds above 39,000 as TSMC rebounds",
-   "id": "2026-11-28-00"
+   "answer": 2,
+   "explain_en": "Here \"rebounded\" means the index rose again after a previous decline.",
+   "explain_zh": "在文中「rebounded」指的是指數在下跌之後再次上升。",
+   "news_title_en": "Taiex rebounds 156 points to 39,308 for a 9% weekly surge",
+   "id": "2026-11-29-00"
   },
   {
    "type": "comprehension",
-   "question": "What was the closing level of the Taiex on Friday?",
+   "question": "How much did the Taiex index increase over the week according to the summary?",
    "options": [
-    "39,308.08",
-    "39,000",
-    "39,500",
-    "38,900"
+    "3,274 points",
+    "156 points",
+    "0.40 percent",
+    "9.09 percent"
    ],
    "answer": 0,
-   "explain_en": "The summary states the Taiex closed at 39,308.08 points.",
-   "explain_zh": "摘要中說台股收盤在 39,308.08 點。",
-   "news_title_en": "Taiex ends up 156 points, holds above 39,000 as TSMC rebounds",
-   "id": "2026-11-28-01"
+   "explain_en": "The summary states the index rebounded 3,274 points, or 9.09%, over the week.",
+   "explain_zh": "摘要說明指數在一週內上漲了 3,274 點（或 9.09%）。",
+   "news_title_en": "Taiex rebounds 156 points to 39,308 for a 9% weekly surge",
+   "id": "2026-11-29-01"
   },
   {
    "type": "vocab",
-   "question": "In the text, what does the word \"curbs\" mean?",
+   "question": "In the text, what does the word \"shipment\" mean?",
    "options": [
-    "Restrictions",
-    "Advertisements",
-    "Speed limits",
-    "Rewards"
-   ],
-   "answer": 0,
-   "explain_en": "\"Curbs\" refers to limits or restrictions that are being tightened.",
-   "explain_zh": "「curbs」在此指的是限制或約束，意即加緊的限制措施。",
-   "news_title_en": "Nvidia halts AI server shipments to four Southeast Asian nations",
-   "id": "2026-11-28-02"
-  },
-  {
-   "type": "comprehension",
-   "question": "Which countries did Nvidia ask server makers to stop AI server shipments to?",
-   "options": [
-    "Japan, South Korea, Vietnam, and Philippines",
-    "China, India, Brazil, and Mexico",
-    "Australia, New Zealand, Canada, and United Kingdom",
-    "Singapore, Malaysia, Thailand, and Indonesia"
+    "A type of computer chip",
+    "A financial report",
+    "A legal contract",
+    "The act of sending goods to another place"
    ],
    "answer": 3,
-   "explain_en": "The summary lists Singapore, Malaysia, Thailand and Indonesia as the four Southeast Asian nations.",
-   "explain_zh": "摘要中明確指出，Nvidia 要求停止出貨的四個東南亞國家是新加坡、馬來西亞、泰國和印尼。",
-   "news_title_en": "Nvidia halts AI server shipments to four Southeast Asian nations",
-   "id": "2026-11-28-03"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"harden\" mean?",
-   "options": [
-    "Make stronger",
-    "Make cheaper",
-    "Make smaller",
-    "Make softer"
-   ],
-   "answer": 0,
-   "explain_en": "Here \"harden\" means to make the digital defenses stronger.",
-   "explain_zh": "此處的「harden」指的是讓數位防禦更堅固。",
-   "news_title_en": "FSC orders banks and insurers to self-assess cyber resilience by year-end",
-   "id": "2026-11-28-04"
+   "explain_en": "Here \"shipment\" refers to sending the AI servers to another country.",
+   "explain_zh": "此處的「shipment」指的是把 AI 伺服器寄送到其他國家。",
+   "news_title_en": "Nvidia suspends AI-server shipments to four Southeast Asian nations",
+   "id": "2026-11-29-02"
   },
   {
    "type": "comprehension",
-   "question": "By what year must financial institutions finish the 14 cybersecurity self‑assessment items?",
+   "question": "Which countries did Nvidia ask partners to stop sending AI servers to?",
    "options": [
-    "2027",
-    "2024",
-    "2026",
-    "2025"
-   ],
-   "answer": 2,
-   "explain_en": "The summary says the items must be reported before the end of 2026.",
-   "explain_zh": "摘要中說這些項目必須在2026年底前完成並報告。",
-   "news_title_en": "FSC orders banks and insurers to self-assess cyber resilience by year-end",
-   "id": "2026-11-28-05"
-  },
-  {
-   "type": "vocab",
-   "question": "In the text, what does the word \"flexibility\" mean?",
-   "options": [
-    "A strict rule that cannot be broken",
-    "A government regulation",
-    "The ability to change or adapt easily",
-    "A type of financial instrument"
-   ],
-   "answer": 2,
-   "explain_en": "Here \"flexibility\" refers to the ability for clients to adjust or choose different ETF positions within the trust.",
-   "explain_zh": "此處的「flexibility」指的是客戶在信託內能靈活調整或選擇不同的ETF持倉。",
-   "news_title_en": "CTBC Bank expands personal trusts to include domestic ETFs",
-   "id": "2026-11-28-06"
-  },
-  {
-   "type": "comprehension",
-   "question": "What new type of asset did CTBC Bank add to its personal trust service?",
-   "options": [
-    "Real estate properties",
-    "Domestic ETFs",
-    "International stocks",
-    "Offshore bonds"
+    "Australia, New Zealand, Canada, USA",
+    "Singapore, Malaysia, Thailand, Indonesia",
+    "China, India, Brazil, Mexico",
+    "Japan, South Korea, Vietnam, Philippines"
    ],
    "answer": 1,
-   "explain_en": "The summary states that domestically listed ETFs are now included in the personal trust service.",
-   "explain_zh": "摘要中說明，CTBC銀行將國內上市的ETF納入個人信託服務。",
-   "news_title_en": "CTBC Bank expands personal trusts to include domestic ETFs",
-   "id": "2026-11-28-07"
+   "explain_en": "The summary lists Singapore, Malaysia, Thailand and Indonesia as the four Southeast Asian nations.",
+   "explain_zh": "摘要中列出的是新加坡、馬來西亞、泰國和印尼這四個東南亞國家。",
+   "news_title_en": "Nvidia suspends AI-server shipments to four Southeast Asian nations",
+   "id": "2026-11-29-03"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"exemption\" mean?",
+   "question": "What does the term \"short selling\" mean as used in the text?",
    "options": [
-    "A new tax rate",
-    "A tax that must be paid",
-    "A penalty for late payment",
-    "A reduction or removal of a tax requirement"
+    "Selling stocks after the market closes",
+    "Selling stocks you already own",
+    "Selling bonds to raise cash",
+    "Selling borrowed stocks hoping the price will fall"
    ],
    "answer": 3,
-   "explain_en": "An exemption is a reduction or removal of a tax that would otherwise be required.",
-   "explain_zh": "「exemption」指的是免除或減免本來必須繳納的稅金。",
-   "news_title_en": "Estate-tax exemption set to rise to NT$14.92m as inflation hits threshold",
-   "id": "2026-11-28-08"
-  },
-  {
-   "type": "vocab",
-   "question": "In the news summary, what does the word \"inflation\" mean?",
-   "options": [
-    "The amount of money the government spends",
-    "A decrease in the amount of money people earn",
-    "A rise in the general price level of goods and services",
-    "A measure of how many people are unemployed"
-   ],
-   "answer": 2,
-   "explain_en": "Inflation refers to the overall increase in prices, which is what the summary discusses.",
-   "explain_zh": "通膨指的是物價普遍上漲，正是摘要中所提到的概念。",
-   "news_title_en": "October CPI at 2.33%, above the 2% alert line for a sixth month",
-   "id": "2026-11-28-09"
+   "explain_en": "In short selling, investors borrow shares and sell them, expecting the price to drop so they can buy back cheaper later.",
+   "explain_zh": "在「賣空」中，投資人先借來股票賣出，期待價格下跌再買回，以賺取差價。",
+   "news_title_en": "FSC extends market-stabilization package after sharp volatility",
+   "id": "2026-11-29-04"
   },
   {
    "type": "comprehension",
-   "question": "For how many consecutive months has Taiwan's CPI stayed above the 2% watch level?",
+   "question": "By how much have securities-lending sale volumes fallen since the rules took effect?",
    "options": [
-    "Four months",
-    "Seven months",
-    "Six months",
-    "Five months"
+    "Around 10%",
+    "They have not fallen",
+    "More than 90%",
+    "About 50%"
    ],
    "answer": 2,
-   "explain_en": "The summary states the CPI has been above 2% for a sixth straight month.",
-   "explain_zh": "摘要說明消費者物價指數已連續第六個月高於 2% 警戒線。",
-   "news_title_en": "October CPI at 2.33%, above the 2% alert line for a sixth month",
-   "id": "2026-11-28-10"
+   "explain_en": "The summary states that securities-lending sale volumes have fallen more than 90% since the rules took hold.",
+   "explain_zh": "摘要中說，因為新規則，證券借貸的賣出量已下降超過 90%。",
+   "news_title_en": "FSC extends market-stabilization package after sharp volatility",
+   "id": "2026-11-29-05"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"allocations\" mean?",
+   "options": [
+    "The total amount of money a bank has",
+    "The process of approving new banks",
+    "A type of bank account for wealthy clients",
+    "The way money is divided among different investments"
+   ],
+   "answer": 3,
+   "explain_en": "\"Allocations\" refers to how the wealth is distributed across deposits, funds, bonds, and insurance.",
+   "explain_zh": "「allocations」指的是資金在存款、基金、債券與保險之間的分配方式。",
+   "news_title_en": "Banks race to court billionaire clients as high-asset AUM swells",
+   "id": "2026-11-29-06"
+  },
+  {
+   "type": "comprehension",
+   "question": "According to the summary, which investment type has the second highest allocation after deposits?",
+   "options": [
+    "Funds",
+    "Real estate",
+    "Insurance",
+    "Bonds"
+   ],
+   "answer": 0,
+   "explain_en": "The summary states that after deposits (44%), funds account for 16.5%, which is the next highest share.",
+   "explain_zh": "摘要中說，存款占44%，其次是基金占16.5%，因此基金是第二大比例。",
+   "news_title_en": "Banks race to court billionaire clients as high-asset AUM swells",
+   "id": "2026-11-29-07"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"burden\" mean?",
+   "options": [
+    "a heavy load",
+    "a physical weight",
+    "a tax responsibility",
+    "a legal document"
+   ],
+   "answer": 2,
+   "explain_en": "Here \"burden\" refers to the tax responsibility that is shifted to the recipients.",
+   "explain_zh": "這裡的「burden」指的是轉嫁給受贈人的稅務責任。",
+   "news_title_en": "Amended estate and gift tax law reshapes taxation of pre-death gifts",
+   "id": "2026-11-29-08"
+  },
+  {
+   "type": "comprehension",
+   "question": "When will the revised Estate and Gift Tax Act start applying to deaths?",
+   "options": [
+    "January 1, 2027",
+    "December 31, 2026",
+    "September 13, 2026",
+    "September 13, 2025"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states the law applies to deaths from September 13, 2026.",
+   "explain_zh": "摘要中說明，該法自 2026 年 9 月 13 日起適用於死亡案件。",
+   "news_title_en": "Amended estate and gift tax law reshapes taxation of pre-death gifts",
+   "id": "2026-11-29-09"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"tightening\" mean?",
+   "options": [
+    "loosening monetary policy",
+    "increasing fiscal deficit",
+    "raising interest rates",
+    "reducing government spending"
+   ],
+   "answer": 2,
+   "explain_en": "Here \"tightening\" refers to the central bank possibly raising interest rates to curb inflation.",
+   "explain_zh": "此處的「tightening」指的是央行可能提高利率以抑制通膨。",
+   "news_title_en": "Central bank seen holding at 2% in December with FX stability in focus",
+   "id": "2026-11-29-10"
+  },
+  {
+   "type": "comprehension",
+   "question": "What policy rate do economists expect the Taiwan central bank to keep in December?",
+   "options": [
+    "3%",
+    "1%",
+    "2.5%",
+    "2%"
+   ],
+   "answer": 3,
+   "explain_en": "The summary says economists expect the rate to stay at 2% at the December meeting.",
+   "explain_zh": "摘要中指出，經濟學家預期央行在十二月會將政策利率維持在 2%。",
+   "news_title_en": "Central bank seen holding at 2% in December with FX stability in focus",
+   "id": "2026-11-29-11"
   }
  ]
 }
