@@ -1,185 +1,185 @@
 {
- "date": "2026-11-29",
+ "date": "2026-12-01",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"rebounded\" mean?",
+   "question": "In the text, what does the word \"jitter\" mean?",
    "options": [
-    "It stayed the same",
-    "It went down sharply",
-    "It rose again after falling",
-    "It was unchanged for a long time"
-   ],
-   "answer": 2,
-   "explain_en": "Here \"rebounded\" means the index rose again after a previous decline.",
-   "explain_zh": "在文中「rebounded」指的是指數在下跌之後再次上升。",
-   "news_title_en": "Taiex rebounds 156 points to 39,308 for a 9% weekly surge",
-   "id": "2026-11-29-00"
-  },
-  {
-   "type": "comprehension",
-   "question": "How much did the Taiex index increase over the week according to the summary?",
-   "options": [
-    "3,274 points",
-    "156 points",
-    "0.40 percent",
-    "9.09 percent"
-   ],
-   "answer": 0,
-   "explain_en": "The summary states the index rebounded 3,274 points, or 9.09%, over the week.",
-   "explain_zh": "摘要說明指數在一週內上漲了 3,274 點（或 9.09%）。",
-   "news_title_en": "Taiex rebounds 156 points to 39,308 for a 9% weekly surge",
-   "id": "2026-11-29-01"
-  },
-  {
-   "type": "vocab",
-   "question": "In the text, what does the word \"shipment\" mean?",
-   "options": [
-    "A type of computer chip",
-    "A financial report",
-    "A legal contract",
-    "The act of sending goods to another place"
+    "Growth",
+    "Excitement",
+    "Profit",
+    "Uncertainty"
    ],
    "answer": 3,
-   "explain_en": "Here \"shipment\" refers to sending the AI servers to another country.",
-   "explain_zh": "此處的「shipment」指的是把 AI 伺服器寄送到其他國家。",
-   "news_title_en": "Nvidia suspends AI-server shipments to four Southeast Asian nations",
-   "id": "2026-11-29-02"
+   "explain_en": "Here \"jitter\" refers to nervousness or uncertainty about AI valuations.",
+   "explain_zh": "此處的「jitter」指的是對 AI 估值的緊張或不確定感。",
+   "news_title_en": "Taiwan stocks hit by record-scale foreign selling in early November as AI jitters bite",
+   "id": "2026-12-01-00"
   },
   {
    "type": "comprehension",
-   "question": "Which countries did Nvidia ask partners to stop sending AI servers to?",
+   "question": "How much did foreign investors sell on November 4?",
    "options": [
-    "Australia, New Zealand, Canada, USA",
-    "Singapore, Malaysia, Thailand, Indonesia",
-    "China, India, Brazil, Mexico",
-    "Japan, South Korea, Vietnam, Philippines"
+    "NT$42.9 billion",
+    "NT$149.8 billion",
+    "NT$42,000",
+    "NT$149.8 million"
    ],
    "answer": 1,
-   "explain_en": "The summary lists Singapore, Malaysia, Thailand and Indonesia as the four Southeast Asian nations.",
-   "explain_zh": "摘要中列出的是新加坡、馬來西亞、泰國和印尼這四個東南亞國家。",
-   "news_title_en": "Nvidia suspends AI-server shipments to four Southeast Asian nations",
-   "id": "2026-11-29-03"
+   "explain_en": "The summary states foreign investors dumped a net NT$149.8 billion on that day.",
+   "explain_zh": "摘要中說外資在當天賣出淨額為新台幣 149.8 億元。",
+   "news_title_en": "Taiwan stocks hit by record-scale foreign selling in early November as AI jitters bite",
+   "id": "2026-12-01-01"
   },
   {
    "type": "vocab",
-   "question": "What does the term \"short selling\" mean as used in the text?",
+   "question": "In the summary, what does the word \"revenue\" mean?",
    "options": [
-    "Selling stocks after the market closes",
-    "Selling stocks you already own",
-    "Selling bonds to raise cash",
-    "Selling borrowed stocks hoping the price will fall"
+    "The cost of producing goods",
+    "The total amount of money earned from sales",
+    "The number of employees",
+    "The profit after taxes"
    ],
-   "answer": 3,
-   "explain_en": "In short selling, investors borrow shares and sell them, expecting the price to drop so they can buy back cheaper later.",
-   "explain_zh": "在「賣空」中，投資人先借來股票賣出，期待價格下跌再買回，以賺取差價。",
-   "news_title_en": "FSC extends market-stabilization package after sharp volatility",
-   "id": "2026-11-29-04"
+   "answer": 1,
+   "explain_en": "Revenue is the total money a company receives from selling its products or services before any expenses are deducted.",
+   "explain_zh": "營收指的是公司在扣除任何費用之前，從銷售產品或服務所得到的總金額。",
+   "news_title_en": "TSMC posts record Q3 profit as 2nm ramps and AI demand stays firm",
+   "id": "2026-12-01-02"
   },
   {
    "type": "comprehension",
-   "question": "By how much have securities-lending sale volumes fallen since the rules took effect?",
+   "question": "What percentage of TSMC's wafer revenue came from the 2nm node in Q3 2026?",
    "options": [
-    "Around 10%",
-    "They have not fallen",
-    "More than 90%",
-    "About 50%"
-   ],
-   "answer": 2,
-   "explain_en": "The summary states that securities-lending sale volumes have fallen more than 90% since the rules took hold.",
-   "explain_zh": "摘要中說，因為新規則，證券借貸的賣出量已下降超過 90%。",
-   "news_title_en": "FSC extends market-stabilization package after sharp volatility",
-   "id": "2026-11-29-05"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"allocations\" mean?",
-   "options": [
-    "The total amount of money a bank has",
-    "The process of approving new banks",
-    "A type of bank account for wealthy clients",
-    "The way money is divided among different investments"
-   ],
-   "answer": 3,
-   "explain_en": "\"Allocations\" refers to how the wealth is distributed across deposits, funds, bonds, and insurance.",
-   "explain_zh": "「allocations」指的是資金在存款、基金、債券與保險之間的分配方式。",
-   "news_title_en": "Banks race to court billionaire clients as high-asset AUM swells",
-   "id": "2026-11-29-06"
-  },
-  {
-   "type": "comprehension",
-   "question": "According to the summary, which investment type has the second highest allocation after deposits?",
-   "options": [
-    "Funds",
-    "Real estate",
-    "Insurance",
-    "Bonds"
+    "8%",
+    "5%",
+    "12%",
+    "20%"
    ],
    "answer": 0,
-   "explain_en": "The summary states that after deposits (44%), funds account for 16.5%, which is the next highest share.",
-   "explain_zh": "摘要中說，存款占44%，其次是基金占16.5%，因此基金是第二大比例。",
-   "news_title_en": "Banks race to court billionaire clients as high-asset AUM swells",
-   "id": "2026-11-29-07"
+   "explain_en": "The summary states that the 2nm node reached 8% of wafer revenue.",
+   "explain_zh": "摘要中說明 2 奈米製程佔晶圓營收的 8%。",
+   "news_title_en": "TSMC posts record Q3 profit as 2nm ramps and AI demand stays firm",
+   "id": "2026-12-01-03"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"burden\" mean?",
+   "question": "In the summary, what does the phrase \"stablecoin issuance regime\" mean?",
    "options": [
-    "a heavy load",
-    "a physical weight",
-    "a tax responsibility",
-    "a legal document"
+    "A set of rules that control how stablecoins are created and issued",
+    "A new type of stablecoin that is more stable than others",
+    "A government program that gives free stablecoins to banks",
+    "A marketing term for promoting stablecoins"
    ],
-   "answer": 2,
-   "explain_en": "Here \"burden\" refers to the tax responsibility that is shifted to the recipients.",
-   "explain_zh": "這裡的「burden」指的是轉嫁給受贈人的稅務責任。",
-   "news_title_en": "Amended estate and gift tax law reshapes taxation of pre-death gifts",
-   "id": "2026-11-29-08"
+   "answer": 0,
+   "explain_en": "It refers to the set of regulations that govern the creation and distribution of stablecoins.",
+   "explain_zh": "指的是規範穩定幣如何發行與創造的一套規則。",
+   "news_title_en": "FSC unveils nine draft rules under Virtual Asset Service Act, limiting stablecoin issuance to banks",
+   "id": "2026-12-01-04"
   },
   {
    "type": "comprehension",
-   "question": "When will the revised Estate and Gift Tax Act start applying to deaths?",
+   "question": "When are the new draft rules expected to take effect?",
    "options": [
-    "January 1, 2027",
-    "December 31, 2026",
-    "September 13, 2026",
-    "September 13, 2025"
+    "Immediately after the announcement on Nov 3",
+    "At the end of 2025",
+    "In the first quarter of 2027",
+    "In the second quarter of 2026"
    ],
    "answer": 2,
-   "explain_en": "The summary states the law applies to deaths from September 13, 2026.",
-   "explain_zh": "摘要中說明，該法自 2026 年 9 月 13 日起適用於死亡案件。",
-   "news_title_en": "Amended estate and gift tax law reshapes taxation of pre-death gifts",
-   "id": "2026-11-29-09"
+   "explain_en": "The summary states the rules are slated to take effect in Q1 2027.",
+   "explain_zh": "摘要中說明規則將於2027年第一季生效。",
+   "news_title_en": "FSC unveils nine draft rules under Virtual Asset Service Act, limiting stablecoin issuance to banks",
+   "id": "2026-12-01-05"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"tightening\" mean?",
+   "question": "In the summary, what does the word “allocation” mean?",
    "options": [
-    "loosening monetary policy",
-    "increasing fiscal deficit",
-    "raising interest rates",
-    "reducing government spending"
-   ],
-   "answer": 2,
-   "explain_en": "Here \"tightening\" refers to the central bank possibly raising interest rates to curb inflation.",
-   "explain_zh": "此處的「tightening」指的是央行可能提高利率以抑制通膨。",
-   "news_title_en": "Central bank seen holding at 2% in December with FX stability in focus",
-   "id": "2026-11-29-10"
-  },
-  {
-   "type": "comprehension",
-   "question": "What policy rate do economists expect the Taiwan central bank to keep in December?",
-   "options": [
-    "3%",
-    "1%",
-    "2.5%",
-    "2%"
+    "The total profit earned from a trade",
+    "The speed at which a market moves",
+    "The number of banks offering services",
+    "The amount of money assigned to a particular investment"
    ],
    "answer": 3,
-   "explain_en": "The summary says economists expect the rate to stay at 2% at the December meeting.",
-   "explain_zh": "摘要中指出，經濟學家預期央行在十二月會將政策利率維持在 2%。",
-   "news_title_en": "Central bank seen holding at 2% in December with FX stability in focus",
-   "id": "2026-11-29-11"
+   "explain_en": "Allocation refers to how investors divide their money among different assets, such as ETFs or private equity.",
+   "explain_zh": "「allocation」指的是投資人將資金分配到不同投資標的的做法，例如ETF或私募股權。",
+   "news_title_en": "High-net-worth AUM at banks tops NT$2 trillion as alternatives and ETFs drive growth",
+   "id": "2026-12-01-06"
+  },
+  {
+   "type": "comprehension",
+   "question": "According to the summary, how much high‑net‑worth assets did the 20 banks manage?",
+   "options": [
+    "Exactly NT$1.5 trillion",
+    "Less than NT$1 trillion",
+    "About NT$2.08 trillion",
+    "Around NT$3.5 trillion"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states the 20 banks managed about NT$2.08 trillion in high‑net‑worth assets.",
+   "explain_zh": "摘要中說明，這20家銀行管理的高淨值資產約為新台幣2.08兆。",
+   "news_title_en": "High-net-worth AUM at banks tops NT$2 trillion as alternatives and ETFs drive growth",
+   "id": "2026-12-01-07"
+  },
+  {
+   "type": "vocab",
+   "question": "What does the word \"burden\" mean as used in the text?",
+   "options": [
+    "A financial profit",
+    "A type of tax form",
+    "A government agency",
+    "A heavy load or difficulty"
+   ],
+   "answer": 3,
+   "explain_en": "In the summary, \"easing the burden\" means reducing the difficulty or pressure on middle‑income households.",
+   "explain_zh": "文中「easing the burden」是指減輕中等收入家庭的負擔或壓力。",
+   "news_title_en": "MOF confirms inflation-indexed income-tax breaks for the 2027 filing season",
+   "id": "2026-12-01-08"
+  },
+  {
+   "type": "comprehension",
+   "question": "What is the new ceiling for the 5% tax bracket for the 2027 filing season?",
+   "options": [
+    "NT$610,000",
+    "NT$101,000",
+    "NT$136,000",
+    "NT$227,000"
+   ],
+   "answer": 0,
+   "explain_en": "The summary states that the 5% bracket ceiling moves up to NT$610,000.",
+   "explain_zh": "摘要中說明 5% 稅率的上限提升至 NT$610,000。",
+   "news_title_en": "MOF confirms inflation-indexed income-tax breaks for the 2027 filing season",
+   "id": "2026-12-01-09"
+  },
+  {
+   "type": "vocab",
+   "question": "In the text, what does the phrase \"price pressures\" mean?",
+   "options": [
+    "The number of people buying houses",
+    "The amount of money people have to spend",
+    "The cost of producing goods is rising",
+    "The speed of the stock market"
+   ],
+   "answer": 2,
+   "explain_en": "\"Price pressures\" refers to upward pressure on prices, meaning inflation is increasing.",
+   "explain_zh": "「price pressures」指的是價格上升的壓力，也就是通膨在上揚。",
+   "news_title_en": "Central bank holds rates and trims inflation view, with 2027 seen easing below 2%",
+   "id": "2026-12-01-10"
+  },
+  {
+   "type": "comprehension",
+   "question": "What did Taiwan's central bank do with its policy rate at the September board meeting?",
+   "options": [
+    "It removed the rate completely",
+    "It lowered the rate",
+    "It kept the rate unchanged",
+    "It raised the rate"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states the bank left its policy rate unchanged at the September meeting.",
+   "explain_zh": "摘要說央行在九月會議上維持政策利率不變。",
+   "news_title_en": "Central bank holds rates and trims inflation view, with 2027 seen easing below 2%",
+   "id": "2026-12-01-11"
   }
  ]
 }
