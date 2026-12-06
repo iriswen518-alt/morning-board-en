@@ -1,170 +1,170 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-06",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the text, what does the word \"steadied\" mean?",
+   "question": "In the summary, what does the word \"turnover\" mean?",
    "options": [
-    "became more stable",
-    "remained unchanged",
-    "fell sharply",
-    "increased rapidly"
-   ],
-   "answer": 0,
-   "explain_en": "\"Steadied\" means the sentiment became more stable after foreign money returned.",
-   "explain_zh": "「steadied」在文中指的是情緒變得較為穩定。",
-   "news_title_en": "TAIEX reclaims the 42,000 mark as foreign funds pile back in",
-   "id": "2026-12-04-00"
-  },
-  {
-   "type": "comprehension",
-   "question": "How much net cash did foreign investors buy according to the summary?",
-   "options": [
-    "NT$36.3bn",
-    "NT$58.7bn",
-    "NT$100bn",
-    "NT$12.5bn"
-   ],
-   "answer": 0,
-   "explain_en": "The summary states foreign investors bought a net NT$36.3 billion of cash equities.",
-   "explain_zh": "摘要中提到外資淨買入現金股票金額為新台幣 363 億元。",
-   "news_title_en": "TAIEX reclaims the 42,000 mark as foreign funds pile back in",
-   "id": "2026-12-04-01"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"tightness\" mean?",
-   "options": [
-    "A financial profit",
-    "A shortage or limited supply",
-    "A type of computer chip",
-    "A strong physical grip"
-   ],
-   "answer": 1,
-   "explain_en": "Here \"tightness\" refers to a shortage or limited supply of memory chips.",
-   "explain_zh": "此處的「tightness」指的是記憶體供應緊張、短缺。",
-   "news_title_en": "AI memory squeeze seen lasting until 2030, with Nvidia and Google taking the lion's share",
-   "id": "2026-12-04-02"
-  },
-  {
-   "type": "comprehension",
-   "question": "According to the summary, what share of AI-driven memory demand do Nvidia and Google together account for?",
-   "options": [
-    "Around 90%",
-    "Exactly 50%",
-    "Less than 30%",
-    "More than 70%"
+    "The profit a company makes after taxes",
+    "The number of employees leaving a company",
+    "The speed at which a stock price changes",
+    "The total amount of money traded in the market that day"
    ],
    "answer": 3,
-   "explain_en": "The summary states that Nvidia and Google together account for more than 70% of the demand.",
-   "explain_zh": "摘要中說明 Nvidia 與 Google 合計佔超過 70% 的需求。",
-   "news_title_en": "AI memory squeeze seen lasting until 2030, with Nvidia and Google taking the lion's share",
-   "id": "2026-12-04-03"
+   "explain_en": "Turnover refers to the total value of shares bought and sold, i.e., the trading volume in monetary terms.",
+   "explain_zh": "「turnover」指的是當天市場成交的總金額，也就是交易量的金額。",
+   "news_title_en": "TAIEX plunges over 1,000 points as foreign funds dump TSMC",
+   "id": "2026-12-06-00"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the phrase \"back foot\" mean?",
+   "question": "In the summary, what does the word \"monetisation\" mean?",
    "options": [
-    "Increasing profit",
-    "Holding steady",
-    "Being at a disadvantage",
-    "Moving quickly"
+    "creating advertisements",
+    "making money from something",
+    "reducing costs",
+    "selling products to customers"
+   ],
+   "answer": 1,
+   "explain_en": "Here \"monetisation\" refers to turning AI technology into revenue, i.e., making money from it.",
+   "explain_zh": "在此文中「monetisation」指的是把 AI 技術變成收入，也就是賺錢。",
+   "news_title_en": "Global AI-profitability doubts ripple through Taiwan's chip supply chain",
+   "id": "2026-12-06-01"
+  },
+  {
+   "type": "comprehension",
+   "question": "Which company was reported to have missed its internal revenue targets?",
+   "options": [
+    "Taiwan Semiconductor Manufacturing Company",
+    "OpenAI",
+    "TSMC",
+    "Nvidia"
+   ],
+   "answer": 1,
+   "explain_en": "The summary says reports that OpenAI missed internal revenue targets, so OpenAI is the correct answer.",
+   "explain_zh": "摘要中提到 OpenAI 未達到內部營收目標，因此答案是 OpenAI。",
+   "news_title_en": "Global AI-profitability doubts ripple through Taiwan's chip supply chain",
+   "id": "2026-12-06-02"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the phrase \"supervised perimeter\" mean?",
+   "options": [
+    "A physical fence around a building",
+    "A financial profit margin",
+    "A type of cryptocurrency wallet",
+    "An area that is regulated and monitored by authorities"
+   ],
+   "answer": 3,
+   "explain_en": "It refers to a scope that the regulator watches and controls, i.e., the regulated area.",
+   "explain_zh": "指的是受監管機關監督與管理的範圍。",
+   "news_title_en": "FSC advances stablecoin licensing and tightens AML rules",
+   "id": "2026-12-06-03"
+  },
+  {
+   "type": "comprehension",
+   "question": "What has the Financial Supervisory Commission published according to the summary?",
+   "options": [
+    "A new stock market index",
+    "A guide for cryptocurrency mining",
+    "A report on foreign exchange rates",
+    "Its fifth round of sustainable‑finance evaluation indicators"
+   ],
+   "answer": 3,
+   "explain_en": "The summary states the regulator published its fifth round of sustainable‑finance evaluation indicators.",
+   "explain_zh": "摘要中說明監理機關公布了第五輪永續金融評估指標。",
+   "news_title_en": "FSC advances stablecoin licensing and tightens AML rules",
+   "id": "2026-12-06-04"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"yield\" mean?",
+   "options": [
+    "The price of a stock",
+    "The interest or return earned on an investment",
+    "The number of shares issued",
+    "The amount of profit a company makes"
+   ],
+   "answer": 1,
+   "explain_en": "Here \"yield\" refers to the interest or return that investors get from an investment, such as an ETF.",
+   "explain_zh": "此處的「yield」指的是投資（如ETF）所產生的利息或報酬率。",
+   "news_title_en": "Year-end ETF payouts polarise as high-yield names diverge",
+   "id": "2026-12-06-05"
+  },
+  {
+   "type": "comprehension",
+   "question": "According to the summary, how does the fourth-quarter distribution of active ETF 00981A compare to the previous quarter?",
+   "options": [
+    "It is exactly double",
+    "It is more than 20% smaller",
+    "It is about the same",
+    "It is more than 20% larger"
+   ],
+   "answer": 1,
+   "explain_en": "The summary states that the distribution is set to shrink more than 20% from the prior quarter.",
+   "explain_zh": "摘要中說明該ETF的分配金額較前一季減少超過20%。",
+   "news_title_en": "Year-end ETF payouts polarise as high-yield names diverge",
+   "id": "2026-12-06-06"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"relief\" mean?",
+   "options": [
+    "An increase in salary",
+    "A type of medical treatment",
+    "A reduction of tax burden",
+    "A new law passed"
    ],
    "answer": 2,
-   "explain_en": "\"Back foot\" means being in a weaker position or at a disadvantage.",
-   "explain_zh": "「back foot」指的是處於較弱或不利的狀態。",
-   "news_title_en": "NT dollar slips back through 33 as the greenback stays firm",
-   "id": "2026-12-04-04"
+   "explain_en": "Here \"relief\" refers to lowering the amount of tax people have to pay.",
+   "explain_zh": "此處的「relief」指的是減輕稅負，讓納稅人繳的稅較少。",
+   "news_title_en": "Year-end reminder: 2026 income-tax relief rises for care and living costs",
+   "id": "2026-12-06-07"
   },
   {
    "type": "comprehension",
-   "question": "At what level did the New Taiwan dollar close according to the summary?",
+   "question": "What is the new amount for the long‑term‑care special deduction in the 2026 filing year?",
    "options": [
-    "33.100",
-    "32.991",
-    "32.500",
-    "33.050"
+    "NT$101,000 per person",
+    "NT$120,000 per person",
+    "NT$213,000 per head",
+    "NT$180,000 per person"
+   ],
+   "answer": 3,
+   "explain_en": "The summary states the deduction was raised from NT$120,000 to NT$180,000 per person for 2026.",
+   "explain_zh": "摘要說明，2026 年的長期照護特別扣除額從 12 萬提升至 18 萬新台幣。",
+   "news_title_en": "Year-end reminder: 2026 income-tax relief rises for care and living costs",
+   "id": "2026-12-06-08"
+  },
+  {
+   "type": "vocab",
+   "question": "In the text, what does the phrase \"K-shaped\" economy mean?",
+   "options": [
+    "An economy that only grows in the winter",
+    "An economy where some sectors grow while others shrink",
+    "A completely flat economy with no growth",
+    "An economy that is shaped like the letter K"
    ],
    "answer": 1,
-   "explain_en": "The summary states the NT dollar closed at 32.991 against the US dollar.",
-   "explain_zh": "摘要中說新台幣收盤於 32.991 美元兌換率。",
-   "news_title_en": "NT dollar slips back through 33 as the greenback stays firm",
-   "id": "2026-12-04-05"
-  },
-  {
-   "type": "vocab",
-   "question": "In the article, what does the term \"ex-dividend\" mean?",
-   "options": [
-    "The date when a stock or ETF trades without the right to receive the upcoming dividend",
-    "The amount of dividend paid per share",
-    "The fee charged for buying the ETF",
-    "The total return of the fund over a year"
-   ],
-   "answer": 0,
-   "explain_en": "\"Ex-dividend\" is the date when the security trades without the right to the next dividend, so buyers after that date do not receive it.",
-   "explain_zh": "「除息」是指在此日期之後買進的股票或ETF，將無法取得即將發放的股息。",
-   "news_title_en": "December brings a wave of Taiwan ETF ex-dividends, with 16 funds lined up",
-   "id": "2026-12-04-06"
+   "explain_en": "A \"K-shaped\" economy means that parts of the economy are doing well while other parts are struggling, as described by the governor.",
+   "explain_zh": "「K 型」經濟指的是經濟中有些部門在成長，而其他部門在衰退，正如官員所說的情況。",
+   "news_title_en": "Taiwan's central bank holds rates with inflation near 2%",
+   "id": "2026-12-06-09"
   },
   {
    "type": "comprehension",
-   "question": "How many Taiwan-listed ETFs are scheduled to distribute dividends in December according to the summary?",
+   "question": "What factor does the central bank cite as keeping inflation risks alive?",
    "options": [
-    "16",
-    "14",
-    "12",
-    "18"
+    "A surge in tourism arrivals",
+    "Elevated global oil prices tied to Middle East tensions",
+    "A decrease in domestic consumer spending",
+    "A drop in export demand"
    ],
-   "answer": 0,
-   "explain_en": "The summary states that 16 funds are distributing in succession during the December ex-dividend wave.",
-   "explain_zh": "摘要中提到共有 16 檔 ETF 於十二月陸續發放股息。",
-   "news_title_en": "December brings a wave of Taiwan ETF ex-dividends, with 16 funds lined up",
-   "id": "2026-12-04-07"
-  },
-  {
-   "type": "comprehension",
-   "question": "By how much did Uber Eats' order volume change after the new regulation?",
-   "options": [
-    "It stayed the same",
-    "It increased by about 10%",
-    "It fell about 20%",
-    "It fell about 10%"
-   ],
-   "answer": 3,
-   "explain_en": "The summary states that order volumes have dropped around 10% since the regulation was implemented.",
-   "explain_zh": "摘要中說明，自新規則實施以來，訂單量下降約10%。",
-   "news_title_en": "100 days into the food-delivery law, Uber Eats says orders fell about 10%",
-   "id": "2026-12-04-08"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"cautious\" mean?",
-   "options": [
-    "Excited",
-    "Very confident",
-    "Aggressive",
-    "Uncertain and careful"
-   ],
-   "answer": 3,
-   "explain_en": "\"Cautious\" means being careful and not taking big risks, as the advisory arm is being conservative about the market outlook.",
-   "explain_zh": "「cautious」指的是小心謹慎、不冒大風險，正如文中顧問部門對市場前景持保守態度。",
-   "news_title_en": "Brokerage strikes a rare cautious note, not ruling out the TAIEX failing to hold 50,000 next year",
-   "id": "2026-12-04-09"
-  },
-  {
-   "type": "comprehension",
-   "question": "According to the summary, what can the TAIEX possibly fail to do next year?",
-   "options": [
-    "Drop below 30,000",
-    "Stay flat at 45,000",
-    "Reach a new high of 60,000",
-    "Climb above 50,000"
-   ],
-   "answer": 3,
-   "explain_en": "The summary says the advisory arm cannot rule out the TAIEX being unable to climb above the 50,000 mark next year.",
-   "explain_zh": "摘要指出，顧問部門無法排除台股指數明年無法突破 50,000 點的可能性。",
-   "news_title_en": "Brokerage strikes a rare cautious note, not ruling out the TAIEX failing to hold 50,000 next year",
-   "id": "2026-12-04-10"
+   "answer": 1,
+   "explain_en": "The summary says elevated global oil prices linked to Middle East tensions keep inflation risks alive.",
+   "explain_zh": "摘要中指出，因中東緊張局勢導致的全球油價上漲，使通膨風險持續存在。",
+   "news_title_en": "Taiwan's central bank holds rates with inflation near 2%",
+   "id": "2026-12-06-10"
   }
  ]
 }
