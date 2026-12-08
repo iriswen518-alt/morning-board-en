@@ -1,185 +1,140 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the phrase \"dumped TSMC\" mean?",
+   "question": "In the summary, what does the word \"plunges\" mean?",
    "options": [
-    "sold TSMC shares quickly",
-    "borrowed TSMC shares",
-    "stored TSMC shares for later",
-    "invested more in TSMC"
+    "rises sharply",
+    "falls dramatically",
+    "remains unchanged",
+    "fluctuates slightly"
    ],
-   "answer": 0,
-   "explain_en": "\"Dumped\" means they sold the shares rapidly, causing a price drop.",
-   "explain_zh": "「dumped」在此指快速賣出TSMC的股票，導致股價下跌。",
-   "news_title_en": "TAIEX enters the new week on the back foot after Friday's 1,000-point plunge",
-   "id": "2026-12-07-00"
+   "answer": 1,
+   "explain_en": "\"Plunges\" means to fall or drop quickly and sharply, as the index did.",
+   "explain_zh": "「plunges」在此指快速且大幅下跌，就像指數的表現一樣。",
+   "news_title_en": "TAIEX plunges 2,077 points, loses 39,000 as tech selloff deepens",
+   "id": "2026-12-08-00"
   },
   {
    "type": "comprehension",
-   "question": "According to the summary, what event is expected to influence the index direction on Monday?",
+   "question": "How much net money did institutional investors sell during the two-session correction?",
    "options": [
-    "Taiwan's holiday schedule",
-    "A new AI-chip product launch",
-    "A change in TSMC's CEO",
-    "The Fed's December 9 decision"
+    "NT$30.2 billion",
+    "NT$10.5 billion",
+    "NT$40.0 billion",
+    "NT$20.7 billion"
    ],
    "answer": 3,
-   "explain_en": "The summary says traders think the index will hinge on US tech shares and TSMC's ADR as the Fed decides on December 9.",
-   "explain_zh": "摘要指出，交易員認為指數走向將取決於美國科技股與TSMC的ADR，因為美聯儲將於12月9日作出決策。",
-   "news_title_en": "TAIEX enters the new week on the back foot after Friday's 1,000-point plunge",
-   "id": "2026-12-07-01"
+   "explain_en": "The summary states that institutional investors sold a net NT$20.7 billion.",
+   "explain_zh": "摘要中說明機構投資人淨賣出金額為新台幣20.7億元。",
+   "news_title_en": "TAIEX plunges 2,077 points, loses 39,000 as tech selloff deepens",
+   "id": "2026-12-08-01"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"monetisation\" mean?",
+   "question": "In the summary, what does the word \"issuance\" mean?",
    "options": [
-    "Reducing costs",
-    "Turning something into money",
-    "Improving quality",
-    "Creating a new product"
+    "A type of legal contract",
+    "The process of creating and distributing something",
+    "A method of measuring financial risk",
+    "The act of destroying a product"
    ],
    "answer": 1,
-   "explain_en": "Monetisation means converting an asset or activity into revenue or profit.",
-   "explain_zh": "「monetisation」指的是把資產或活動轉化成收入或獲利。",
-   "news_title_en": "AI-profitability doubts keep pressure on Taiwan's chip supply chain",
-   "id": "2026-12-07-02"
+   "explain_en": "\"Issuance\" refers to creating and distributing stablecoins.",
+   "explain_zh": "「issuance」指的是發行與分配穩定幣的過程。",
+   "news_title_en": "FSC advances stablecoin licensing framework, tightens AML rules",
+   "id": "2026-12-08-02"
   },
   {
    "type": "comprehension",
-   "question": "According to the summary, which company was most affected by foreign selling?",
+   "question": "What new action is the Financial Supervisory Commission taking regarding stablecoins?",
    "options": [
-    "TSMC",
-    "Intel",
-    "AMD",
-    "Samsung"
+    "It is creating a licensing regime for stablecoin issuers",
+    "It is handing over regulation to private companies",
+    "It is removing all anti‑money‑laundering rules",
+    "It is banning all stablecoin transactions"
    ],
    "answer": 0,
-   "explain_en": "The text says TSMC bore the brunt of foreign selling, meaning it was the most affected.",
-   "explain_zh": "文中指出 TSMC 承受了外資拋售的最大衝擊，表示它受影響最嚴重。",
-   "news_title_en": "AI-profitability doubts keep pressure on Taiwan's chip supply chain",
-   "id": "2026-12-07-03"
+   "explain_en": "The summary says the FSC is establishing a licensing regime for stablecoin issuers.",
+   "explain_zh": "摘要指出，金融監督管理委員會正建立穩定幣發行者的許可制度。",
+   "news_title_en": "FSC advances stablecoin licensing framework, tightens AML rules",
+   "id": "2026-12-08-03"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"rollout\" mean?",
+   "question": "In the text, what does the word \"divergging\" mean?",
    "options": [
-    "to introduce something gradually",
-    "to cancel a plan",
-    "to hide information",
-    "to stop using something"
+    "Moving apart or becoming different",
+    "Moving in the same direction",
+    "Increasing rapidly",
+    "Staying the same"
    ],
    "answer": 0,
-   "explain_en": "\"Rollout\" means to introduce or launch something, often step by step.",
-   "explain_zh": "「rollout」指的是逐步推出或發佈某項事物。",
-   "news_title_en": "FSC targets stablecoin rollout as soon as H2 2026, banks to lead",
-   "id": "2026-12-07-04"
+   "explain_en": "\"Diverging\" means the ETF distributions are moving apart, becoming different from each other.",
+   "explain_zh": "「diverging」表示ETF的分配走向不同，彼此分歧。",
+   "news_title_en": "Year-end ETF dividends split as payout quality takes center stage",
+   "id": "2026-12-08-04"
   },
   {
    "type": "comprehension",
-   "question": "According to the summary, who is expected to issue stablecoins first in Taiwan?",
+   "question": "Which ETF cut its payout by about 25%?",
    "options": [
-    "Individual investors",
-    "Financial institutions",
-    "Foreign governments",
-    "Non‑bank companies"
-   ],
-   "answer": 1,
-   "explain_en": "The draft expects financial institutions, i.e., banks, to issue stablecoins first for risk‑management reasons.",
-   "explain_zh": "草案基於風險管理考量，預期先由金融機構（銀行）發行穩定幣。",
-   "news_title_en": "FSC targets stablecoin rollout as soon as H2 2026, banks to lead",
-   "id": "2026-12-07-05"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"diverge\" mean?",
-   "options": [
-    "to disappear",
-    "to become different",
-    "to increase rapidly",
-    "to stay the same"
-   ],
-   "answer": 1,
-   "explain_en": "Here \"diverge\" means the payouts are becoming different from each other.",
-   "explain_zh": "在此句中「diverge」指的是分派金額彼此變得不同。",
-   "news_title_en": "December ETF payouts polarise as high-yield names diverge",
-   "id": "2026-12-07-06"
-  },
-  {
-   "type": "comprehension",
-   "question": "According to the summary, what is the estimated payout for high‑yield ETF 00918?",
-   "options": [
-    "NT$1.25 per unit",
-    "NT$1.55 per unit",
-    "NT$0.55 per unit",
-    "NT$0.06 per unit"
-   ],
-   "answer": 1,
-   "explain_en": "The summary states that ETF 00918 is estimated at NT$1.55 per unit.",
-   "explain_zh": "摘要中說明 00918 高收益 ETF 的預估分派金額為每單位 NT$1.55。",
-   "news_title_en": "December ETF payouts polarise as high-yield names diverge",
-   "id": "2026-12-07-07"
-  },
-  {
-   "type": "vocab",
-   "question": "What does the word \"enhanced\" mean as used in the text?",
-   "options": [
-    "unchanged",
-    "made stronger or larger",
-    "reduced in size",
-    "removed completely"
-   ],
-   "answer": 1,
-   "explain_en": "Here \"enhanced\" means the deductions have been increased or made larger.",
-   "explain_zh": "此處的「enhanced」指的是扣除額被提升或變大。",
-   "news_title_en": "Year-end planning in focus under 2026's six individual-income-tax changes",
-   "id": "2026-12-07-08"
-  },
-  {
-   "type": "comprehension",
-   "question": "What is the new amount for the long-term-care special deduction per person?",
-   "options": [
-    "NT$200,000",
-    "NT$150,000",
-    "NT$180,000",
-    "NT$120,000"
-   ],
-   "answer": 2,
-   "explain_en": "The summary states the long-term-care special deduction was raised to NT$180,000 per person.",
-   "explain_zh": "摘要中說明長期照護特別扣除額提升至每人 NT$180,000。",
-   "news_title_en": "Year-end planning in focus under 2026's six individual-income-tax changes",
-   "id": "2026-12-07-09"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the phrase \"sticky inflation\" mean?",
-   "options": [
-    "Prices that keep rising and are hard to lower",
-    "Inflation that is caused by sticky notes",
-    "A temporary rise in inflation that will disappear quickly",
-    "Inflation that only affects sticky goods"
+    "00981A",
+    "00400A",
+    "00918",
+    "00919"
    ],
    "answer": 0,
-   "explain_en": "\"Sticky inflation\" refers to price increases that persist and are difficult to bring down.",
-   "explain_zh": "「sticky inflation」指的是物價持續上漲且不易降低的情況。",
-   "news_title_en": "Fed's final 2026 decision looms on December 9-10 with markets split",
-   "id": "2026-12-07-10"
+   "explain_en": "The summary says active product 00981A cut payouts about 25%.",
+   "explain_zh": "摘要中指出活躍型ETF 00981A 的派息減少約25%。",
+   "news_title_en": "Year-end ETF dividends split as payout quality takes center stage",
+   "id": "2026-12-08-05"
+  },
+  {
+   "type": "vocab",
+   "question": "In the article, what does the word “exemption” mean?",
+   "options": [
+    "A special tax rate for foreign investors",
+    "A reduction or removal of tax that you do not have to pay",
+    "A tax amount that must be paid",
+    "A penalty for late payment"
+   ],
+   "answer": 1,
+   "explain_en": "An exemption is a portion of income or value that is not subject to tax, so you don’t have to pay tax on that amount.",
+   "explain_zh": "「exemption」指的是免稅額，也就是不需要繳稅的那一部份。",
+   "news_title_en": "Estate and gift tax exemptions raised for 2027 as CPI threshold met",
+   "id": "2026-12-08-06"
   },
   {
    "type": "comprehension",
-   "question": "When is the Federal Reserve's last policy meeting of the year scheduled?",
+   "question": "What is the estate tax exemption amount for 2027 according to the summary?",
    "options": [
-    "December 12-13",
-    "December 9-10",
-    "December 15-16",
-    "December 7-8"
+    "NT$12.00 million",
+    "NT$14.92 million",
+    "NT$13.33 million",
+    "NT$16.50 million"
    ],
    "answer": 1,
-   "explain_en": "The summary states the final meeting is on December 9-10.",
-   "explain_zh": "摘要中說明最後一次會議安排在 12 月 9 日至 10 日。",
-   "news_title_en": "Fed's final 2026 decision looms on December 9-10 with markets split",
-   "id": "2026-12-07-11"
+   "explain_en": "The summary states the estate tax exemption rises to NT$14.92 million for inheritances occurring next year.",
+   "explain_zh": "摘要中說明遺產稅免稅額提升至 NT$14.92 百萬。",
+   "news_title_en": "Estate and gift tax exemptions raised for 2027 as CPI threshold met",
+   "id": "2026-12-08-07"
+  },
+  {
+   "type": "comprehension",
+   "question": "What was the 2026 GDP growth forecast after the central bank's update?",
+   "options": [
+    "11.48%",
+    "1.83%",
+    "2.03%",
+    "14.15%"
+   ],
+   "answer": 0,
+   "explain_en": "The summary says the bank raised its 2026 GDP growth forecast to 11.48%.",
+   "explain_zh": "摘要中指出，央行將 2026 年 GDP 成長預測調升至 11.48%。",
+   "news_title_en": "Central bank holds rates, lifts 2026 growth and inflation forecasts",
+   "id": "2026-12-08-08"
   }
  ]
 }
