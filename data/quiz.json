@@ -1,140 +1,185 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-10",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"plunges\" mean?",
+   "question": "In the summary, what does the word \"parred\" mean?",
    "options": [
-    "rises sharply",
-    "falls dramatically",
-    "remains unchanged",
-    "fluctuates slightly"
+    "Ignored",
+    "Reduced or decreased",
+    "Increased sharply",
+    "Held steady"
    ],
    "answer": 1,
-   "explain_en": "\"Plunges\" means to fall or drop quickly and sharply, as the index did.",
-   "explain_zh": "「plunges」在此指快速且大幅下跌，就像指數的表現一樣。",
-   "news_title_en": "TAIEX plunges 2,077 points, loses 39,000 as tech selloff deepens",
-   "id": "2026-12-08-00"
+   "explain_en": "\"Parred\" means investors reduced or cut their exposure.",
+   "explain_zh": "「parred」指的是投資人減少或削減持倉。",
+   "news_title_en": "Taiwan stocks close down 344 points as chip heavyweights retreat",
+   "id": "2026-12-10-00"
   },
   {
    "type": "comprehension",
-   "question": "How much net money did institutional investors sell during the two-session correction?",
+   "question": "What was the TAIEX level at the end of trading on Dec. 9?",
    "options": [
-    "NT$30.2 billion",
-    "NT$10.5 billion",
-    "NT$40.0 billion",
-    "NT$20.7 billion"
+    "38,000.00",
+    "39,000.00",
+    "38,633.29",
+    "37,500.00"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states the TAIEX ended at 38,633.29 points.",
+   "explain_zh": "摘要中說明台股指數收盤於 38,633.29 點。",
+   "news_title_en": "Taiwan stocks close down 344 points as chip heavyweights retreat",
+   "id": "2026-12-10-01"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the phrase \"in the firing line\" mean?",
+   "options": [
+    "Being scheduled for a meeting",
+    "Being praised for performance",
+    "Being directly targeted or at risk",
+    "Being ignored by investors"
+   ],
+   "answer": 2,
+   "explain_en": "\"In the firing line\" means being directly targeted or exposed to risk, as used to describe Taiwan's position in supply‑chain risk.",
+   "explain_zh": "「in the firing line」指的是直接受到威脅或風險，文中說台灣正處於供應鏈風險的焦點。",
+   "news_title_en": "TSMC falls about 4% after Nvidia reviews Taiwan chip shipments",
+   "id": "2026-12-10-02"
+  },
+  {
+   "type": "comprehension",
+   "question": "By how much did TSMC shares drop after Nvidia's review of chip shipments?",
+   "options": [
+    "About 2%",
+    "About 26%",
+    "About 4%",
+    "About 10%"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states that TSMC shares dropped roughly 4% after Nvidia's review.",
+   "explain_zh": "摘要中說明，Nvidia 檢視晶片出貨後，TSMC 股價大約下跌了 4%。",
+   "news_title_en": "TSMC falls about 4% after Nvidia reviews Taiwan chip shipments",
+   "id": "2026-12-10-03"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"leverage\" mean?",
+   "options": [
+    "Using borrowed money to increase investment returns",
+    "A method of measuring customer satisfaction",
+    "A government tax policy",
+    "A type of computer virus"
+   ],
+   "answer": 0,
+   "explain_en": "Here \"leverage\" refers to the use of borrowed funds to amplify potential gains or losses.",
+   "explain_zh": "此處的「leverage」指的是利用借款來放大投資的盈虧。",
+   "news_title_en": "FSC makes cybersecurity its top 2027 examination priority",
+   "id": "2026-12-10-04"
+  },
+  {
+   "type": "comprehension",
+   "question": "Which of the following was NOT listed as part of the FSC's 2027 examination focus?",
+   "options": [
+    "E‑payment operators",
+    "Information security",
+    "Foreign exchange rate policy",
+    "Leverage and credit risk"
+   ],
+   "answer": 2,
+   "explain_en": "The summary mentions information security, leverage and credit risk, and e‑payment operators, but does not mention foreign exchange rate policy.",
+   "explain_zh": "摘要中提到資訊安全、槓桿與信用風險、以及電子支付業者，未提及外匯政策。",
+   "news_title_en": "FSC makes cybersecurity its top 2027 examination priority",
+   "id": "2026-12-10-05"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"wring out\" mean?",
+   "options": [
+    "to protect from risk",
+    "to remove or eliminate",
+    "to invest heavily",
+    "to increase quickly"
+   ],
+   "answer": 1,
+   "explain_en": "Here \"wring out\" means to force out or eliminate something, i.e., to get rid of the capital bubbles.",
+   "explain_zh": "在文中「wring out」指的是把資本泡沫「擠出」或「消除」的意思。",
+   "news_title_en": "FSC moves to squeeze excess capital in life insurers, starting with health cover",
+   "id": "2026-12-10-06"
+  },
+  {
+   "type": "comprehension",
+   "question": "Which type of insurance is the first target of the regulator's review?",
+   "options": [
+    "Travel insurance",
+    "Health insurance",
+    "Life insurance",
+    "Auto insurance"
+   ],
+   "answer": 1,
+   "explain_en": "The summary states that health insurance is the first target of the regulator's push.",
+   "explain_zh": "摘要中說明，健康保險是監理機關首先要檢視的對象。",
+   "news_title_en": "FSC moves to squeeze excess capital in life insurers, starting with health cover",
+   "id": "2026-12-10-07"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"exemption\" mean?",
+   "options": [
+    "A type of investment",
+    "A tax that must be paid",
+    "A penalty for late payment",
+    "A reduction or removal of tax liability"
    ],
    "answer": 3,
-   "explain_en": "The summary states that institutional investors sold a net NT$20.7 billion.",
-   "explain_zh": "摘要中說明機構投資人淨賣出金額為新台幣20.7億元。",
-   "news_title_en": "TAIEX plunges 2,077 points, loses 39,000 as tech selloff deepens",
-   "id": "2026-12-08-01"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"issuance\" mean?",
-   "options": [
-    "A type of legal contract",
-    "The process of creating and distributing something",
-    "A method of measuring financial risk",
-    "The act of destroying a product"
-   ],
-   "answer": 1,
-   "explain_en": "\"Issuance\" refers to creating and distributing stablecoins.",
-   "explain_zh": "「issuance」指的是發行與分配穩定幣的過程。",
-   "news_title_en": "FSC advances stablecoin licensing framework, tightens AML rules",
-   "id": "2026-12-08-02"
+   "explain_en": "An exemption is a reduction or removal of tax that you do not have to pay.",
+   "explain_zh": "「exemption」指的是減免稅額，也就是不需要繳納的稅金。",
+   "news_title_en": "Estate and gift tax exemptions raised for 2027",
+   "id": "2026-12-10-08"
   },
   {
    "type": "comprehension",
-   "question": "What new action is the Financial Supervisory Commission taking regarding stablecoins?",
+   "question": "By how much did the estate‑tax exemption increase for 2027?",
    "options": [
-    "It is creating a licensing regime for stablecoin issuers",
-    "It is handing over regulation to private companies",
-    "It is removing all anti‑money‑laundering rules",
-    "It is banning all stablecoin transactions"
-   ],
-   "answer": 0,
-   "explain_en": "The summary says the FSC is establishing a licensing regime for stablecoin issuers.",
-   "explain_zh": "摘要指出，金融監督管理委員會正建立穩定幣發行者的許可制度。",
-   "news_title_en": "FSC advances stablecoin licensing framework, tightens AML rules",
-   "id": "2026-12-08-03"
-  },
-  {
-   "type": "vocab",
-   "question": "In the text, what does the word \"divergging\" mean?",
-   "options": [
-    "Moving apart or becoming different",
-    "Moving in the same direction",
-    "Increasing rapidly",
-    "Staying the same"
-   ],
-   "answer": 0,
-   "explain_en": "\"Diverging\" means the ETF distributions are moving apart, becoming different from each other.",
-   "explain_zh": "「diverging」表示ETF的分配走向不同，彼此分歧。",
-   "news_title_en": "Year-end ETF dividends split as payout quality takes center stage",
-   "id": "2026-12-08-04"
-  },
-  {
-   "type": "comprehension",
-   "question": "Which ETF cut its payout by about 25%?",
-   "options": [
-    "00981A",
-    "00400A",
-    "00918",
-    "00919"
-   ],
-   "answer": 0,
-   "explain_en": "The summary says active product 00981A cut payouts about 25%.",
-   "explain_zh": "摘要中指出活躍型ETF 00981A 的派息減少約25%。",
-   "news_title_en": "Year-end ETF dividends split as payout quality takes center stage",
-   "id": "2026-12-08-05"
-  },
-  {
-   "type": "vocab",
-   "question": "In the article, what does the word “exemption” mean?",
-   "options": [
-    "A special tax rate for foreign investors",
-    "A reduction or removal of tax that you do not have to pay",
-    "A tax amount that must be paid",
-    "A penalty for late payment"
-   ],
-   "answer": 1,
-   "explain_en": "An exemption is a portion of income or value that is not subject to tax, so you don’t have to pay tax on that amount.",
-   "explain_zh": "「exemption」指的是免稅額，也就是不需要繳稅的那一部份。",
-   "news_title_en": "Estate and gift tax exemptions raised for 2027 as CPI threshold met",
-   "id": "2026-12-08-06"
-  },
-  {
-   "type": "comprehension",
-   "question": "What is the estate tax exemption amount for 2027 according to the summary?",
-   "options": [
-    "NT$12.00 million",
+    "NT$1.59 million",
     "NT$14.92 million",
-    "NT$13.33 million",
-    "NT$16.50 million"
+    "NT$290,000",
+    "NT$2.73 million"
    ],
-   "answer": 1,
-   "explain_en": "The summary states the estate tax exemption rises to NT$14.92 million for inheritances occurring next year.",
-   "explain_zh": "摘要中說明遺產稅免稅額提升至 NT$14.92 百萬。",
-   "news_title_en": "Estate and gift tax exemptions raised for 2027 as CPI threshold met",
-   "id": "2026-12-08-07"
+   "answer": 0,
+   "explain_en": "The summary says the exemption rises to NT$14.92 million, up NT$1.59 million.",
+   "explain_zh": "摘要中說遺產稅免稅額提升至 1,492 萬元，增加了 159 萬元。",
+   "news_title_en": "Estate and gift tax exemptions raised for 2027",
+   "id": "2026-12-10-09"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"peg\" mean?",
+   "options": [
+    "to set or fix at a particular level",
+    "to cut down sharply",
+    "to remove from the market",
+    "to predict without data"
+   ],
+   "answer": 0,
+   "explain_en": "Here \"peg\" means to set or fix a number, such as the growth rate, at a specific value.",
+   "explain_zh": "這裡的「peg」指的是把數字（如成長率）固定在特定的值。",
+   "news_title_en": "Taiwan's 2026 GDP growth forecast raised to 13.28%, a near half-century high",
+   "id": "2026-12-10-10"
   },
   {
    "type": "comprehension",
-   "question": "What was the 2026 GDP growth forecast after the central bank's update?",
+   "question": "What was the projected growth rate for Taiwan in 2027 according to the summary?",
    "options": [
-    "11.48%",
-    "1.83%",
-    "2.03%",
-    "14.15%"
+    "10.42%",
+    "6.51%",
+    "13.28%",
+    "2.23%"
    ],
-   "answer": 0,
-   "explain_en": "The summary says the bank raised its 2026 GDP growth forecast to 11.48%.",
-   "explain_zh": "摘要中指出，央行將 2026 年 GDP 成長預測調升至 11.48%。",
-   "news_title_en": "Central bank holds rates, lifts 2026 growth and inflation forecasts",
-   "id": "2026-12-08-08"
+   "answer": 1,
+   "explain_en": "The summary states that the 2027 growth was set at 6.51%.",
+   "explain_zh": "摘要中說明 2027 年的成長率被設定為 6.51%。",
+   "news_title_en": "Taiwan's 2026 GDP growth forecast raised to 13.28%, a near half-century high",
+   "id": "2026-12-10-11"
   }
  ]
 }
