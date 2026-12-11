@@ -1,185 +1,185 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"parred\" mean?",
+   "question": "In the summary, what does the word \"ramp\" mean?",
    "options": [
-    "Ignored",
-    "Reduced or decreased",
-    "Increased sharply",
-    "Held steady"
+    "to lower prices",
+    "to increase production quickly",
+    "to hire more staff",
+    "to stop a project"
    ],
    "answer": 1,
-   "explain_en": "\"Parred\" means investors reduced or cut their exposure.",
-   "explain_zh": "「parred」指的是投資人減少或削減持倉。",
-   "news_title_en": "Taiwan stocks close down 344 points as chip heavyweights retreat",
-   "id": "2026-12-10-00"
+   "explain_en": "Here \"ramp\" means to increase production rapidly, as the N2 node is entering high-volume manufacturing.",
+   "explain_zh": "此處的「ramp」指快速提升產量，因為 N2 產品正進入大量製造階段。",
+   "news_title_en": "TSMC on track for ~44% full-year 2026 revenue growth as N2 ramps (2026-10-15)",
+   "id": "2026-12-11-00"
   },
   {
    "type": "comprehension",
-   "question": "What was the TAIEX level at the end of trading on Dec. 9?",
+   "question": "According to the summary, when is the A14 expected to start mass production?",
    "options": [
-    "38,000.00",
-    "39,000.00",
-    "38,633.29",
-    "37,500.00"
-   ],
-   "answer": 2,
-   "explain_en": "The summary states the TAIEX ended at 38,633.29 points.",
-   "explain_zh": "摘要中說明台股指數收盤於 38,633.29 點。",
-   "news_title_en": "Taiwan stocks close down 344 points as chip heavyweights retreat",
-   "id": "2026-12-10-01"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the phrase \"in the firing line\" mean?",
-   "options": [
-    "Being scheduled for a meeting",
-    "Being praised for performance",
-    "Being directly targeted or at risk",
-    "Being ignored by investors"
-   ],
-   "answer": 2,
-   "explain_en": "\"In the firing line\" means being directly targeted or exposed to risk, as used to describe Taiwan's position in supply‑chain risk.",
-   "explain_zh": "「in the firing line」指的是直接受到威脅或風險，文中說台灣正處於供應鏈風險的焦點。",
-   "news_title_en": "TSMC falls about 4% after Nvidia reviews Taiwan chip shipments",
-   "id": "2026-12-10-02"
-  },
-  {
-   "type": "comprehension",
-   "question": "By how much did TSMC shares drop after Nvidia's review of chip shipments?",
-   "options": [
-    "About 2%",
-    "About 26%",
-    "About 4%",
-    "About 10%"
-   ],
-   "answer": 2,
-   "explain_en": "The summary states that TSMC shares dropped roughly 4% after Nvidia's review.",
-   "explain_zh": "摘要中說明，Nvidia 檢視晶片出貨後，TSMC 股價大約下跌了 4%。",
-   "news_title_en": "TSMC falls about 4% after Nvidia reviews Taiwan chip shipments",
-   "id": "2026-12-10-03"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"leverage\" mean?",
-   "options": [
-    "Using borrowed money to increase investment returns",
-    "A method of measuring customer satisfaction",
-    "A government tax policy",
-    "A type of computer virus"
-   ],
-   "answer": 0,
-   "explain_en": "Here \"leverage\" refers to the use of borrowed funds to amplify potential gains or losses.",
-   "explain_zh": "此處的「leverage」指的是利用借款來放大投資的盈虧。",
-   "news_title_en": "FSC makes cybersecurity its top 2027 examination priority",
-   "id": "2026-12-10-04"
-  },
-  {
-   "type": "comprehension",
-   "question": "Which of the following was NOT listed as part of the FSC's 2027 examination focus?",
-   "options": [
-    "E‑payment operators",
-    "Information security",
-    "Foreign exchange rate policy",
-    "Leverage and credit risk"
-   ],
-   "answer": 2,
-   "explain_en": "The summary mentions information security, leverage and credit risk, and e‑payment operators, but does not mention foreign exchange rate policy.",
-   "explain_zh": "摘要中提到資訊安全、槓桿與信用風險、以及電子支付業者，未提及外匯政策。",
-   "news_title_en": "FSC makes cybersecurity its top 2027 examination priority",
-   "id": "2026-12-10-05"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"wring out\" mean?",
-   "options": [
-    "to protect from risk",
-    "to remove or eliminate",
-    "to invest heavily",
-    "to increase quickly"
-   ],
-   "answer": 1,
-   "explain_en": "Here \"wring out\" means to force out or eliminate something, i.e., to get rid of the capital bubbles.",
-   "explain_zh": "在文中「wring out」指的是把資本泡沫「擠出」或「消除」的意思。",
-   "news_title_en": "FSC moves to squeeze excess capital in life insurers, starting with health cover",
-   "id": "2026-12-10-06"
-  },
-  {
-   "type": "comprehension",
-   "question": "Which type of insurance is the first target of the regulator's review?",
-   "options": [
-    "Travel insurance",
-    "Health insurance",
-    "Life insurance",
-    "Auto insurance"
-   ],
-   "answer": 1,
-   "explain_en": "The summary states that health insurance is the first target of the regulator's push.",
-   "explain_zh": "摘要中說明，健康保險是監理機關首先要檢視的對象。",
-   "news_title_en": "FSC moves to squeeze excess capital in life insurers, starting with health cover",
-   "id": "2026-12-10-07"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"exemption\" mean?",
-   "options": [
-    "A type of investment",
-    "A tax that must be paid",
-    "A penalty for late payment",
-    "A reduction or removal of tax liability"
+    "2029",
+    "2026",
+    "2027",
+    "2028"
    ],
    "answer": 3,
-   "explain_en": "An exemption is a reduction or removal of tax that you do not have to pay.",
-   "explain_zh": "「exemption」指的是減免稅額，也就是不需要繳納的稅金。",
-   "news_title_en": "Estate and gift tax exemptions raised for 2027",
-   "id": "2026-12-10-08"
-  },
-  {
-   "type": "comprehension",
-   "question": "By how much did the estate‑tax exemption increase for 2027?",
-   "options": [
-    "NT$1.59 million",
-    "NT$14.92 million",
-    "NT$290,000",
-    "NT$2.73 million"
-   ],
-   "answer": 0,
-   "explain_en": "The summary says the exemption rises to NT$14.92 million, up NT$1.59 million.",
-   "explain_zh": "摘要中說遺產稅免稅額提升至 1,492 萬元，增加了 159 萬元。",
-   "news_title_en": "Estate and gift tax exemptions raised for 2027",
-   "id": "2026-12-10-09"
+   "explain_en": "The summary states that A14 is slated for risk production in 2027 and mass production in 2028.",
+   "explain_zh": "摘要中說明 A14 於 2027 年進行風險生產，2028 年開始大量生產。",
+   "news_title_en": "TSMC on track for ~44% full-year 2026 revenue growth as N2 ramps (2026-10-15)",
+   "id": "2026-12-11-01"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"peg\" mean?",
+   "question": "In the summary, what does the word \"issuance\" mean?",
    "options": [
-    "to set or fix at a particular level",
-    "to cut down sharply",
-    "to remove from the market",
-    "to predict without data"
+    "A government tax policy",
+    "The process of creating and distributing a financial product",
+    "A type of digital currency",
+    "A legal penalty for breaking rules"
    ],
-   "answer": 0,
-   "explain_en": "Here \"peg\" means to set or fix a number, such as the growth rate, at a specific value.",
-   "explain_zh": "這裡的「peg」指的是把數字（如成長率）固定在特定的值。",
-   "news_title_en": "Taiwan's 2026 GDP growth forecast raised to 13.28%, a near half-century high",
-   "id": "2026-12-10-10"
+   "answer": 1,
+   "explain_en": "\"Issuance\" refers to the act of creating and offering a financial instrument, such as a stablecoin, to the market.",
+   "explain_zh": "「issuance」指的是創造並發行金融產品（如穩定幣）的行為。",
+   "news_title_en": "Taiwan's FSC previews stablecoin issuance and management rules (2026-11)",
+   "id": "2026-12-11-02"
   },
   {
    "type": "comprehension",
-   "question": "What was the projected growth rate for Taiwan in 2027 according to the summary?",
+   "question": "What is the main purpose of the new draft regulations mentioned in the summary?",
    "options": [
-    "10.42%",
-    "6.51%",
-    "13.28%",
-    "2.23%"
+    "To increase taxes on financial institutions",
+    "To ban all digital assets in Taiwan",
+    "To promote offshore banking services",
+    "To create a formal supervisory framework for stablecoins"
+   ],
+   "answer": 3,
+   "explain_en": "The draft regulations aim to bring stablecoins under a formal supervisory framework, setting licensing and management rules.",
+   "explain_zh": "這些草案規範的目的是將穩定幣納入正式的監管框架，制定發行許可與管理規定。",
+   "news_title_en": "Taiwan's FSC previews stablecoin issuance and management rules (2026-11)",
+   "id": "2026-12-11-03"
+  },
+  {
+   "type": "vocab",
+   "question": "In the text, what does the phrase \"assets under management\" mean?",
+   "options": [
+    "The total cash a client keeps in a bank account",
+    "The amount of loans a bank has given out",
+    "The total value of investments that a firm manages for its clients",
+    "The yearly revenue of a bank"
+   ],
+   "answer": 2,
+   "explain_en": "It refers to the total market value of the assets that the wealth‑management scheme is handling for its customers.",
+   "explain_zh": "指的是該理財方案為客戶管理的資產總市值。",
+   "news_title_en": "Taiwan high-asset wealth-management AUM hits NT$2.08 trillion, up 50.6% (as of 2025-11)",
+   "id": "2026-12-11-04"
+  },
+  {
+   "type": "comprehension",
+   "question": "By how much did the high‑net‑worth wealth‑management AUM increase year‑on‑year?",
+   "options": [
+    "45.2%",
+    "55.0%",
+    "60.1%",
+    "50.6%"
+   ],
+   "answer": 3,
+   "explain_en": "The summary states a 50.63% year‑on‑year jump, which rounds to 50.6%.",
+   "explain_zh": "摘要中說明年增率為 50.63%，四捨五入即為 50.6%。",
+   "news_title_en": "Taiwan high-asset wealth-management AUM hits NT$2.08 trillion, up 50.6% (as of 2025-11)",
+   "id": "2026-12-11-05"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"deemed\" mean in the phrase \"deemed estate\"?",
+   "options": [
+    "considered as legally existing",
+    "given as a gift",
+    "ignored by the law",
+    "sold at market price"
+   ],
+   "answer": 0,
+   "explain_en": "Here \"deemed\" means that the assets are treated as if they are part of the estate, even though they were gifted before death.",
+   "explain_zh": "這裡的「deemed」指的是這些資產被視為遺產的一部份，雖然是生前贈與的。",
+   "news_title_en": "Taiwan amends estate-tax treatment of gifts made within two years of death (2026-08-21)",
+   "id": "2026-12-11-06"
+  },
+  {
+   "type": "comprehension",
+   "question": "According to the summary, who will now bear the estate-tax burden for property gifted within two years of death?",
+   "options": [
+    "The recipient of the gift",
+    "The government",
+    "The spouse only",
+    "The original owner"
+   ],
+   "answer": 0,
+   "explain_en": "The amendment shifts the tax responsibility to the person who receives the gifted property.",
+   "explain_zh": "稅負會轉移到收到贈與財產的人身上。",
+   "news_title_en": "Taiwan amends estate-tax treatment of gifts made within two years of death (2026-08-21)",
+   "id": "2026-12-11-07"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"forecast\" mean?",
+   "options": [
+    "A government regulation",
+    "A past event that already happened",
+    "A type of financial transaction",
+    "A prediction about future economic conditions"
+   ],
+   "answer": 3,
+   "explain_en": "Here \"forecast\" refers to a prediction of future growth or inflation made by the central bank.",
+   "explain_zh": "在此「forecast」指的是央行對未來經濟成長或通膨的預測。",
+   "news_title_en": "Taiwan's central bank holds rates for a 10th straight meeting, flags 'hot external, mild domestic' economy (2026-09-17)",
+   "id": "2026-12-11-08"
+  },
+  {
+   "type": "comprehension",
+   "question": "How many consecutive meetings has Taiwan's central bank kept policy rates unchanged?",
+   "options": [
+    "Ten",
+    "Nine",
+    "Eleven",
+    "Eight"
+   ],
+   "answer": 0,
+   "explain_en": "The summary states the rates were left unchanged for a tenth consecutive meeting.",
+   "explain_zh": "摘要中說利率已連續第十次維持不變。",
+   "news_title_en": "Taiwan's central bank holds rates for a 10th straight meeting, flags 'hot external, mild domestic' economy (2026-09-17)",
+   "id": "2026-12-11-09"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"dissenting\" mean?",
+   "options": [
+    "Agreeing with the majority",
+    "Voting against the proposal",
+    "Supporting the decision",
+    "Being undecided"
    ],
    "answer": 1,
-   "explain_en": "The summary states that the 2027 growth was set at 6.51%.",
-   "explain_zh": "摘要中說明 2027 年的成長率被設定為 6.51%。",
-   "news_title_en": "Taiwan's 2026 GDP growth forecast raised to 13.28%, a near half-century high",
-   "id": "2026-12-10-11"
+   "explain_en": "\"Dissenting\" means voting against the proposal. In the text three voters were dissenting, so they voted no.",
+   "explain_zh": "「dissenting」指的是投票反對提案。文中說有三位投票者持不同意見，即投了反對票。",
+   "news_title_en": "Fed cut rates in December 2025 but signaled a cautious 2026 path (2025-12)",
+   "id": "2026-12-11-10"
+  },
+  {
+   "type": "comprehension",
+   "question": "How many rate cuts did the Fed's dot plot indicate for 2026?",
+   "options": [
+    "One",
+    "Three",
+    "Two",
+    "Zero"
+   ],
+   "answer": 0,
+   "explain_en": "The dot plot pointed to just one cut in 2026, as stated in the summary.",
+   "explain_zh": "點陣圖顯示2026年只會有一次降息，正如摘要所述。",
+   "news_title_en": "Fed cut rates in December 2025 but signaled a cautious 2026 path (2025-12)",
+   "id": "2026-12-11-11"
   }
  ]
 }
