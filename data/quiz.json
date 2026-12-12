@@ -1,185 +1,170 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"ramp\" mean?",
+   "question": "In the text, what does the phrase \"capacity expansion\" mean?",
    "options": [
-    "to lower prices",
-    "to increase production quickly",
-    "to hire more staff",
-    "to stop a project"
+    "Reducing the number of employees",
+    "Lowering product prices",
+    "Closing down factories",
+    "Increasing the amount of production ability"
    ],
-   "answer": 1,
-   "explain_en": "Here \"ramp\" means to increase production rapidly, as the N2 node is entering high-volume manufacturing.",
-   "explain_zh": "此處的「ramp」指快速提升產量，因為 N2 產品正進入大量製造階段。",
-   "news_title_en": "TSMC on track for ~44% full-year 2026 revenue growth as N2 ramps (2026-10-15)",
-   "id": "2026-12-11-00"
+   "answer": 3,
+   "explain_en": "It refers to adding more production capacity, i.e., increasing how many chips can be made.",
+   "explain_zh": "指的是擴大產能，也就是提升可製造晶片的數量。",
+   "news_title_en": "Taiwan's 2026 semiconductor output value seen topping NT$9.1 trillion, up 40.9% (2026-10-29)",
+   "id": "2026-12-12-00"
   },
   {
    "type": "comprehension",
-   "question": "According to the summary, when is the A14 expected to start mass production?",
+   "question": "According to the summary, by what percentage is Taiwan's semiconductor output value expected to increase in 2026?",
    "options": [
-    "2029",
-    "2026",
-    "2027",
-    "2028"
+    "40.9%",
+    "10%",
+    "55%",
+    "25%"
    ],
-   "answer": 3,
-   "explain_en": "The summary states that A14 is slated for risk production in 2027 and mass production in 2028.",
-   "explain_zh": "摘要中說明 A14 於 2027 年進行風險生產，2028 年開始大量生產。",
-   "news_title_en": "TSMC on track for ~44% full-year 2026 revenue growth as N2 ramps (2026-10-15)",
-   "id": "2026-12-11-01"
+   "answer": 0,
+   "explain_en": "The summary states a 40.9% jump in output value for 2026.",
+   "explain_zh": "摘要中說明2026年的產值將上升40.9%。",
+   "news_title_en": "Taiwan's 2026 semiconductor output value seen topping NT$9.1 trillion, up 40.9% (2026-10-29)",
+   "id": "2026-12-12-01"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"issuance\" mean?",
+   "question": "In the summary, what does the word \"tightening\" mean?",
    "options": [
-    "A government tax policy",
-    "The process of creating and distributing a financial product",
-    "A type of digital currency",
-    "A legal penalty for breaking rules"
-   ],
-   "answer": 1,
-   "explain_en": "\"Issuance\" refers to the act of creating and offering a financial instrument, such as a stablecoin, to the market.",
-   "explain_zh": "「issuance」指的是創造並發行金融產品（如穩定幣）的行為。",
-   "news_title_en": "Taiwan's FSC previews stablecoin issuance and management rules (2026-11)",
-   "id": "2026-12-11-02"
-  },
-  {
-   "type": "comprehension",
-   "question": "What is the main purpose of the new draft regulations mentioned in the summary?",
-   "options": [
-    "To increase taxes on financial institutions",
-    "To ban all digital assets in Taiwan",
-    "To promote offshore banking services",
-    "To create a formal supervisory framework for stablecoins"
-   ],
-   "answer": 3,
-   "explain_en": "The draft regulations aim to bring stablecoins under a formal supervisory framework, setting licensing and management rules.",
-   "explain_zh": "這些草案規範的目的是將穩定幣納入正式的監管框架，制定發行許可與管理規定。",
-   "news_title_en": "Taiwan's FSC previews stablecoin issuance and management rules (2026-11)",
-   "id": "2026-12-11-03"
-  },
-  {
-   "type": "vocab",
-   "question": "In the text, what does the phrase \"assets under management\" mean?",
-   "options": [
-    "The total cash a client keeps in a bank account",
-    "The amount of loans a bank has given out",
-    "The total value of investments that a firm manages for its clients",
-    "The yearly revenue of a bank"
+    "Loosening regulations",
+    "Reducing staff",
+    "Making rules stricter",
+    "Increasing profits"
    ],
    "answer": 2,
-   "explain_en": "It refers to the total market value of the assets that the wealth‑management scheme is handling for its customers.",
-   "explain_zh": "指的是該理財方案為客戶管理的資產總市值。",
-   "news_title_en": "Taiwan high-asset wealth-management AUM hits NT$2.08 trillion, up 50.6% (as of 2025-11)",
-   "id": "2026-12-11-04"
+   "explain_en": "\"Tightening\" refers to the regulator making the rules stricter and more demanding.",
+   "explain_zh": "「tightening」在此指監管機關把規則收緊、變得更嚴格。",
+   "news_title_en": "Taiwan bank penalties jump 58% year-on-year in first three quarters of 2026",
+   "id": "2026-12-12-02"
   },
   {
    "type": "comprehension",
-   "question": "By how much did the high‑net‑worth wealth‑management AUM increase year‑on‑year?",
+   "question": "How many penalty cases did banks have in the first three quarters of 2026?",
    "options": [
-    "45.2%",
-    "55.0%",
-    "60.1%",
-    "50.6%"
-   ],
-   "answer": 3,
-   "explain_en": "The summary states a 50.63% year‑on‑year jump, which rounds to 50.6%.",
-   "explain_zh": "摘要中說明年增率為 50.63%，四捨五入即為 50.6%。",
-   "news_title_en": "Taiwan high-asset wealth-management AUM hits NT$2.08 trillion, up 50.6% (as of 2025-11)",
-   "id": "2026-12-11-05"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"deemed\" mean in the phrase \"deemed estate\"?",
-   "options": [
-    "considered as legally existing",
-    "given as a gift",
-    "ignored by the law",
-    "sold at market price"
-   ],
-   "answer": 0,
-   "explain_en": "Here \"deemed\" means that the assets are treated as if they are part of the estate, even though they were gifted before death.",
-   "explain_zh": "這裡的「deemed」指的是這些資產被視為遺產的一部份，雖然是生前贈與的。",
-   "news_title_en": "Taiwan amends estate-tax treatment of gifts made within two years of death (2026-08-21)",
-   "id": "2026-12-11-06"
-  },
-  {
-   "type": "comprehension",
-   "question": "According to the summary, who will now bear the estate-tax burden for property gifted within two years of death?",
-   "options": [
-    "The recipient of the gift",
-    "The government",
-    "The spouse only",
-    "The original owner"
-   ],
-   "answer": 0,
-   "explain_en": "The amendment shifts the tax responsibility to the person who receives the gifted property.",
-   "explain_zh": "稅負會轉移到收到贈與財產的人身上。",
-   "news_title_en": "Taiwan amends estate-tax treatment of gifts made within two years of death (2026-08-21)",
-   "id": "2026-12-11-07"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"forecast\" mean?",
-   "options": [
-    "A government regulation",
-    "A past event that already happened",
-    "A type of financial transaction",
-    "A prediction about future economic conditions"
-   ],
-   "answer": 3,
-   "explain_en": "Here \"forecast\" refers to a prediction of future growth or inflation made by the central bank.",
-   "explain_zh": "在此「forecast」指的是央行對未來經濟成長或通膨的預測。",
-   "news_title_en": "Taiwan's central bank holds rates for a 10th straight meeting, flags 'hot external, mild domestic' economy (2026-09-17)",
-   "id": "2026-12-11-08"
-  },
-  {
-   "type": "comprehension",
-   "question": "How many consecutive meetings has Taiwan's central bank kept policy rates unchanged?",
-   "options": [
-    "Ten",
-    "Nine",
-    "Eleven",
-    "Eight"
-   ],
-   "answer": 0,
-   "explain_en": "The summary states the rates were left unchanged for a tenth consecutive meeting.",
-   "explain_zh": "摘要中說利率已連續第十次維持不變。",
-   "news_title_en": "Taiwan's central bank holds rates for a 10th straight meeting, flags 'hot external, mild domestic' economy (2026-09-17)",
-   "id": "2026-12-11-09"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"dissenting\" mean?",
-   "options": [
-    "Agreeing with the majority",
-    "Voting against the proposal",
-    "Supporting the decision",
-    "Being undecided"
+    "12",
+    "18",
+    "24",
+    "30"
    ],
    "answer": 1,
-   "explain_en": "\"Dissenting\" means voting against the proposal. In the text three voters were dissenting, so they voted no.",
-   "explain_zh": "「dissenting」指的是投票反對提案。文中說有三位投票者持不同意見，即投了反對票。",
-   "news_title_en": "Fed cut rates in December 2025 but signaled a cautious 2026 path (2025-12)",
-   "id": "2026-12-11-10"
+   "explain_en": "The summary states that banks had 18 cases of penalties.",
+   "explain_zh": "摘要中說明銀行在2026年前三季有 18 件罰款案件。",
+   "news_title_en": "Taiwan bank penalties jump 58% year-on-year in first three quarters of 2026",
+   "id": "2026-12-12-03"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word “engine” mean?",
+   "options": [
+    "a person who drives a car",
+    "a factor that drives growth",
+    "a machine that produces power",
+    "a type of financial instrument"
+   ],
+   "answer": 1,
+   "explain_en": "Here “engine” is used metaphorically to mean a driving force behind growth.",
+   "explain_zh": "此處的「engine」是比喻，指推動成長的動力。",
+   "news_title_en": "ETFs and high-net-worth clients drive Taiwan wealth-management growth (2026)",
+   "id": "2026-12-12-04"
   },
   {
    "type": "comprehension",
-   "question": "How many rate cuts did the Fed's dot plot indicate for 2026?",
+   "question": "How many individuals held NT$100 million‑plus assets in 2025?",
    "options": [
-    "One",
-    "Three",
-    "Two",
-    "Zero"
+    "124,000",
+    "150,000",
+    "118,000",
+    "93,000"
+   ],
+   "answer": 2,
+   "explain_en": "The summary says the number rose to about 118,000 in 2025.",
+   "explain_zh": "摘要中提到2025年持有1億新台幣以上資產的人數約為118,000人。",
+   "news_title_en": "ETFs and high-net-worth clients drive Taiwan wealth-management growth (2026)",
+   "id": "2026-12-12-05"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the term \"pro‑rata\" mean?",
+   "options": [
+    "Divided proportionally according to each person's share",
+    "Paid in a lump sum after death",
+    "Ignored because it is not relevant",
+    "Given completely to one person only"
    ],
    "answer": 0,
-   "explain_en": "The dot plot pointed to just one cut in 2026, as stated in the summary.",
-   "explain_zh": "點陣圖顯示2026年只會有一次降息，正如摘要所述。",
-   "news_title_en": "Fed cut rates in December 2025 but signaled a cautious 2026 path (2025-12)",
-   "id": "2026-12-11-11"
+   "explain_en": "\"Pro‑rata\" means the amount is divided proportionally based on each party's share.",
+   "explain_zh": "「pro‑rata」指的是依比例分配，各自按份額分配金額。",
+   "news_title_en": "Taiwan amends estate-tax treatment of gifts made within two years of death (2026-08-21)",
+   "id": "2026-12-12-06"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"inflation\" mean?",
+   "options": [
+    "The amount of oil produced by a country",
+    "A rise in the general price level of goods and services",
+    "A measure of how fast the stock market grows",
+    "A decrease in the amount of money in the economy"
+   ],
+   "answer": 1,
+   "explain_en": "Inflation is the increase in overall prices, which the summary mentions as a risk from high oil prices.",
+   "explain_zh": "通膨指的是整體物價上漲，文中說油價高會帶來通膨風險。",
+   "news_title_en": "Taiwan's central bank holds rates for a 10th straight meeting, lifts growth and CPI forecasts (2026-09-17)",
+   "id": "2026-12-12-07"
+  },
+  {
+   "type": "comprehension",
+   "question": "How many consecutive meetings has Taiwan's central bank kept the policy rate unchanged?",
+   "options": [
+    "9 times",
+    "8 times",
+    "11 times",
+    "10 times"
+   ],
+   "answer": 3,
+   "explain_en": "The summary states the rate was left unchanged for a tenth consecutive meeting.",
+   "explain_zh": "摘要說央行連續第十次維持利率不變。",
+   "news_title_en": "Taiwan's central bank holds rates for a 10th straight meeting, lifts growth and CPI forecasts (2026-09-17)",
+   "id": "2026-12-12-08"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the phrase \"over‑tightening\" mean?",
+   "options": [
+    "Making monetary policy too restrictive",
+    "Expanding the money supply",
+    "Lowering interest rates",
+    "Increasing government spending"
+   ],
+   "answer": 0,
+   "explain_en": "\"Over‑tightening\" refers to the Fed making policy too strict, such as raising rates too much, which could slow the economy.",
+   "explain_zh": "「過度緊縮」指的是央行政策過於嚴格，例如升息過高，可能會導致經濟放緩。",
+   "news_title_en": "US Fed raises rates to 4.00%-4.25% in December; US equities whipsaw (2026-12-11)",
+   "id": "2026-12-12-09"
+  },
+  {
+   "type": "comprehension",
+   "question": "How many times did the Fed raise rates in 2026 according to the summary?",
+   "options": [
+    "Four times",
+    "Twice",
+    "Once",
+    "Three times"
+   ],
+   "answer": 1,
+   "explain_en": "The summary says the December hike was the Fed's second rate increase of 2026.",
+   "explain_zh": "摘要中提到12 月的加息是美聯儲在 2026 年的第二次加息。",
+   "news_title_en": "US Fed raises rates to 4.00%-4.25% in December; US equities whipsaw (2026-12-11)",
+   "id": "2026-12-12-10"
   }
  ]
 }
