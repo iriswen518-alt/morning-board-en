@@ -1,185 +1,185 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"slumped\" mean?",
+   "question": "In the summary, what does the phrase \"limit-down\" mean?",
    "options": [
-    "rose sharply",
-    "moved sideways",
-    "fell sharply",
-    "stayed the same"
+    "Stocks that increased in value the most",
+    "Stocks that were sold by foreign investors",
+    "Stocks that fell to the lowest price allowed for the day",
+    "Stocks that were not traded at all"
    ],
    "answer": 2,
-   "explain_en": "\"Slumped\" means the index fell sharply, as stated in the text.",
-   "explain_zh": "「slumped」在文中表示指數大幅下跌。",
-   "news_title_en": "TAIEX pressured as chip weakness and AI-financing worries weigh",
-   "id": "2026-12-13-00"
+   "explain_en": "\"Limit-down\" refers to stocks that hit the daily price floor and cannot trade lower.",
+   "explain_zh": "「limit-down」指的是股票跌到當天允許的最低價格，無法再繼續下跌。",
+   "news_title_en": "TAIEX crashes 2,065 points to 36,814 on Friday, its 6th-largest point drop",
+   "id": "2026-12-14-00"
   },
   {
    "type": "comprehension",
-   "question": "According to the summary, which company's ADR fell sharply and dragged down other tech stocks?",
+   "question": "How much did the TSMC stock price drop on that day?",
    "options": [
-    "Intel",
-    "Nvidia",
-    "Samsung",
-    "TSMC"
+    "2,065.73 points",
+    "8.17%",
+    "5.31%",
+    "4.74%"
    ],
    "answer": 3,
-   "explain_en": "The summary says TSMC's ADR fell sharply, pulling down heavyweight tech names.",
-   "explain_zh": "摘要中提到台積電（TSMC）的 ADR 大幅下跌，拖累了其他大型科技股。",
-   "news_title_en": "TAIEX pressured as chip weakness and AI-financing worries weigh",
-   "id": "2026-12-13-01"
+   "explain_en": "The summary states that TSMC fell 4.74% to NT$2,010.",
+   "explain_zh": "摘要中說明台積電下跌了4.74%，收在2,010新台幣。",
+   "news_title_en": "TAIEX crashes 2,065 points to 36,814 on Friday, its 6th-largest point drop",
+   "id": "2026-12-14-01"
   },
   {
    "type": "vocab",
-   "question": "In the news summary, what does the word \"consolidated\" mean?",
+   "question": "In the summary, what does the word \"robust\" mean?",
    "options": [
-    "deleted from the report",
-    "predicted for the future",
-    "separated into parts",
-    "combined into one total"
+    "Slow and declining",
+    "Strong and healthy",
+    "Uncertain and risky",
+    "Very cheap"
    ],
-   "answer": 3,
-   "explain_en": "\"Consolidated revenue\" means the total revenue after adding together all the company's business units.",
-   "explain_zh": "「合併營收」指的是把公司所有事業部門的營收加總成一個總額。",
-   "news_title_en": "TSMC November revenue eases from peak but surges 63.5% on year",
-   "id": "2026-12-13-02"
+   "answer": 1,
+   "explain_en": "The summary says demand remains robust, meaning it is strong and continues to grow.",
+   "explain_zh": "文中說需求仍然 robust，表示需求強勁、持續增長。",
+   "news_title_en": "TSMC November revenue hits NT$561.9bn, second-highest month ever",
+   "id": "2026-12-14-02"
   },
   {
    "type": "comprehension",
-   "question": "By how much did TSMC's November 2026 revenue increase compared to the same month last year?",
+   "question": "What was TSMC's year‑on‑year revenue growth percentage for November?",
    "options": [
     "63.5%",
-    "0%",
     "45.3%",
-    "4.3%"
+    "4.3%",
+    "56.2%"
    ],
    "answer": 0,
-   "explain_en": "The summary states that November revenue was up 63.5% year‑on‑year.",
-   "explain_zh": "摘要中說明，十一月營收較去年同期成長了63.5%。",
-   "news_title_en": "TSMC November revenue eases from peak but surges 63.5% on year",
-   "id": "2026-12-13-03"
+   "explain_en": "The summary states November sales were up 63.5% year‑on‑year.",
+   "explain_zh": "摘要中提到 11 月營收較去年同期成長 63.5%。",
+   "news_title_en": "TSMC November revenue hits NT$561.9bn, second-highest month ever",
+   "id": "2026-12-14-03"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"streamline\" mean?",
+   "question": "In the summary, what does the phrase \"risk‑off sentiment\" mean?",
    "options": [
-    "Make something simpler and more efficient",
-    "Make something more expensive",
-    "Make something slower",
-    "Make something larger"
-   ],
-   "answer": 0,
-   "explain_en": "\"Streamline\" means to simplify a process and make it work more efficiently.",
-   "explain_zh": "「streamline」指的是簡化流程，使其更有效率。",
-   "news_title_en": "FSC unveils package of new measures for 2026-2027",
-   "id": "2026-12-13-04"
-  },
-  {
-   "type": "comprehension",
-   "question": "When is the online pickup system for shareholder‑meeting gifts planned to start?",
-   "options": [
-    "February",
-    "January",
-    "April",
-    "March"
-   ],
-   "answer": 3,
-   "explain_en": "The summary states the system will launch in March.",
-   "explain_zh": "摘要中說明該系統將於三月上線。",
-   "news_title_en": "FSC unveils package of new measures for 2026-2027",
-   "id": "2026-12-13-05"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"cohort\" mean?",
-   "options": [
-    "a single person",
-    "a group of people",
-    "a profit margin",
-    "a fiscal year"
-   ],
-   "answer": 1,
-   "explain_en": "Here \"cohort\" refers to a group of people who share a characteristic, i.e., the high‑net‑worth individuals.",
-   "explain_zh": "這裡的 \"cohort\" 指的是一群具有相同特徵的人，也就是高淨值族群。",
-   "news_title_en": "High-net-worth population and wealth expand rapidly",
-   "id": "2026-12-13-06"
-  },
-  {
-   "type": "comprehension",
-   "question": "According to the study, how many people are expected to be in Taiwan's over‑NT$100m high‑net‑worth cohort in 2026?",
-   "options": [
-    "200,000",
-    "124,000",
-    "100,000",
-    "150,000"
-   ],
-   "answer": 1,
-   "explain_en": "The summary states the cohort will grow to about 124,000 people by 2026.",
-   "explain_zh": "摘要中說到到2026年，這個高淨值族群大約會有124,000人。",
-   "news_title_en": "High-net-worth population and wealth expand rapidly",
-   "id": "2026-12-13-07"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"exemption\" mean?",
-   "options": [
-    "A type of investment",
-    "A tax that must be paid",
-    "A penalty for late payment",
-    "A reduction or removal of tax"
-   ],
-   "answer": 3,
-   "explain_en": "The summary says the estate‑tax exemption rises, meaning the amount of income that is not taxed is increased.",
-   "explain_zh": "文中說遺產稅免稅額提升，表示不需要繳稅的金額增加了。",
-   "news_title_en": "Estate and gift tax exemptions rise from 2027",
-   "id": "2026-12-13-08"
-  },
-  {
-   "type": "comprehension",
-   "question": "When will the new estate‑tax exemption of NT$14.92 million take effect?",
-   "options": [
-    "January 1, 2027",
-    "January 1, 2026",
-    "January 1, 2025",
-    "January 1, 2028"
-   ],
-   "answer": 0,
-   "explain_en": "The summary states the changes apply to cases arising from Jan 1 2027 (ROC year 116).",
-   "explain_zh": "摘要說明，從 2027 年 1 月 1 日（民國 116 年）起，遺產稅免稅額提升。",
-   "news_title_en": "Estate and gift tax exemptions rise from 2027",
-   "id": "2026-12-13-09"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the phrase \"hawkish\" mean?",
-   "options": [
-    "More likely to buy stocks",
-    "More likely to cut taxes",
-    "More likely to raise interest rates",
-    "More likely to lower interest rates"
+    "Investors are feeling more confident and willing to take chances",
+    "Investors are ignoring market news altogether",
+    "Investors are avoiding risky assets and preferring safer ones",
+    "Investors are looking for higher returns by buying risky stocks"
    ],
    "answer": 2,
-   "explain_en": "\"Hawkish\" describes a stance that favors higher interest rates to control inflation.",
-   "explain_zh": "「hawkish」指的是傾向提高利率以抑制通膨的立場。",
-   "news_title_en": "Fed hikes a quarter point and turns more hawkish for 2027",
-   "id": "2026-12-13-10"
+   "explain_en": "The text says risk‑off sentiment weighed on life insurers, meaning investors were avoiding risk and moving to safer assets.",
+   "explain_zh": "文中說 risk‑off sentiment 壓低了壽險公司，表示投資人傾向迴避風險、偏好較安全的資產。",
+   "news_title_en": "Financial-stock index slumps 13.36% in November, ending a seven-month winning streak",
+   "id": "2026-12-14-04"
   },
   {
    "type": "comprehension",
-   "question": "What was the US CPI rate in November according to the summary?",
+   "question": "How much did the financial sector index drop in November?",
    "options": [
-    "4.0% year-on-year",
-    "3.7% year-on-year",
-    "2.5% year-on-year",
-    "5.2% year-on-year"
+    "13.36%",
+    "7.00%",
+    "10.25%",
+    "5.50%"
+   ],
+   "answer": 0,
+   "explain_en": "The summary states the financial sector index dropped 13.36% in November.",
+   "explain_zh": "摘要中說明金融板塊指數在十一月下跌了 13.36%。",
+   "news_title_en": "Financial-stock index slumps 13.36% in November, ending a seven-month winning streak",
+   "id": "2026-12-14-05"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"defensive\" mean?",
+   "options": [
+    "Related to the military",
+    "Aggressive and risky",
+    "Showing strong growth",
+    "Trying to protect against risk"
+   ],
+   "answer": 3,
+   "explain_en": "Here \"defensive\" describes investors choosing safer, lower‑risk assets like high‑dividend ETFs to protect their money.",
+   "explain_zh": "「defensive」在此指投資人選擇較安全、低風險的資產，以保護資金。",
+   "news_title_en": "Investors pile into high-dividend ETFs as haven; total ETF holders top 21 million",
+   "id": "2026-12-14-06"
+  },
+  {
+   "type": "comprehension",
+   "question": "How many regular‑savings accounts did Yuanta High Dividend add in one month?",
+   "options": [
+    "About 21,000",
+    "About 16,000",
+    "About 9,190",
+    "About 5,600"
    ],
    "answer": 1,
-   "explain_en": "The summary states that November US CPI stayed stubborn at 3.7% year-on-year.",
-   "explain_zh": "摘要中說明，11 月的美國 CPI 年增率為 3.7%。",
-   "news_title_en": "Fed hikes a quarter point and turns more hawkish for 2027",
-   "id": "2026-12-13-11"
+   "explain_en": "The summary states Yuanta High Dividend added about 16,000 regular‑savings accounts in one month, a record.",
+   "explain_zh": "摘要中說元大高股息在一個月內新增約 16,000 個定期儲蓄戶口，創下新高。",
+   "news_title_en": "Investors pile into high-dividend ETFs as haven; total ETF holders top 21 million",
+   "id": "2026-12-14-07"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"folded\" mean?",
+   "options": [
+    "folded into a paper shape",
+    "collapsed completely",
+    "included as part of",
+    "wrapped tightly"
+   ],
+   "answer": 2,
+   "explain_en": "Here \"folded into the taxable estate\" means the gifted assets are included as part of the estate for tax purposes.",
+   "explain_zh": "這裡的「folded」指的是把贈與的資產算入遺產中，視為遺產的一部份。",
+   "news_title_en": "Estate-tax reform reshapes \"deemed estate\" gifts; Finance Ministry drafts implementing rules",
+   "id": "2026-12-14-08"
+  },
+  {
+   "type": "comprehension",
+   "question": "According to the new rule, who pays the tax on gifts made within two years before death?",
+   "options": [
+    "The donor pays the tax before death",
+    "All heirs pay the tax together",
+    "Each recipient pays tax proportionally to what they received",
+    "The government pays the tax"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states the tax is now borne by each recipient in proportion to what they received.",
+   "explain_zh": "摘要說明，稅金改由每位受贈人依其收到的金額比例負擔。",
+   "news_title_en": "Estate-tax reform reshapes \"deemed estate\" gifts; Finance Ministry drafts implementing rules",
+   "id": "2026-12-14-09"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the phrase \"benchmark rate\" mean?",
+   "options": [
+    "A temporary promotional rate for loans",
+    "A rate used only for foreign exchange transactions",
+    "The lowest interest rate a bank can offer",
+    "The main interest rate set by the central bank"
+   ],
+   "answer": 3,
+   "explain_en": "The benchmark rate is the primary interest rate that the Federal Reserve sets to guide other rates in the economy.",
+   "explain_zh": "基準利率是美聯儲設定的主要利率，用來影響其他市場利率。",
+   "news_title_en": "Fed raises rates to 4.00%–4.25% in unanimous vote, dot plot signals more hikes in 2027",
+   "id": "2026-12-14-10"
+  },
+  {
+   "type": "comprehension",
+   "question": "How many times did the Federal Reserve raise rates in 2023 according to the summary?",
+   "options": [
+    "Once",
+    "Three times",
+    "Twice",
+    "Four times"
+   ],
+   "answer": 2,
+   "explain_en": "The summary says the Fed raised rates in September and again in December, making it two increases this year.",
+   "explain_zh": "摘要提到美聯儲在九月和十二月各加息一次，全年共加息兩次。",
+   "news_title_en": "Fed raises rates to 4.00%–4.25% in unanimous vote, dot plot signals more hikes in 2027",
+   "id": "2026-12-14-11"
   }
  ]
 }
