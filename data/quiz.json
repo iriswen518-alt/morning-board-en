@@ -1,185 +1,185 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the phrase \"limit-down\" mean?",
+   "question": "In the summary, what does the word \"rebound\" mean?",
    "options": [
-    "Stocks that increased in value the most",
-    "Stocks that were sold by foreign investors",
-    "Stocks that fell to the lowest price allowed for the day",
-    "Stocks that were not traded at all"
-   ],
-   "answer": 2,
-   "explain_en": "\"Limit-down\" refers to stocks that hit the daily price floor and cannot trade lower.",
-   "explain_zh": "「limit-down」指的是股票跌到當天允許的最低價格，無法再繼續下跌。",
-   "news_title_en": "TAIEX crashes 2,065 points to 36,814 on Friday, its 6th-largest point drop",
-   "id": "2026-12-14-00"
-  },
-  {
-   "type": "comprehension",
-   "question": "How much did the TSMC stock price drop on that day?",
-   "options": [
-    "2,065.73 points",
-    "8.17%",
-    "5.31%",
-    "4.74%"
-   ],
-   "answer": 3,
-   "explain_en": "The summary states that TSMC fell 4.74% to NT$2,010.",
-   "explain_zh": "摘要中說明台積電下跌了4.74%，收在2,010新台幣。",
-   "news_title_en": "TAIEX crashes 2,065 points to 36,814 on Friday, its 6th-largest point drop",
-   "id": "2026-12-14-01"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"robust\" mean?",
-   "options": [
-    "Slow and declining",
-    "Strong and healthy",
-    "Uncertain and risky",
-    "Very cheap"
-   ],
-   "answer": 1,
-   "explain_en": "The summary says demand remains robust, meaning it is strong and continues to grow.",
-   "explain_zh": "文中說需求仍然 robust，表示需求強勁、持續增長。",
-   "news_title_en": "TSMC November revenue hits NT$561.9bn, second-highest month ever",
-   "id": "2026-12-14-02"
-  },
-  {
-   "type": "comprehension",
-   "question": "What was TSMC's year‑on‑year revenue growth percentage for November?",
-   "options": [
-    "63.5%",
-    "45.3%",
-    "4.3%",
-    "56.2%"
+    "to recover after a decline",
+    "to fall further",
+    "to stay the same",
+    "to increase rapidly"
    ],
    "answer": 0,
-   "explain_en": "The summary states November sales were up 63.5% year‑on‑year.",
-   "explain_zh": "摘要中提到 11 月營收較去年同期成長 63.5%。",
-   "news_title_en": "TSMC November revenue hits NT$561.9bn, second-highest month ever",
-   "id": "2026-12-14-03"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the phrase \"risk‑off sentiment\" mean?",
-   "options": [
-    "Investors are feeling more confident and willing to take chances",
-    "Investors are ignoring market news altogether",
-    "Investors are avoiding risky assets and preferring safer ones",
-    "Investors are looking for higher returns by buying risky stocks"
-   ],
-   "answer": 2,
-   "explain_en": "The text says risk‑off sentiment weighed on life insurers, meaning investors were avoiding risk and moving to safer assets.",
-   "explain_zh": "文中說 risk‑off sentiment 壓低了壽險公司，表示投資人傾向迴避風險、偏好較安全的資產。",
-   "news_title_en": "Financial-stock index slumps 13.36% in November, ending a seven-month winning streak",
-   "id": "2026-12-14-04"
+   "explain_en": "Here \"rebound\" means the index recovered after dropping earlier.",
+   "explain_zh": "在此文中「rebound」指的是指數在先前下跌後回升。",
+   "news_title_en": "TAIEX rebounds 0.58% to 37,028 on Monday as chip names steady",
+   "id": "2026-12-15-00"
   },
   {
    "type": "comprehension",
-   "question": "How much did the financial sector index drop in November?",
+   "question": "What happened to the TPEx index on Monday?",
    "options": [
-    "13.36%",
-    "7.00%",
-    "10.25%",
-    "5.50%"
+    "It slipped 1.28%",
+    "It rose 0.58%",
+    "It rose 1.28%",
+    "It stayed unchanged"
    ],
    "answer": 0,
-   "explain_en": "The summary states the financial sector index dropped 13.36% in November.",
-   "explain_zh": "摘要中說明金融板塊指數在十一月下跌了 13.36%。",
-   "news_title_en": "Financial-stock index slumps 13.36% in November, ending a seven-month winning streak",
-   "id": "2026-12-14-05"
+   "explain_en": "The summary states the TPEx index slipped 1.28% to 286.98.",
+   "explain_zh": "摘要說明，TPEx 指數下跌 1.28% 至 286.98。",
+   "news_title_en": "TAIEX rebounds 0.58% to 37,028 on Monday as chip names steady",
+   "id": "2026-12-15-01"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"defensive\" mean?",
+   "question": "In the summary, what does the word \"output\" mean?",
    "options": [
-    "Related to the military",
-    "Aggressive and risky",
-    "Showing strong growth",
-    "Trying to protect against risk"
-   ],
-   "answer": 3,
-   "explain_en": "Here \"defensive\" describes investors choosing safer, lower‑risk assets like high‑dividend ETFs to protect their money.",
-   "explain_zh": "「defensive」在此指投資人選擇較安全、低風險的資產，以保護資金。",
-   "news_title_en": "Investors pile into high-dividend ETFs as haven; total ETF holders top 21 million",
-   "id": "2026-12-14-06"
-  },
-  {
-   "type": "comprehension",
-   "question": "How many regular‑savings accounts did Yuanta High Dividend add in one month?",
-   "options": [
-    "About 21,000",
-    "About 16,000",
-    "About 9,190",
-    "About 5,600"
+    "The size of the land area",
+    "The amount of money the park will earn each year",
+    "The amount of electricity used",
+    "The number of employees hired"
    ],
    "answer": 1,
-   "explain_en": "The summary states Yuanta High Dividend added about 16,000 regular‑savings accounts in one month, a record.",
-   "explain_zh": "摘要中說元大高股息在一個月內新增約 16,000 個定期儲蓄戶口，創下新高。",
-   "news_title_en": "Investors pile into high-dividend ETFs as haven; total ETF holders top 21 million",
-   "id": "2026-12-14-07"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"folded\" mean?",
-   "options": [
-    "folded into a paper shape",
-    "collapsed completely",
-    "included as part of",
-    "wrapped tightly"
-   ],
-   "answer": 2,
-   "explain_en": "Here \"folded into the taxable estate\" means the gifted assets are included as part of the estate for tax purposes.",
-   "explain_zh": "這裡的「folded」指的是把贈與的資產算入遺產中，視為遺產的一部份。",
-   "news_title_en": "Estate-tax reform reshapes \"deemed estate\" gifts; Finance Ministry drafts implementing rules",
-   "id": "2026-12-14-08"
+   "explain_en": "Here \"output\" refers to the total economic production, i.e., the annual revenue of NT$550 billion.",
+   "explain_zh": "在文中「output」指的是每年產生的經濟產值，也就是 550 億新台幣的營收。",
+   "news_title_en": "Longtan Science Park Phase 3 launches with TSMC set to move in; annual output seen at NT$550bn",
+   "id": "2026-12-15-02"
   },
   {
    "type": "comprehension",
-   "question": "According to the new rule, who pays the tax on gifts made within two years before death?",
+   "question": "How many years will the second environmental review take?",
    "options": [
-    "The donor pays the tax before death",
-    "All heirs pay the tax together",
-    "Each recipient pays tax proportionally to what they received",
-    "The government pays the tax"
+    "About two years",
+    "Five years",
+    "Ten years",
+    "Six months"
    ],
-   "answer": 2,
-   "explain_en": "The summary states the tax is now borne by each recipient in proportion to what they received.",
-   "explain_zh": "摘要說明，稅金改由每位受贈人依其收到的金額比例負擔。",
-   "news_title_en": "Estate-tax reform reshapes \"deemed estate\" gifts; Finance Ministry drafts implementing rules",
-   "id": "2026-12-14-09"
+   "answer": 0,
+   "explain_en": "The summary states that the second environmental review will take about two years.",
+   "explain_zh": "摘要中說第二次環境評估大約需要兩年時間。",
+   "news_title_en": "Longtan Science Park Phase 3 launches with TSMC set to move in; annual output seen at NT$550bn",
+   "id": "2026-12-15-03"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the phrase \"benchmark rate\" mean?",
+   "question": "In the summary, what does the word \"milestone\" mean?",
    "options": [
-    "A temporary promotional rate for loans",
-    "A rate used only for foreign exchange transactions",
-    "The lowest interest rate a bank can offer",
-    "The main interest rate set by the central bank"
+    "A small profit",
+    "A government rule",
+    "A significant achievement",
+    "A type of bank"
+   ],
+   "answer": 2,
+   "explain_en": "A \"milestone\" is a notable achievement or point reached, like the profit milestones mentioned.",
+   "explain_zh": "「milestone」指的是重要的成就或里程碑，例如文中提到的獲利里程碑。",
+   "news_title_en": "State-owned banks and insurers post record NT$151.9bn profit in first 11 months, up 16.6%",
+   "id": "2026-12-15-04"
+  },
+  {
+   "type": "comprehension",
+   "question": "Which company earned the highest cumulative profit and EPS in the period?",
+   "options": [
+    "Chang Hwa",
+    "Taiwan Bank",
+    "Hua Nan",
+    "Mega Financial"
    ],
    "answer": 3,
-   "explain_en": "The benchmark rate is the primary interest rate that the Federal Reserve sets to guide other rates in the economy.",
-   "explain_zh": "基準利率是美聯儲設定的主要利率，用來影響其他市場利率。",
-   "news_title_en": "Fed raises rates to 4.00%–4.25% in unanimous vote, dot plot signals more hikes in 2027",
-   "id": "2026-12-14-10"
+   "explain_en": "The summary states Mega Financial was the double champion in both cumulative profit and EPS.",
+   "explain_zh": "摘要中說明 Mega Financial 在累積獲利與每股盈餘（EPS）上皆為雙冠王。",
+   "news_title_en": "State-owned banks and insurers post record NT$151.9bn profit in first 11 months, up 16.6%",
+   "id": "2026-12-15-05"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the phrase \"covered‑call strategy\" mean?",
+   "options": [
+    "Investing only in government bonds for safety",
+    "Selling stocks and buying put options to protect against loss",
+    "Borrowing money to buy more shares",
+    "Buying stocks and selling call options on them to earn extra income"
+   ],
+   "answer": 3,
+   "explain_en": "A covered‑call strategy means the fund holds the underlying stocks and sells call options on those stocks to collect premiums.",
+   "explain_zh": "「covered‑call strategy」指的是基金持有標的股票，同時賣出該股票的買權，以收取權利金。",
+   "news_title_en": "Uni-President to launch active covered-call ETF 00428A with monthly payouts",
+   "id": "2026-12-15-06"
   },
   {
    "type": "comprehension",
-   "question": "How many times did the Federal Reserve raise rates in 2023 according to the summary?",
+   "question": "When does the subscription period for the new ETF end?",
    "options": [
-    "Once",
-    "Three times",
-    "Twice",
-    "Four times"
+    "6 January 2027",
+    "4 January 2027",
+    "31 December 2026",
+    "10 January 2027"
+   ],
+   "answer": 0,
+   "explain_en": "The summary says the subscription runs from 4 – 6 January 2027, so it ends on 6 January 2027.",
+   "explain_zh": "摘要說認購期間是 2027 年 1 月 4 日到 6 日，所以結束日期是 1 月 6 日。",
+   "news_title_en": "Uni-President to launch active covered-call ETF 00428A with monthly payouts",
+   "id": "2026-12-15-07"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"exemption\" mean?",
+   "options": [
+    "A government subsidy",
+    "An amount that is not taxed",
+    "A type of investment fund",
+    "A penalty for late payment"
+   ],
+   "answer": 1,
+   "explain_en": "An exemption is the portion of money that is excluded from tax, so it is not subject to tax.",
+   "explain_zh": "「exemption」指的是免稅金額，即這部分金額不需要繳稅。",
+   "news_title_en": "Estate and gift tax exemptions rise from 2027 as CPI threshold is met",
+   "id": "2026-12-15-08"
+  },
+  {
+   "type": "comprehension",
+   "question": "When will the new estate‑tax exemption of NT$14.92 million become effective?",
+   "options": [
+    "1 January 2025",
+    "1 July 2027",
+    "1 January 2027",
+    "1 January 2028"
    ],
    "answer": 2,
-   "explain_en": "The summary says the Fed raised rates in September and again in December, making it two increases this year.",
-   "explain_zh": "摘要提到美聯儲在九月和十二月各加息一次，全年共加息兩次。",
-   "news_title_en": "Fed raises rates to 4.00%–4.25% in unanimous vote, dot plot signals more hikes in 2027",
-   "id": "2026-12-14-11"
+   "explain_en": "The summary states the higher exemption applies to cases arising on or after 1 January 2027.",
+   "explain_zh": "摘要說明，新的遺產稅免稅額自 2027 年 1 月 1 日起生效。",
+   "news_title_en": "Estate and gift tax exemptions rise from 2027 as CPI threshold is met",
+   "id": "2026-12-15-09"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the phrase \"wait-and-see turnover\" mean?",
+   "options": [
+    "A type of financial instrument",
+    "A government policy to control exchange rates",
+    "A period when traders do not act much and only observe the market",
+    "A sudden increase in trading volume"
+   ],
+   "answer": 2,
+   "explain_en": "The text says the market had thin, wait-and-see turnover, meaning traders were cautious and mostly just watching the market rather than trading a lot.",
+   "explain_zh": "文中說市場成交量少、持觀望態度，表示交易者主要在觀察而不是積極買賣。",
+   "news_title_en": "\"Super central-bank week\" begins; Taiwan dollar firms to 33.04",
+   "id": "2026-12-15-10"
+  },
+  {
+   "type": "comprehension",
+   "question": "What was the closing rate of the Taiwan dollar against the US dollar on Monday, 12/14?",
+   "options": [
+    "35.00 per US dollar",
+    "33.04 per US dollar",
+    "32.50 per US dollar",
+    "34.10 per US dollar"
+   ],
+   "answer": 1,
+   "explain_en": "The summary states the Taiwan dollar closed at 33.04 per US dollar on that day.",
+   "explain_zh": "摘要中說台幣在 12/14 收盤為 33.04 元兌 1 美元。",
+   "news_title_en": "\"Super central-bank week\" begins; Taiwan dollar firms to 33.04",
+   "id": "2026-12-15-11"
   }
  ]
 }
