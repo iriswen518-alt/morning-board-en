@@ -1,185 +1,185 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"rebound\" mean?",
+   "question": "In the summary, what does the word \"dumping\" mean?",
    "options": [
-    "to recover after a decline",
-    "to fall further",
-    "to stay the same",
-    "to increase rapidly"
-   ],
-   "answer": 0,
-   "explain_en": "Here \"rebound\" means the index recovered after dropping earlier.",
-   "explain_zh": "在此文中「rebound」指的是指數在先前下跌後回升。",
-   "news_title_en": "TAIEX rebounds 0.58% to 37,028 on Monday as chip names steady",
-   "id": "2026-12-15-00"
-  },
-  {
-   "type": "comprehension",
-   "question": "What happened to the TPEx index on Monday?",
-   "options": [
-    "It slipped 1.28%",
-    "It rose 0.58%",
-    "It rose 1.28%",
-    "It stayed unchanged"
-   ],
-   "answer": 0,
-   "explain_en": "The summary states the TPEx index slipped 1.28% to 286.98.",
-   "explain_zh": "摘要說明，TPEx 指數下跌 1.28% 至 286.98。",
-   "news_title_en": "TAIEX rebounds 0.58% to 37,028 on Monday as chip names steady",
-   "id": "2026-12-15-01"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"output\" mean?",
-   "options": [
-    "The size of the land area",
-    "The amount of money the park will earn each year",
-    "The amount of electricity used",
-    "The number of employees hired"
-   ],
-   "answer": 1,
-   "explain_en": "Here \"output\" refers to the total economic production, i.e., the annual revenue of NT$550 billion.",
-   "explain_zh": "在文中「output」指的是每年產生的經濟產值，也就是 550 億新台幣的營收。",
-   "news_title_en": "Longtan Science Park Phase 3 launches with TSMC set to move in; annual output seen at NT$550bn",
-   "id": "2026-12-15-02"
-  },
-  {
-   "type": "comprehension",
-   "question": "How many years will the second environmental review take?",
-   "options": [
-    "About two years",
-    "Five years",
-    "Ten years",
-    "Six months"
-   ],
-   "answer": 0,
-   "explain_en": "The summary states that the second environmental review will take about two years.",
-   "explain_zh": "摘要中說第二次環境評估大約需要兩年時間。",
-   "news_title_en": "Longtan Science Park Phase 3 launches with TSMC set to move in; annual output seen at NT$550bn",
-   "id": "2026-12-15-03"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"milestone\" mean?",
-   "options": [
-    "A small profit",
-    "A government rule",
-    "A significant achievement",
-    "A type of bank"
+    "Storing items in a warehouse",
+    "Giving away for free",
+    "Selling a large amount quickly",
+    "Cleaning up waste material"
    ],
    "answer": 2,
-   "explain_en": "A \"milestone\" is a notable achievement or point reached, like the profit milestones mentioned.",
-   "explain_zh": "「milestone」指的是重要的成就或里程碑，例如文中提到的獲利里程碑。",
-   "news_title_en": "State-owned banks and insurers post record NT$151.9bn profit in first 11 months, up 16.6%",
-   "id": "2026-12-15-04"
+   "explain_en": "Here \"dumping\" refers to foreign investors selling a large number of ETF lots rapidly.",
+   "explain_zh": "在此文中「dumping」指的是外資快速大量拋售ETF。",
+   "news_title_en": "Foreign funds flip to net sellers of NT$8.98bn as TAIEX dives 2.5%",
+   "id": "2026-12-16-00"
   },
   {
    "type": "comprehension",
-   "question": "Which company earned the highest cumulative profit and EPS in the period?",
+   "question": "How much did foreign investors net sell in NT$ according to the summary?",
    "options": [
-    "Chang Hwa",
-    "Taiwan Bank",
-    "Hua Nan",
-    "Mega Financial"
-   ],
-   "answer": 3,
-   "explain_en": "The summary states Mega Financial was the double champion in both cumulative profit and EPS.",
-   "explain_zh": "摘要中說明 Mega Financial 在累積獲利與每股盈餘（EPS）上皆為雙冠王。",
-   "news_title_en": "State-owned banks and insurers post record NT$151.9bn profit in first 11 months, up 16.6%",
-   "id": "2026-12-15-05"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the phrase \"covered‑call strategy\" mean?",
-   "options": [
-    "Investing only in government bonds for safety",
-    "Selling stocks and buying put options to protect against loss",
-    "Borrowing money to buy more shares",
-    "Buying stocks and selling call options on them to earn extra income"
-   ],
-   "answer": 3,
-   "explain_en": "A covered‑call strategy means the fund holds the underlying stocks and sells call options on those stocks to collect premiums.",
-   "explain_zh": "「covered‑call strategy」指的是基金持有標的股票，同時賣出該股票的買權，以收取權利金。",
-   "news_title_en": "Uni-President to launch active covered-call ETF 00428A with monthly payouts",
-   "id": "2026-12-15-06"
-  },
-  {
-   "type": "comprehension",
-   "question": "When does the subscription period for the new ETF end?",
-   "options": [
-    "6 January 2027",
-    "4 January 2027",
-    "31 December 2026",
-    "10 January 2027"
-   ],
-   "answer": 0,
-   "explain_en": "The summary says the subscription runs from 4 – 6 January 2027, so it ends on 6 January 2027.",
-   "explain_zh": "摘要說認購期間是 2027 年 1 月 4 日到 6 日，所以結束日期是 1 月 6 日。",
-   "news_title_en": "Uni-President to launch active covered-call ETF 00428A with monthly payouts",
-   "id": "2026-12-15-07"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"exemption\" mean?",
-   "options": [
-    "A government subsidy",
-    "An amount that is not taxed",
-    "A type of investment fund",
-    "A penalty for late payment"
-   ],
-   "answer": 1,
-   "explain_en": "An exemption is the portion of money that is excluded from tax, so it is not subject to tax.",
-   "explain_zh": "「exemption」指的是免稅金額，即這部分金額不需要繳稅。",
-   "news_title_en": "Estate and gift tax exemptions rise from 2027 as CPI threshold is met",
-   "id": "2026-12-15-08"
-  },
-  {
-   "type": "comprehension",
-   "question": "When will the new estate‑tax exemption of NT$14.92 million become effective?",
-   "options": [
-    "1 January 2025",
-    "1 July 2027",
-    "1 January 2027",
-    "1 January 2028"
+    "NT$29.84 billion",
+    "NT$601.98 billion",
+    "NT$8.98 billion",
+    "NT$926.11 million"
    ],
    "answer": 2,
-   "explain_en": "The summary states the higher exemption applies to cases arising on or after 1 January 2027.",
-   "explain_zh": "摘要說明，新的遺產稅免稅額自 2027 年 1 月 1 日起生效。",
-   "news_title_en": "Estate and gift tax exemptions rise from 2027 as CPI threshold is met",
-   "id": "2026-12-15-09"
+   "explain_en": "The summary states that foreign investors swung from buyers to net sellers of NT$8.98 billion.",
+   "explain_zh": "摘要中說外資從買進轉為淨賣出 NT$8.98 億。",
+   "news_title_en": "Foreign funds flip to net sellers of NT$8.98bn as TAIEX dives 2.5%",
+   "id": "2026-12-16-01"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the phrase \"wait-and-see turnover\" mean?",
+   "question": "In the summary, what does the word \"lever\" mean?",
    "options": [
+    "A factor that can be used to improve performance",
     "A type of financial instrument",
-    "A government policy to control exchange rates",
-    "A period when traders do not act much and only observe the market",
-    "A sudden increase in trading volume"
+    "A software program",
+    "A tool used to lift heavy objects"
    ],
-   "answer": 2,
-   "explain_en": "The text says the market had thin, wait-and-see turnover, meaning traders were cautious and mostly just watching the market rather than trading a lot.",
-   "explain_zh": "文中說市場成交量少、持觀望態度，表示交易者主要在觀察而不是積極買賣。",
-   "news_title_en": "\"Super central-bank week\" begins; Taiwan dollar firms to 33.04",
-   "id": "2026-12-15-10"
+   "answer": 0,
+   "explain_en": "Here \"lever\" refers to a factor or means that can be used to boost AI‑chip performance, not a physical tool.",
+   "explain_zh": "此處的「lever」指的是可以提升 AI 晶片效能的因素或手段，而不是實體的工具。",
+   "news_title_en": "TSMC's 2029 packaging roadmap points to an 830× memory-bandwidth leap",
+   "id": "2026-12-16-02"
   },
   {
    "type": "comprehension",
-   "question": "What was the closing rate of the Taiwan dollar against the US dollar on Monday, 12/14?",
+   "question": "According to the roadmap, by how many times is 3D‑stacked SRAM expected to increase its memory bandwidth by 2029?",
    "options": [
-    "35.00 per US dollar",
-    "33.04 per US dollar",
-    "32.50 per US dollar",
-    "34.10 per US dollar"
+    "It will not increase",
+    "115 times",
+    "830 times",
+    "34 times"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states that 3D‑stacked SRAM could reach an 830× increase by 2029.",
+   "explain_zh": "摘要中說明 3D 堆疊 SRAM 的記憶體頻寬預計在 2029 年提升 830 倍。",
+   "news_title_en": "TSMC's 2029 packaging roadmap points to an 830× memory-bandwidth leap",
+   "id": "2026-12-16-03"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the phrase \"forward guidance\" mean?",
+   "options": [
+    "A rule that tells banks how to calculate interest rates",
+    "A legal document that regulates foreign exchange",
+    "A statement by a central bank about its future policy intentions",
+    "A guide for investors on how to trade stocks"
+   ],
+   "answer": 2,
+   "explain_en": "Forward guidance is a communication from a central bank about how it expects to act on interest rates in the future.",
+   "explain_zh": "前瞻指引是央行對未來利率政策的說明，告訴市場它可能的行動方向。",
+   "news_title_en": "Dollar index hovers near 21-month high as a \"super central-bank week\" begins",
+   "id": "2026-12-16-04"
+  },
+  {
+   "type": "comprehension",
+   "question": "How many consecutive weeks has the ICE dollar index risen according to the summary?",
+   "options": [
+    "Ten weeks",
+    "Seven weeks",
+    "Five weeks",
+    "Three weeks"
    ],
    "answer": 1,
-   "explain_en": "The summary states the Taiwan dollar closed at 33.04 per US dollar on that day.",
-   "explain_zh": "摘要中說台幣在 12/14 收盤為 33.04 元兌 1 美元。",
-   "news_title_en": "\"Super central-bank week\" begins; Taiwan dollar firms to 33.04",
-   "id": "2026-12-15-11"
+   "explain_en": "The summary says the index extended gains to a seventh straight week.",
+   "explain_zh": "摘要中提到美元指數已連續上漲七週。",
+   "news_title_en": "Dollar index hovers near 21-month high as a \"super central-bank week\" begins",
+   "id": "2026-12-16-05"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word “rebound” mean?",
+   "options": [
+    "To stay the same",
+    "To rise again after falling",
+    "To become unpredictable",
+    "To fall sharply"
+   ],
+   "answer": 1,
+   "explain_en": "Here “rebound” means the euro is expected to rise again after its recent decline.",
+   "explain_zh": "在此文中「rebound」指的是歐元在下跌之後再次上升。",
+   "news_title_en": "Goldman sees euro rebounding in 2027, warns against chasing it now",
+   "id": "2026-12-16-06"
+  },
+  {
+   "type": "comprehension",
+   "question": "According to Goldman Sachs strategists, in which year do they forecast the euro will rebound?",
+   "options": [
+    "2025",
+    "2028",
+    "2027",
+    "2026"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states that Goldman Sachs forecasts a euro rebound in 2027.",
+   "explain_zh": "摘要中說高盛預測歐元會在2027年反彈。",
+   "news_title_en": "Goldman sees euro rebounding in 2027, warns against chasing it now",
+   "id": "2026-12-16-07"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the phrase \"delivery capability\" mean?",
+   "options": [
+    "The ability to meet project deadlines and requirements",
+    "The ability to generate electricity efficiently",
+    "The ability to transport goods quickly",
+    "The ability to sell products at a high price"
+   ],
+   "answer": 0,
+   "explain_en": "It refers to the applicant's ability to meet the project's deadlines and technical requirements.",
+   "explain_zh": "指的是申請者能夠符合專案的時程與技術需求的能力。",
+   "news_title_en": "Taiwan awards offshore-wind Phase 3-3 capacity to Dadu No.1 and Fengmiao No.3",
+   "id": "2026-12-16-08"
+  },
+  {
+   "type": "comprehension",
+   "question": "When are the administrative contracts for the offshore-wind projects expected to be signed?",
+   "options": [
+    "2025",
+    "2027",
+    "2026",
+    "2028"
+   ],
+   "answer": 1,
+   "explain_en": "The summary states that administrative contracts are expected to be signed in 2027.",
+   "explain_zh": "摘要中說明行政合約預計於2027年簽署。",
+   "news_title_en": "Taiwan awards offshore-wind Phase 3-3 capacity to Dadu No.1 and Fengmiao No.3",
+   "id": "2026-12-16-09"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"resilience\" mean?",
+   "options": [
+    "The speed of internet connections",
+    "A type of digital device",
+    "The ability to recover quickly from difficulties",
+    "The amount of money invested"
+   ],
+   "answer": 2,
+   "explain_en": "Resilience refers to the capacity to bounce back or adapt after a setback, as used for digital systems.",
+   "explain_zh": "韌性指的是在遭受衝擊後能快速恢復或調整的能力，這裡指的是數位系統的韌性。",
+   "news_title_en": "VP Hsiao: digital resilience needs proactive defense across six pillars",
+   "id": "2026-12-16-10"
+  },
+  {
+   "type": "comprehension",
+   "question": "Which of the following incidents was mentioned as a reminder of the importance of digital resilience?",
+   "options": [
+    "The 2019 Amazon rainforest fire",
+    "The 2022 Tokyo Olympics",
+    "The 2020 US Presidential election",
+    "The 2021 Colonial Pipeline attack"
+   ],
+   "answer": 3,
+   "explain_en": "The summary cites the 2021 Colonial Pipeline attack as an example highlighting the need for resilience.",
+   "explain_zh": "摘要中提到 2021 年的 Colonial Pipeline 攻擊，作為提醒數位韌性重要性的例子。",
+   "news_title_en": "VP Hsiao: digital resilience needs proactive defense across six pillars",
+   "id": "2026-12-16-11"
   }
  ]
 }
