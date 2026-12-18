@@ -1,185 +1,170 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"bellwether\" mean?",
+   "question": "In the summary, what does the word \"turnover\" mean?",
    "options": [
-    "A government regulation on trading",
-    "A type of financial report released quarterly",
-    "A company that leads or predicts the direction of a market",
-    "A device used to measure stock prices"
+    "The interest rate set by the central bank",
+    "The number of new companies listed",
+    "The profit earned by a company",
+    "The total amount of money traded in the market"
    ],
-   "answer": 2,
-   "explain_en": "Here \"bellwether\" refers to TSMC being a leading indicator that shows how the market will move.",
-   "explain_zh": "此處的「bellwether」指的是台積電是市場走向的領先指標。",
-   "news_title_en": "TAIEX swings into mid-December as TSMC leads the tape (2026-12-14)",
-   "id": "2026-12-17-00"
+   "answer": 3,
+   "explain_en": "Turnover refers to the total value of shares that were bought and sold during the trading day.",
+   "explain_zh": "「turnover」指的是當天買賣的股票總金額。",
+   "news_title_en": "Taiwan stocks surge 1,400 points to reclaim 38,000",
+   "id": "2026-12-18-00"
   },
   {
    "type": "comprehension",
-   "question": "How many points did the TAIEX close above the 37,000 level on Dec 14?",
+   "question": "According to the summary, which group of investors was a net seller on the day Taiwan's TAIEX rose?",
    "options": [
-    "About 2,050 points",
-    "About 214 points",
-    "About 28 points",
-    "About 1,000 points"
+    "Local investment trusts",
+    "Retail investors",
+    "Government pension funds",
+    "Foreign investors"
    ],
-   "answer": 2,
-   "explain_en": "The index closed near 37,028 points, which is roughly 28 points above 37,000.",
-   "explain_zh": "指數收於約 37,028 點，約比 37,000 點高出 28 點。",
-   "news_title_en": "TAIEX swings into mid-December as TSMC leads the tape (2026-12-14)",
-   "id": "2026-12-17-01"
+   "answer": 3,
+   "explain_en": "The summary states that foreign investors stayed net sellers while local trusts were net buyers.",
+   "explain_zh": "摘要中說外國投資人仍是淨賣出，而本地投資信託是淨買入。",
+   "news_title_en": "Taiwan stocks surge 1,400 points to reclaim 38,000",
+   "id": "2026-12-18-01"
   },
   {
    "type": "vocab",
-   "question": "What does the word \"consolidated\" mean as used in the text?",
+   "question": "In the summary, what does the word \"procurement\" mean?",
    "options": [
-    "Separated into parts",
-    "Reduced in size",
-    "Combined into one total",
-    "Ignored by analysts"
-   ],
-   "answer": 2,
-   "explain_en": "Here it means the revenue numbers are added together from all parts of the company.",
-   "explain_zh": "在此指的是把公司各部門的營收加總成一個總額。",
-   "news_title_en": "TSMC November revenue retreats from highs but soars year-on-year (2026-12-10)",
-   "id": "2026-12-17-02"
-  },
-  {
-   "type": "comprehension",
-   "question": "By how much did TSMC's November revenue increase compared to the same month last year?",
-   "options": [
-    "4.3%",
-    "25%",
-    "63.5%",
-    "10%"
-   ],
-   "answer": 2,
-   "explain_en": "The summary says November revenue was up 63.5% from a year earlier.",
-   "explain_zh": "摘要中指出，十一月營收較去年同期增長了63.5%。",
-   "news_title_en": "TSMC November revenue retreats from highs but soars year-on-year (2026-12-10)",
-   "id": "2026-12-17-03"
-  },
-  {
-   "type": "vocab",
-   "question": "What does the word \"issuers\" mean as used in the text?",
-   "options": [
-    "people who create and sell stablecoins",
-    "people who write news articles",
-    "people who invest in stocks",
-    "people who regulate banks"
+    "Buying or acquiring goods",
+    "Manufacturing new items",
+    "Transporting goods overseas",
+    "Selling products to customers"
    ],
    "answer": 0,
-   "explain_en": "In the summary, \"issuers\" refers to the entities that create and sell stablecoins.",
-   "explain_zh": "在摘要中，「issuers」指的是發行並販售穩定幣的單位。",
-   "news_title_en": "FSC previews stablecoin issuance and management rules",
-   "id": "2026-12-17-04"
-  },
-  {
-   "type": "comprehension",
-   "question": "What has Taiwan's Financial Supervisory Commission's Banking Bureau pre‑announced?",
-   "options": [
-    "A partnership with foreign banks",
-    "A draft Stablecoin Issuance Permit and Management Regulations",
-    "A ban on all digital assets",
-    "A new tax on crypto trading"
-   ],
-   "answer": 1,
-   "explain_en": "The summary states the bureau pre‑announced a draft \"Stablecoin Issuance Permit and Management Regulations.\"",
-   "explain_zh": "摘要中說明該局已先行公布《穩定幣發行許可與管理規範》草案。",
-   "news_title_en": "FSC previews stablecoin issuance and management rules",
-   "id": "2026-12-17-05"
+   "explain_en": "Here, \"procurement\" refers to the act of buying or acquiring memory components for AI use.",
+   "explain_zh": "在此文中，「procurement」指的是為 AI 需求購買或取得記憶體零件。",
+   "news_title_en": "Memory supply stays tight as AI demand surges",
+   "id": "2026-12-18-02"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"engine\" mean?",
+   "question": "In the summary, what does the phrase \"shore up\" mean?",
    "options": [
-    "A device that produces power",
-    "A person who drives a car",
-    "A type of financial regulation",
-    "A person who writes a book"
+    "to support or strengthen",
+    "to weaken",
+    "to sell",
+    "to ignore"
    ],
    "answer": 0,
-   "explain_en": "Here \"engine\" is used metaphorically to mean something that drives or powers growth, like a catalyst.",
-   "explain_zh": "此處的「engine」比喻為推動或驅動成長的力量，就像催化劑一樣。",
-   "news_title_en": "High-net-worth ranks and ETFs keep powering Taiwan's wealth market",
-   "id": "2026-12-17-06"
+   "explain_en": "\"Shore up\" means to support or strengthen something, here the insurers are strengthening their balance sheets.",
+   "explain_zh": "「shore up」指的是支撐或加強，這裡是說保險公司在強化資產負債表。",
+   "news_title_en": "Life insurers' capital raising nears record NT$200bn",
+   "id": "2026-12-18-03"
   },
   {
    "type": "comprehension",
-   "question": "According to the study, how many individuals are expected to hold over NT$100 million in assets in 2026?",
+   "question": "How much capital had Taiwan's life insurance sector raised by Dec 17?",
    "options": [
-    "93,000",
-    "150,000",
-    "124,000",
-    "118,000"
+    "NT$100bn",
+    "NT$150bn",
+    "NT$250bn",
+    "NT$192.5bn"
    ],
-   "answer": 2,
-   "explain_en": "The summary states the projection for 2026 is about 124,000 individuals.",
-   "explain_zh": "摘要中說明2026年預計約有124,000人持有超過1億新台幣資產。",
-   "news_title_en": "High-net-worth ranks and ETFs keep powering Taiwan's wealth market",
-   "id": "2026-12-17-07"
+   "answer": 3,
+   "explain_en": "The summary states the sector raised NT$192.5bn as of Dec 17.",
+   "explain_zh": "摘要中說明截至12月17日，台灣壽險業已募集了NT$192.5億。",
+   "news_title_en": "Life insurers' capital raising nears record NT$200bn",
+   "id": "2026-12-18-04"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"exemption\" mean?",
+   "question": "In the summary, what does the word \"yield\" mean?",
    "options": [
-    "A type of investment",
+    "The income generated by an investment as a percentage",
+    "The interest rate paid on a loan",
+    "The total number of shares issued",
+    "The amount of profit a company makes"
+   ],
+   "answer": 0,
+   "explain_en": "Here \"yield\" refers to the income an investment returns, expressed as a percentage of its price.",
+   "explain_zh": "此處的「yield」指的是投資產生的收益率，以百分比表示。",
+   "news_title_en": "High-dividend ETF payouts diverge this quarter",
+   "id": "2026-12-18-05"
+  },
+  {
+   "type": "comprehension",
+   "question": "Which fund reduced its Q4 payout to NT$0.47?",
+   "options": [
+    "Uni-President Taiwan Growth",
+    "None of the above",
+    "Capital Taiwan Select High Dividend",
+    "Ta Chong Optimal 30"
+   ],
+   "answer": 0,
+   "explain_en": "The summary states that Uni-President Taiwan Growth cut its Q4 payout to NT$0.47.",
+   "explain_zh": "摘要中提到 Uni-President Taiwan Growth 將第四季派息降至 NT$0.47。",
+   "news_title_en": "High-dividend ETF payouts diverge this quarter",
+   "id": "2026-12-18-06"
+  },
+  {
+   "type": "vocab",
+   "question": "In the text, what does the word \"exemption\" mean?",
+   "options": [
     "A tax that must be paid",
+    "A type of investment",
     "A penalty for late payment",
     "A reduction or removal of tax liability"
    ],
    "answer": 3,
-   "explain_en": "An exemption means a reduction or removal of tax that would otherwise be due.",
-   "explain_zh": "「exemption」指的是減免稅額，即不需要繳納本來應付的稅金。",
-   "news_title_en": "Estate and gift tax exemptions raised for 2027",
-   "id": "2026-12-17-08"
+   "explain_en": "An exemption means a reduction or removal of tax that would otherwise be owed.",
+   "explain_zh": "「exemption」指的是減免稅款，即不需要繳納本來應付的稅金。",
+   "news_title_en": "Estate and gift tax exemptions raised from 2027",
+   "id": "2026-12-18-07"
   },
   {
    "type": "comprehension",
-   "question": "When will the estate tax exemption increase to NT$14.92 million?",
+   "question": "According to the summary, by how much will the estate‑tax exemption increase for 2027?",
    "options": [
-    "January 1, 2027",
-    "January 1, 2025",
-    "January 1, 2026",
-    "January 1, 2028"
+    "NT$0.29 million",
+    "NT$11.91 million",
+    "NT$1.59 million",
+    "NT$2.73 million"
    ],
-   "answer": 0,
-   "explain_en": "The summary states the increase takes effect from Jan 1, 2027.",
-   "explain_zh": "摘要中說明，遺產稅免稅額的提升將於2027年1月1日起生效。",
-   "news_title_en": "Estate and gift tax exemptions raised for 2027",
-   "id": "2026-12-17-09"
+   "answer": 2,
+   "explain_en": "The estate‑tax exemption will rise by NT$1.59 million to NT$14.92 million.",
+   "explain_zh": "遺產稅免稅額將提升 1.59 百萬新台幣，達到 14.92 百萬新台幣。",
+   "news_title_en": "Estate and gift tax exemptions raised from 2027",
+   "id": "2026-12-18-08"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the term \"discount rate\" mean?",
+   "question": "In the summary, what does the word \"surge\" mean?",
    "options": [
-    "A penalty fee for late payments",
-    "A price reduction on goods or services",
-    "A tax applied to imported items",
-    "The interest rate banks charge each other for short‑term loans"
+    "a rapid increase",
+    "a temporary pause",
+    "a steady decline",
+    "a small decrease"
    ],
-   "answer": 3,
-   "explain_en": "The discount rate is the rate the central bank sets for banks to borrow short‑term funds from it.",
-   "explain_zh": "貼現率是指央行給予銀行短期借款的利率。",
-   "news_title_en": "Central bank holds rates; full-year CPI seen around 2%",
-   "id": "2026-12-17-10"
+   "answer": 0,
+   "explain_en": "\"Surge\" means a quick and large rise, as used for the export increase.",
+   "explain_zh": "「surge」在文中指的是快速且大幅的上升，表示出口大幅成長。",
+   "news_title_en": "Taiwan's 2026 growth seen at a near five-decade high on AI exports",
+   "id": "2026-12-18-09"
   },
   {
    "type": "comprehension",
-   "question": "What full‑year CPI growth does the central bank project?",
+   "question": "According to the summary, what is the projected economic growth rate for Taiwan in 2026?",
    "options": [
-    "2.5%",
-    "2.03%",
-    "3.0%",
-    "1.5%"
+    "about 20%",
+    "about 5%",
+    "about 13%",
+    "about 2%"
    ],
-   "answer": 1,
-   "explain_en": "The summary states the bank projects full‑year CPI growth near 2.03%.",
-   "explain_zh": "摘要中提到央行預估全年消費者物價指數成長約為 2.03%。",
-   "news_title_en": "Central bank holds rates; full-year CPI seen around 2%",
-   "id": "2026-12-17-11"
+   "answer": 2,
+   "explain_en": "The summary states Taiwan's 2026 growth is projected at about 13%.",
+   "explain_zh": "摘要中說明台灣2026年的經濟成長預估約為13%。",
+   "news_title_en": "Taiwan's 2026 growth seen at a near five-decade high on AI exports",
+   "id": "2026-12-18-10"
   }
  ]
 }
