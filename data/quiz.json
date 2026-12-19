@@ -1,170 +1,125 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"turnover\" mean?",
+   "question": "In the summary, what does the phrase \"high‑conviction leaders\" mean?",
    "options": [
-    "The interest rate set by the central bank",
-    "The number of new companies listed",
-    "The profit earned by a company",
-    "The total amount of money traded in the market"
+    "Leaders of the government with high confidence",
+    "Companies that have the most employees",
+    "Stocks that have the highest price in the market",
+    "Companies that investors strongly believe will perform well"
    ],
    "answer": 3,
-   "explain_en": "Turnover refers to the total value of shares that were bought and sold during the trading day.",
-   "explain_zh": "「turnover」指的是當天買賣的股票總金額。",
-   "news_title_en": "Taiwan stocks surge 1,400 points to reclaim 38,000",
-   "id": "2026-12-18-00"
+   "explain_en": "It refers to stocks that investors are very confident will succeed and therefore hold in their portfolios.",
+   "explain_zh": "指的是投資人非常有信心會表現良好的公司股票。",
+   "news_title_en": "Taiwan stocks extend rally to 39,409 intraday as tech snaps back",
+   "id": "2026-12-19-00"
   },
   {
    "type": "comprehension",
-   "question": "According to the summary, which group of investors was a net seller on the day Taiwan's TAIEX rose?",
+   "question": "According to the summary, what was the size of the Philadelphia Semiconductor Index's two‑day jump, and when was the last time a larger jump occurred?",
    "options": [
-    "Local investment trusts",
-    "Retail investors",
-    "Government pension funds",
-    "Foreign investors"
+    "10% over Dec 15‑16, biggest since 2010",
+    "15.2% over Dec 16‑17, biggest since 2002",
+    "20% over Dec 16‑17, biggest since 1995",
+    "12% over Dec 14‑15, biggest since 2005"
    ],
-   "answer": 3,
-   "explain_en": "The summary states that foreign investors stayed net sellers while local trusts were net buyers.",
-   "explain_zh": "摘要中說外國投資人仍是淨賣出，而本地投資信託是淨買入。",
-   "news_title_en": "Taiwan stocks surge 1,400 points to reclaim 38,000",
-   "id": "2026-12-18-01"
+   "answer": 1,
+   "explain_en": "The index rose 15.2% on Dec 16‑17, which was its biggest two‑day increase since 2002.",
+   "explain_zh": "該指數在12月16‑17日上漲15.2%，是自2002年以來最大的兩天漲幅。",
+   "news_title_en": "Taiwan stocks extend rally to 39,409 intraday as tech snaps back",
+   "id": "2026-12-19-01"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"procurement\" mean?",
+   "question": "In the text, what does the word \"blacklisted\" mean?",
    "options": [
-    "Buying or acquiring goods",
-    "Manufacturing new items",
-    "Transporting goods overseas",
-    "Selling products to customers"
+    "Placed on a prohibited list",
+    "Allowed to trade freely",
+    "Sent for inspection",
+    "Given a special award"
    ],
    "answer": 0,
-   "explain_en": "Here, \"procurement\" refers to the act of buying or acquiring memory components for AI use.",
-   "explain_zh": "在此文中，「procurement」指的是為 AI 需求購買或取得記憶體零件。",
-   "news_title_en": "Memory supply stays tight as AI demand surges",
-   "id": "2026-12-18-02"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the phrase \"shore up\" mean?",
-   "options": [
-    "to support or strengthen",
-    "to weaken",
-    "to sell",
-    "to ignore"
-   ],
-   "answer": 0,
-   "explain_en": "\"Shore up\" means to support or strengthen something, here the insurers are strengthening their balance sheets.",
-   "explain_zh": "「shore up」指的是支撐或加強，這裡是說保險公司在強化資產負債表。",
-   "news_title_en": "Life insurers' capital raising nears record NT$200bn",
-   "id": "2026-12-18-03"
+   "explain_en": "\"Blacklisted\" means the entities were put on a list that prohibits certain activities with them, such as trade.",
+   "explain_zh": "「blacklisted」指的是將實體列入禁止名單，限制與其進行貿易等活動。",
+   "news_title_en": "US adds 47 entities to export blacklist, with two Taiwan firms hit by tougher Footnote 4 rules",
+   "id": "2026-12-19-02"
   },
   {
    "type": "comprehension",
-   "question": "How much capital had Taiwan's life insurance sector raised by Dec 17?",
+   "question": "How many Taiwanese entities were added to the export blacklist?",
    "options": [
-    "NT$100bn",
-    "NT$150bn",
-    "NT$250bn",
-    "NT$192.5bn"
+    "43",
+    "12",
+    "2",
+    "47"
    ],
-   "answer": 3,
-   "explain_en": "The summary states the sector raised NT$192.5bn as of Dec 17.",
-   "explain_zh": "摘要中說明截至12月17日，台灣壽險業已募集了NT$192.5億。",
-   "news_title_en": "Life insurers' capital raising nears record NT$200bn",
-   "id": "2026-12-18-04"
+   "answer": 1,
+   "explain_en": "The summary states that out of the 47 entities, 12 are from Taiwan.",
+   "explain_zh": "摘要中說明在 47 個被列入黑名單的實體中，有 12 個來自台灣。",
+   "news_title_en": "US adds 47 entities to export blacklist, with two Taiwan firms hit by tougher Footnote 4 rules",
+   "id": "2026-12-19-03"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"yield\" mean?",
+   "question": "In the summary, what does the word \"custody\" mean?",
    "options": [
-    "The income generated by an investment as a percentage",
-    "The interest rate paid on a loan",
-    "The total number of shares issued",
-    "The amount of profit a company makes"
-   ],
-   "answer": 0,
-   "explain_en": "Here \"yield\" refers to the income an investment returns, expressed as a percentage of its price.",
-   "explain_zh": "此處的「yield」指的是投資產生的收益率，以百分比表示。",
-   "news_title_en": "High-dividend ETF payouts diverge this quarter",
-   "id": "2026-12-18-05"
-  },
-  {
-   "type": "comprehension",
-   "question": "Which fund reduced its Q4 payout to NT$0.47?",
-   "options": [
-    "Uni-President Taiwan Growth",
-    "None of the above",
-    "Capital Taiwan Select High Dividend",
-    "Ta Chong Optimal 30"
-   ],
-   "answer": 0,
-   "explain_en": "The summary states that Uni-President Taiwan Growth cut its Q4 payout to NT$0.47.",
-   "explain_zh": "摘要中提到 Uni-President Taiwan Growth 將第四季派息降至 NT$0.47。",
-   "news_title_en": "High-dividend ETF payouts diverge this quarter",
-   "id": "2026-12-18-06"
-  },
-  {
-   "type": "vocab",
-   "question": "In the text, what does the word \"exemption\" mean?",
-   "options": [
-    "A tax that must be paid",
-    "A type of investment",
-    "A penalty for late payment",
-    "A reduction or removal of tax liability"
+    "Taking care of children",
+    "Providing legal advice",
+    "Running a bank branch",
+    "Keeping assets safe for someone else"
    ],
    "answer": 3,
-   "explain_en": "An exemption means a reduction or removal of tax that would otherwise be owed.",
-   "explain_zh": "「exemption」指的是減免稅款，即不需要繳納本來應付的稅金。",
-   "news_title_en": "Estate and gift tax exemptions raised from 2027",
-   "id": "2026-12-18-07"
+   "explain_en": "Here \"custody\" refers to the service of holding and protecting digital assets for clients.",
+   "explain_zh": "此處的「custody」指的是為客戶保管與保護數位資產的服務。",
+   "news_title_en": "Taipei FinTech Expo showcases AI agents, anti-fraud and RWA from eight private financial groups",
+   "id": "2026-12-19-04"
   },
   {
    "type": "comprehension",
-   "question": "According to the summary, by how much will the estate‑tax exemption increase for 2027?",
+   "question": "How many private financial holding groups participated in the 2026 Taipei FinTech Expo?",
    "options": [
-    "NT$0.29 million",
-    "NT$11.91 million",
-    "NT$1.59 million",
-    "NT$2.73 million"
+    "Twelve",
+    "Ten",
+    "Eight",
+    "Six"
    ],
    "answer": 2,
-   "explain_en": "The estate‑tax exemption will rise by NT$1.59 million to NT$14.92 million.",
-   "explain_zh": "遺產稅免稅額將提升 1.59 百萬新台幣，達到 14.92 百萬新台幣。",
-   "news_title_en": "Estate and gift tax exemptions raised from 2027",
-   "id": "2026-12-18-08"
+   "explain_en": "The summary states that eight private financial holding groups unveiled innovations at the expo.",
+   "explain_zh": "摘要中說明有八家私人金融控股集團在展覽中展示創新。",
+   "news_title_en": "Taipei FinTech Expo showcases AI agents, anti-fraud and RWA from eight private financial groups",
+   "id": "2026-12-19-05"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"surge\" mean?",
+   "question": "In the summary, what does the word \"threshold\" mean?",
    "options": [
-    "a rapid increase",
-    "a temporary pause",
-    "a steady decline",
-    "a small decrease"
+    "A type of financial index",
+    "A trading platform",
+    "The minimum amount needed to start investing",
+    "A government regulation"
    ],
-   "answer": 0,
-   "explain_en": "\"Surge\" means a quick and large rise, as used for the export increase.",
-   "explain_zh": "「surge」在文中指的是快速且大幅的上升，表示出口大幅成長。",
-   "news_title_en": "Taiwan's 2026 growth seen at a near five-decade high on AI exports",
-   "id": "2026-12-18-09"
+   "answer": 2,
+   "explain_en": "Here \"threshold\" refers to the minimum amount required for investors to buy the ETF.",
+   "explain_zh": "這裡的「threshold」指的是投資人需要的最低金額。",
+   "news_title_en": "Fubon Top50 ETF (006208) approved for a 1-to-6 split, cutting entry cost to about NT$34,000",
+   "id": "2026-12-19-06"
   },
   {
    "type": "comprehension",
-   "question": "According to the summary, what is the projected economic growth rate for Taiwan in 2026?",
+   "question": "On which date is the ETF expected to resume trading after the split?",
    "options": [
-    "about 20%",
-    "about 5%",
-    "about 13%",
-    "about 2%"
+    "Feb 23, 2027",
+    "Feb 16, 2027",
+    "Feb 1, 2027",
+    "Dec 18, 2026"
    ],
-   "answer": 2,
-   "explain_en": "The summary states Taiwan's 2026 growth is projected at about 13%.",
-   "explain_zh": "摘要中說明台灣2026年的經濟成長預估約為13%。",
-   "news_title_en": "Taiwan's 2026 growth seen at a near five-decade high on AI exports",
-   "id": "2026-12-18-10"
+   "answer": 0,
+   "explain_en": "The summary states the ETF will resume trading on Feb 23 after the split.",
+   "explain_zh": "摘要中說分割後的ETF將於2月23日恢復交易。",
+   "news_title_en": "Fubon Top50 ETF (006208) approved for a 1-to-6 split, cutting entry cost to about NT$34,000",
+   "id": "2026-12-19-07"
   }
  ]
 }
