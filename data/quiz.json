@@ -1,185 +1,65 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the phrase \"limit-up\" mean?",
+   "question": "In the summary, what does the word \"bounce\" mean?",
    "options": [
-    "Investors limited their buying to a small amount",
-    "The market limited the number of trades allowed",
-    "The company set a new limit on its production capacity",
-    "The stock price reached the highest allowed increase for the day"
+    "A trading halt",
+    "A sudden drop in price",
+    "A brief increase after falling",
+    "A steady decline"
+   ],
+   "answer": 2,
+   "explain_en": "Here \"bounce\" refers to a short rise in the market after it had been falling.",
+   "explain_zh": "這裡的「bounce」指的是市場在下跌後短暫的回升。",
+   "news_title_en": "Taiwan shares edge up to 38,437 as index rebalancing lifts turnover",
+   "id": "2026-12-21-00"
+  },
+  {
+   "type": "comprehension",
+   "question": "How much did the turnover increase to during the session?",
+   "options": [
+    "About NT$2 trillion",
+    "About NT$1.02 trillion",
+    "About NT$3 trillion",
+    "About NT$0.5 trillion"
+   ],
+   "answer": 1,
+   "explain_en": "The summary states turnover ballooned to roughly NT$1.02 trillion.",
+   "explain_zh": "摘要中說成交量大幅升至約新台幣 1.02 兆。",
+   "news_title_en": "Taiwan shares edge up to 38,437 as index rebalancing lifts turnover",
+   "id": "2026-12-21-01"
+  },
+  {
+   "type": "vocab",
+   "question": "What does the word \"pivot\" mean in the text?",
+   "options": [
+    "to increase speed",
+    "to reduce cost",
+    "to change direction or focus",
+    "to rotate physically"
+   ],
+   "answer": 2,
+   "explain_en": "Here \"pivot\" means to change the company's direction or focus toward AI infrastructure.",
+   "explain_zh": "在文中 \"pivot\" 指的是公司改變方向或重點，轉向 AI 基礎建設。",
+   "news_title_en": "Hon Hai deepens OpenAI tie-up, targets modular AI data-centre shipments next year",
+   "id": "2026-12-21-02"
+  },
+  {
+   "type": "comprehension",
+   "question": "When does Hon Hai plan to start shipping modularised AI data-centre units?",
+   "options": [
+    "Immediately",
+    "In 2027",
+    "In 2025",
+    "Next year"
    ],
    "answer": 3,
-   "explain_en": "In the text, \"limit-up\" refers to the stock hitting the maximum price rise allowed for that trading day.",
-   "explain_zh": "在文中「limit-up」指的是股票當天漲幅達到交易所允許的最高上限。",
-   "news_title_en": "Advantech hits the daily limit at a record high, up nearly 20% for the week",
-   "id": "2026-12-20-00"
-  },
-  {
-   "type": "comprehension",
-   "question": "What weekly gain did Advantech achieve according to the summary?",
-   "options": [
-    "Exactly 10%",
-    "Nearly 20%",
-    "More than 30%",
-    "Around 5%"
-   ],
-   "answer": 1,
-   "explain_en": "The summary states that Advantech had a near‑20% gain for the week.",
-   "explain_zh": "摘要中提到 Advantech 本週漲幅接近 20%。",
-   "news_title_en": "Advantech hits the daily limit at a record high, up nearly 20% for the week",
-   "id": "2026-12-20-01"
-  },
-  {
-   "type": "vocab",
-   "question": "In the text, what does the word \"suspended\" mean?",
-   "options": [
-    "Made permanent",
-    "Stopped temporarily",
-    "Expanded globally",
-    "Increased speed"
-   ],
-   "answer": 1,
-   "explain_en": "\"Suspended\" means the company stopped working with Hua Yun for now, not forever.",
-   "explain_zh": "「suspended」指的是暫時停止與華雲的合作，並非永久終止。",
-   "news_title_en": "Accton halts all dealings with blacklisted freight firm Hua Yun",
-   "id": "2026-12-20-02"
-  },
-  {
-   "type": "comprehension",
-   "question": "According to the summary, what did Accton do after discovering the BIS Entity List issue?",
-   "options": [
-    "It sold its logistics division",
-    "It increased its equity in Hua Yun",
-    "It shifted logistics to other compliant providers",
-    "It filed a lawsuit against Hua Yun"
-   ],
-   "answer": 2,
-   "explain_en": "The summary says Accton moved warehousing, customs and transport to other compliant logistics providers.",
-   "explain_zh": "摘要指出，Accton 將倉儲、報關與運輸改由其他合規的物流公司處理。",
-   "news_title_en": "Accton halts all dealings with blacklisted freight firm Hua Yun",
-   "id": "2026-12-20-03"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"hike\" mean?",
-   "options": [
-    "to increase something",
-    "to remove something",
-    "to lower something",
-    "to keep something unchanged"
-   ],
-   "answer": 0,
-   "explain_en": "Here \"hike\" means to raise the policy rate, i.e., to increase it.",
-   "explain_zh": "這裡的「hike」是指把政策利率提高，也就是增加利率。",
-   "news_title_en": "Central bank hikes a quarter-point, eases housing curbs; CTBC to buy An-Tai Bank for NT$31bn",
-   "id": "2026-12-20-04"
-  },
-  {
-   "type": "comprehension",
-   "question": "How much did CTCT Financial agree to pay to acquire 100% of An‑Tai Bank?",
-   "options": [
-    "NT$31 million",
-    "NT$3.1 billion",
-    "NT$31 billion",
-    "NT$310 billion"
-   ],
-   "answer": 2,
-   "explain_en": "The summary states the purchase price is NT$31 billion.",
-   "explain_zh": "摘要中說明收購金額為新台幣 310 億元。",
-   "news_title_en": "Central bank hikes a quarter-point, eases housing curbs; CTBC to buy An-Tai Bank for NT$31bn",
-   "id": "2026-12-20-05"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the phrase \"milestone\" mean?",
-   "options": [
-    "A major step or important event",
-    "A type of financial instrument",
-    "A small, insignificant detail",
-    "A temporary market fluctuation"
-   ],
-   "answer": 0,
-   "explain_en": "Here \"milestone\" refers to a significant step in the global monetary transition, not a minor detail.",
-   "explain_zh": "在此句中「milestone」指的是全球貨幣轉變中的重要里程碑，而非小事。",
-   "news_title_en": "BlackRock: BOJ's hike to 1.5% makes the world's cheapest money pricier, reshaping flows",
-   "id": "2026-12-20-06"
-  },
-  {
-   "type": "comprehension",
-   "question": "What policy change did the Bank of Japan make according to the summary?",
-   "options": [
-    "It introduced a new currency",
-    "It lowered its policy rate to 0.5%",
-    "It raised its policy rate to 1.5%",
-    "It kept its policy rate unchanged at 0.5%"
-   ],
-   "answer": 2,
-   "explain_en": "The summary states that the Bank of Japan raised its policy rate to 1.5%.",
-   "explain_zh": "摘要中說明日本銀行將政策利率提升至 1.5%。",
-   "news_title_en": "BlackRock: BOJ's hike to 1.5% makes the world's cheapest money pricier, reshaping flows",
-   "id": "2026-12-20-07"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"prosecuted\" mean?",
-   "options": [
-    "Given a promotion",
-    "Invited to a meeting",
-    "Sent to court for a legal trial",
-    "Awarded a prize"
-   ],
-   "answer": 2,
-   "explain_en": "\"Prosecuted\" means the person or company was taken to court and faced legal charges.",
-   "explain_zh": "「prosecuted」是指被送上法庭，面臨法律指控。",
-   "news_title_en": "US blacklists 10 Taiwan firms and 2 individuals in an expanded Entity List",
-   "id": "2026-12-20-08"
-  },
-  {
-   "type": "comprehension",
-   "question": "On what date did the rule expanding the Entity List officially become public?",
-   "options": [
-    "December 18",
-    "December 22",
-    "December 25",
-    "December 20"
-   ],
-   "answer": 1,
-   "explain_en": "The summary states the rule took effect on Dec 18 and was formally published on Dec 22.",
-   "explain_zh": "摘要說明規則於12月18日生效，正式公布的日期是12月22日。",
-   "news_title_en": "US blacklists 10 Taiwan firms and 2 individuals in an expanded Entity List",
-   "id": "2026-12-20-09"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"tightening\" mean?",
-   "options": [
-    "Loosening the rules for banks",
-    "Reducing the number of meetings",
-    "Making the policy stricter by raising interest rates",
-    "Increasing the amount of money printed"
-   ],
-   "answer": 2,
-   "explain_en": "Here \"tightening\" refers to the central bank making monetary policy stricter, which is done by raising interest rates.",
-   "explain_zh": "在此「tightening」指的是央行收緊貨幣政策，也就是提高利率。",
-   "news_title_en": "Bank of Japan raises its rate to 1.5% in a 7-2 vote, its third hike this year",
-   "id": "2026-12-20-10"
-  },
-  {
-   "type": "comprehension",
-   "question": "How many times has the Bank of Japan raised rates in a single year since 1989?",
-   "options": [
-    "Two times",
-    "Four times",
-    "Five times",
-    "Three times"
-   ],
-   "answer": 3,
-   "explain_en": "The summary states this is the first time the BOJ has raised rates three times in one year since 1989.",
-   "explain_zh": "摘要說這是自 1989 年以來，日本央行一年內第三次加息。",
-   "news_title_en": "Bank of Japan raises its rate to 1.5% in a 7-2 vote, its third hike this year",
-   "id": "2026-12-20-11"
+   "explain_en": "The summary states the shipments will begin from next year.",
+   "explain_zh": "摘要中說明，出貨將從明年開始。",
+   "news_title_en": "Hon Hai deepens OpenAI tie-up, targets modular AI data-centre shipments next year",
+   "id": "2026-12-21-03"
   }
  ]
 }
