@@ -1,185 +1,95 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"reversal\" mean?",
+   "question": "In the summary, what does the word \"tumbles\" mean?",
    "options": [
-    "A government policy",
-    "A new product launch",
-    "A change from up to down",
-    "A rise in price"
+    "fluctuates slightly",
+    "remains unchanged",
+    "falls sharply",
+    "rises sharply"
    ],
    "answer": 2,
-   "explain_en": "\"Reversal\" refers to the market moving from a gain to a loss, i.e., the direction changed from up to down.",
-   "explain_zh": "「reversal」指的是市場由上漲轉為下跌，方向由上變下。",
-   "news_title_en": "TAIEX gives back most of a 1,100-point surge as AI-chip jitters return",
-   "id": "2026-12-22-00"
+   "explain_en": "\"Tumbles\" means to fall or drop quickly, as used to describe the TAIEX falling 853 points.",
+   "explain_zh": "「tumbles」在文中指的是快速下跌，就像台股指數跌了 853 點。",
+   "news_title_en": "TAIEX tumbles 853 points as chip-curb fears trigger foreign selling",
+   "id": "2026-12-23-00"
   },
   {
    "type": "comprehension",
-   "question": "By approximately what percentage did the TAIEX retrace its earlier gain?",
+   "question": "How much did foreign investors sell in net value according to the summary?",
    "options": [
-    "95%",
-    "50%",
-    "85%",
-    "70%"
-   ],
-   "answer": 2,
-   "explain_en": "The summary says the index retraced roughly 85% of its advance.",
-   "explain_zh": "摘要中提到指數大約回撤了 85% 的漲幅。",
-   "news_title_en": "TAIEX gives back most of a 1,100-point surge as AI-chip jitters return",
-   "id": "2026-12-22-01"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the phrase \"relentless AI orders\" mean?",
-   "options": [
-    "AI orders that are only for research purposes",
-    "AI orders that are cancelled frequently",
-    "AI orders that are optional for customers",
-    "AI orders that keep coming without stopping"
-   ],
-   "answer": 3,
-   "explain_en": "\"Relentless\" means continuous and unceasing, so the orders keep coming without stopping.",
-   "explain_zh": "「relentless」表示持續不斷，意思是 AI 訂單源源不斷、沒有停歇。",
-   "news_title_en": "TSMC's November revenue stays elevated on relentless AI orders",
-   "id": "2026-12-22-02"
-  },
-  {
-   "type": "comprehension",
-   "question": "According to the summary, how much did TSMC's November sales increase compared to the same month last year?",
-   "options": [
-    "4.3% increase",
-    "63.5% increase",
-    "Sales stayed the same",
-    "11-month cumulative revenue reached NT$5 trillion"
-   ],
-   "answer": 1,
-   "explain_en": "The summary states November sales were up 63.5% year on year.",
-   "explain_zh": "摘要中說明，11 月的銷售額較去年同期成長了 63.5%。",
-   "news_title_en": "TSMC's November revenue stays elevated on relentless AI orders",
-   "id": "2026-12-22-03"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"cushioned\" mean?",
-   "options": [
-    "Removed completely",
-    "Reduced the impact of",
-    "Made worse",
-    "Increased dramatically"
-   ],
-   "answer": 1,
-   "explain_en": "Here \"cushioned\" means it reduced the impact of weaker insurance results.",
-   "explain_zh": "此處的「cushioned」是指減輕保險業績較差的影響。",
-   "news_title_en": "Financial holdings' cumulative profit hits a record even as monthly earnings cool",
-   "id": "2026-12-22-04"
-  },
-  {
-   "type": "comprehension",
-   "question": "By how much did the 11‑month cumulative earnings of Taiwan's listed financial‑holding companies increase compared with a year earlier?",
-   "options": [
-    "About 10%",
-    "About 23%",
-    "About 50%",
-    "No increase"
-   ],
-   "answer": 1,
-   "explain_en": "The summary states the earnings were up about 23% from a year earlier.",
-   "explain_zh": "摘要中說明累積盈餘較去年同期上升約23%。",
-   "news_title_en": "Financial holdings' cumulative profit hits a record even as monthly earnings cool",
-   "id": "2026-12-22-05"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"allocation\" mean?",
-   "options": [
-    "Choosing which stocks to buy",
-    "Selling assets at a loss",
-    "Predicting future market trends",
-    "Dividing money among different investments"
-   ],
-   "answer": 3,
-   "explain_en": "Here, \"allocation\" refers to how investors spread their money across different assets or regions.",
-   "explain_zh": "在此句中，「allocation」指的是投資人把資金分配到不同的投資或區域。",
-   "news_title_en": "Taiwan's high-net-worth pool keeps expanding as ETFs drive AUM",
-   "id": "2026-12-22-06"
-  },
-  {
-   "type": "comprehension",
-   "question": "According to the study, how many people are expected to have assets of NT$100 million or more in 2026?",
-   "options": [
-    "About 93,000",
-    "More than 150,000",
-    "About 124,000",
-    "About 118,000"
-   ],
-   "answer": 2,
-   "explain_en": "The summary projects the number to be near 124,000 for 2026.",
-   "explain_zh": "摘要中預測2026年約有 124,000 人資產達到或超過新台幣 1 億。",
-   "news_title_en": "Taiwan's high-net-worth pool keeps expanding as ETFs drive AUM",
-   "id": "2026-12-22-07"
-  },
-  {
-   "type": "vocab",
-   "question": "In the text, what does the word “exemption” mean?",
-   "options": [
-    "a tax that must be paid",
-    "a penalty for late filing",
-    "a government grant",
-    "a reduction or removal of tax"
-   ],
-   "answer": 3,
-   "explain_en": "An exemption means the amount that is not subject to tax, so the tax is reduced or removed for that portion.",
-   "explain_zh": "「exemption」指的是免稅額，也就是不需要繳稅的部分，屬於稅額的減免。",
-   "news_title_en": "Estate and gift tax exemptions rise for 2027 as inflation threshold is met",
-   "id": "2026-12-22-08"
-  },
-  {
-   "type": "comprehension",
-   "question": "What will be the new estate tax exemption amount for inheritances occurring from 2027?",
-   "options": [
-    "NT$14.92 million",
-    "NT$12.00 million",
-    "NT$20.00 million",
-    "NT$10.00 million"
+    "NT$15.81 billion",
+    "NT$15.81 million",
+    "NT$19.13 billion",
+    "NT$33.12 billion"
    ],
    "answer": 0,
-   "explain_en": "The summary states the estate tax exemption will rise to NT$14.92 million starting in 2027.",
-   "explain_zh": "摘要中說明，從2027年起遺產稅的免稅額將提升至新台幣 14.92 百萬。",
-   "news_title_en": "Estate and gift tax exemptions rise for 2027 as inflation threshold is met",
-   "id": "2026-12-22-09"
+   "explain_en": "The summary states foreign investors sold a net NT$15.81 bn.",
+   "explain_zh": "摘要中說外資淨賣出金額為 158.1 億新台幣。",
+   "news_title_en": "TAIEX tumbles 853 points as chip-curb fears trigger foreign selling",
+   "id": "2026-12-23-01"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the phrase \"pre‑empt second‑round effects\" mean?",
+   "question": "In the text, what does the word \"diverted\" mean?",
    "options": [
-    "To encourage the effects to happen faster",
-    "To stop the effects before they happen",
-    "To measure the effects after they occur",
-    "To ignore the effects completely"
+    "Protected from damage",
+    "Sent to a different destination",
+    "Improved the quality of",
+    "Sold at a higher price"
    ],
    "answer": 1,
-   "explain_en": "It means trying to stop or reduce the effects before they appear.",
-   "explain_zh": "意思是想在影響出現前先行阻止或減少它們。",
-   "news_title_en": "Central bank raises policy rates to curb broadening inflation",
-   "id": "2026-12-22-10"
+   "explain_en": "\"Diverted\" means the items were sent to a different destination than intended.",
+   "explain_zh": "「diverted」表示把東西送到不同於原本預期的目的地。",
+   "news_title_en": "US adds 12 Taiwan entities to its export-control blacklist",
+   "id": "2026-12-23-02"
   },
   {
    "type": "comprehension",
-   "question": "By how much did the discount rate increase at the December meeting?",
+   "question": "When did the new Entity List become effective?",
    "options": [
-    "0.5 percentage point",
-    "0.125 percentage point",
-    "1.0 percentage point",
-    "0.25 percentage point"
+    "December 1",
+    "January 5",
+    "December 18",
+    "November 30"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states the update is effective December 18.",
+   "explain_zh": "摘要中說此更新於 12 月 18 日生效。",
+   "news_title_en": "US adds 12 Taiwan entities to its export-control blacklist",
+   "id": "2026-12-23-03"
+  },
+  {
+   "type": "vocab",
+   "question": "What does the phrase \"mis‑selling\" mean as used in the text?",
+   "options": [
+    "Selling a product online only",
+    "Selling a product to someone who does not need it or is unsuitable",
+    "Selling a product at a higher price than its value",
+    "Selling a product without any profit"
    ],
    "answer": 1,
-   "explain_en": "The summary says the discount rate was lifted by 0.125 percentage point.",
-   "explain_zh": "摘要中說折扣率上調了0.125個百分點。",
-   "news_title_en": "Central bank raises policy rates to curb broadening inflation",
-   "id": "2026-12-22-11"
+   "explain_en": "Mis‑selling means offering a financial product that is unsuitable or not needed by the customer.",
+   "explain_zh": "「mis‑selling」指的是向客戶推銷不適合或不需要的金融商品。",
+   "news_title_en": "FSC drafts four prohibited categories to curb bank mis-selling",
+   "id": "2026-12-23-04"
+  },
+  {
+   "type": "comprehension",
+   "question": "When do regulators aim to have the new rules rolled out?",
+   "options": [
+    "Mid 2026",
+    "End of 2028",
+    "First half of 2027",
+    "Early 2025"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states the rollout is targeted for the first half of 2027.",
+   "explain_zh": "摘要中說明，規則的推出目標是2027 年上半年。",
+   "news_title_en": "FSC drafts four prohibited categories to curb bank mis-selling",
+   "id": "2026-12-23-05"
   }
  ]
 }
