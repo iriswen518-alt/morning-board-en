@@ -1,95 +1,110 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"tumbles\" mean?",
+   "question": "In the summary, what does the word \"tumbled\" mean?",
    "options": [
-    "fluctuates slightly",
-    "remains unchanged",
-    "falls sharply",
-    "rises sharply"
+    "rose quickly",
+    "moved sideways",
+    "fell sharply",
+    "stayed the same"
    ],
    "answer": 2,
-   "explain_en": "\"Tumbles\" means to fall or drop quickly, as used to describe the TAIEX falling 853 points.",
-   "explain_zh": "「tumbles」在文中指的是快速下跌，就像台股指數跌了 853 點。",
-   "news_title_en": "TAIEX tumbles 853 points as chip-curb fears trigger foreign selling",
-   "id": "2026-12-23-00"
+   "explain_en": "The summary says the TAIEX tumbled 1,396.36 points, meaning it fell sharply.",
+   "explain_zh": "文章說 TAIEX \"tumbled\" 1,396.36 點，表示指數大幅下跌。",
+   "news_title_en": "Taiwan shares plunge 1,396 points, lose the 38,000 level",
+   "id": "2026-12-24-00"
   },
   {
    "type": "comprehension",
-   "question": "How much did foreign investors sell in net value according to the summary?",
+   "question": "On which date did the TAIEX close at 37,271.13?",
    "options": [
-    "NT$15.81 billion",
-    "NT$15.81 million",
-    "NT$19.13 billion",
-    "NT$33.12 billion"
+    "Dec 23",
+    "Dec 20",
+    "Dec 21",
+    "Dec 24"
    ],
    "answer": 0,
-   "explain_en": "The summary states foreign investors sold a net NT$15.81 bn.",
-   "explain_zh": "摘要中說外資淨賣出金額為 158.1 億新台幣。",
-   "news_title_en": "TAIEX tumbles 853 points as chip-curb fears trigger foreign selling",
-   "id": "2026-12-23-01"
+   "explain_en": "The summary states the index closed at 37,271.13 on Dec 23.",
+   "explain_zh": "摘要中說指數在 12 月 23 日收於 37,271.13。",
+   "news_title_en": "Taiwan shares plunge 1,396 points, lose the 38,000 level",
+   "id": "2026-12-24-01"
   },
   {
    "type": "vocab",
-   "question": "In the text, what does the word \"diverted\" mean?",
+   "question": "In the summary, what does the word \"compliance\" mean?",
    "options": [
-    "Protected from damage",
-    "Sent to a different destination",
-    "Improved the quality of",
-    "Sold at a higher price"
+    "Following rules and regulations",
+    "A type of computer chip",
+    "A shipping method",
+    "A financial profit"
    ],
-   "answer": 1,
-   "explain_en": "\"Diverted\" means the items were sent to a different destination than intended.",
-   "explain_zh": "「diverted」表示把東西送到不同於原本預期的目的地。",
-   "news_title_en": "US adds 12 Taiwan entities to its export-control blacklist",
-   "id": "2026-12-23-02"
+   "answer": 0,
+   "explain_en": "Here \"compliance\" refers to obeying legal or regulatory requirements, especially geopolitical ones.",
+   "explain_zh": "這裡的「compliance」指的是遵守法律或規範，特別是地緣政治相關的規定。",
+   "news_title_en": "U.S. chip-export curbs cloud Taiwan's AI-server shipments",
+   "id": "2026-12-24-02"
   },
   {
    "type": "comprehension",
-   "question": "When did the new Entity List become effective?",
+   "question": "According to the minister, until which year is there no sign of a downturn in AI‑server shipments?",
    "options": [
-    "December 1",
-    "January 5",
-    "December 18",
-    "November 30"
+    "2026",
+    "2028",
+    "2025",
+    "2027"
+   ],
+   "answer": 3,
+   "explain_en": "The summary says there is no sign yet of a downturn until 2027.",
+   "explain_zh": "摘要中提到，直到2027年之前都沒有看到出貨量下滑的跡象。",
+   "news_title_en": "U.S. chip-export curbs cloud Taiwan's AI-server shipments",
+   "id": "2026-12-24-03"
+  },
+  {
+   "type": "comprehension",
+   "question": "According to the summary, when could the new insurance rules take effect?",
+   "options": [
+    "Mid‑2026",
+    "December 2022",
+    "End‑March 2027",
+    "January 2025"
    ],
    "answer": 2,
-   "explain_en": "The summary states the update is effective December 18.",
-   "explain_zh": "摘要中說此更新於 12 月 18 日生效。",
-   "news_title_en": "US adds 12 Taiwan entities to its export-control blacklist",
-   "id": "2026-12-23-03"
+   "explain_en": "The text says the change could take effect as early as end‑March 2027, pending sub‑rules and filing details.",
+   "explain_zh": "文中指出，若符合相關細則，這項變更最早可能在 2027 年 3 月底生效。",
+   "news_title_en": "FSC floats looser rules for insurance-product innovation",
+   "id": "2026-12-24-04"
   },
   {
    "type": "vocab",
-   "question": "What does the phrase \"mis‑selling\" mean as used in the text?",
+   "question": "In the summary, what does the word \"deregulation\" mean?",
    "options": [
-    "Selling a product online only",
-    "Selling a product to someone who does not need it or is unsuitable",
-    "Selling a product at a higher price than its value",
-    "Selling a product without any profit"
+    "Increasing taxes on insurers",
+    "Creating new insurance products",
+    "Allowing the government to set stricter rules",
+    "Removing or reducing rules and controls"
    ],
-   "answer": 1,
-   "explain_en": "Mis‑selling means offering a financial product that is unsuitable or not needed by the customer.",
-   "explain_zh": "「mis‑selling」指的是向客戶推銷不適合或不需要的金融商品。",
-   "news_title_en": "FSC drafts four prohibited categories to curb bank mis-selling",
-   "id": "2026-12-23-04"
+   "answer": 3,
+   "explain_en": "\"Deregulation\" means removing or reducing rules, letting insurers have more freedom to set premiums.",
+   "explain_zh": "「deregulation」指的是取消或減少規範，讓保險公司在設定保費時有更大的自由度。",
+   "news_title_en": "2027 pricing overhaul seen reshaping insurance products",
+   "id": "2026-12-24-05"
   },
   {
    "type": "comprehension",
-   "question": "When do regulators aim to have the new rules rolled out?",
+   "question": "When could the FSC's pricing deregulation be launched according to the report?",
    "options": [
-    "Mid 2026",
-    "End of 2028",
-    "First half of 2027",
-    "Early 2025"
+    "December 2027",
+    "End of March 2027",
+    "June 2027",
+    "January 2027"
    ],
-   "answer": 2,
-   "explain_en": "The summary states the rollout is targeted for the first half of 2027.",
-   "explain_zh": "摘要中說明，規則的推出目標是2027 年上半年。",
-   "news_title_en": "FSC drafts four prohibited categories to curb bank mis-selling",
-   "id": "2026-12-23-05"
+   "answer": 1,
+   "explain_en": "The summary states the deregulation could launch as early as end-March 2027.",
+   "explain_zh": "摘要中說明，這項定價放寬最早可能在2027年三月底推出。",
+   "news_title_en": "2027 pricing overhaul seen reshaping insurance products",
+   "id": "2026-12-24-06"
   }
  ]
 }
