@@ -1,110 +1,185 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"tumbled\" mean?",
+   "question": "In the summary, what does the word \"rebound\" mean?",
    "options": [
-    "rose quickly",
-    "moved sideways",
-    "fell sharply",
-    "stayed the same"
+    "to recover after a decline",
+    "to fall sharply",
+    "to stay the same",
+    "to increase slowly"
    ],
-   "answer": 2,
-   "explain_en": "The summary says the TAIEX tumbled 1,396.36 points, meaning it fell sharply.",
-   "explain_zh": "文章說 TAIEX \"tumbled\" 1,396.36 點，表示指數大幅下跌。",
-   "news_title_en": "Taiwan shares plunge 1,396 points, lose the 38,000 level",
-   "id": "2026-12-24-00"
+   "answer": 0,
+   "explain_en": "Here \"rebound\" means the index recovered and went up after previously falling.",
+   "explain_zh": "此處的「rebound」指的是指數在下跌後回升。",
+   "news_title_en": "TAIEX rebounds 768 points to reclaim 38,000 as TSMC leads",
+   "id": "2026-12-25-00"
   },
   {
    "type": "comprehension",
-   "question": "On which date did the TAIEX close at 37,271.13?",
+   "question": "By how much did the turnover decrease compared to the previous session?",
    "options": [
-    "Dec 23",
-    "Dec 20",
-    "Dec 21",
-    "Dec 24"
+    "about NT$100 billion",
+    "about NT$50 billion",
+    "about NT$200 billion",
+    "about NT$150 billion"
    ],
    "answer": 0,
-   "explain_en": "The summary states the index closed at 37,271.13 on Dec 23.",
-   "explain_zh": "摘要中說指數在 12 月 23 日收於 37,271.13。",
-   "news_title_en": "Taiwan shares plunge 1,396 points, lose the 38,000 level",
-   "id": "2026-12-24-01"
+   "explain_en": "The summary says turnover was about NT$100 billion lighter than the prior session.",
+   "explain_zh": "摘要指出成交量比前一交易日少約100億新台幣。",
+   "news_title_en": "TAIEX rebounds 768 points to reclaim 38,000 as TSMC leads",
+   "id": "2026-12-25-01"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"compliance\" mean?",
+   "question": "In the summary, what does the word \"build-out\" mean?",
    "options": [
-    "Following rules and regulations",
     "A type of computer chip",
-    "A shipping method",
-    "A financial profit"
-   ],
-   "answer": 0,
-   "explain_en": "Here \"compliance\" refers to obeying legal or regulatory requirements, especially geopolitical ones.",
-   "explain_zh": "這裡的「compliance」指的是遵守法律或規範，特別是地緣政治相關的規定。",
-   "news_title_en": "U.S. chip-export curbs cloud Taiwan's AI-server shipments",
-   "id": "2026-12-24-02"
-  },
-  {
-   "type": "comprehension",
-   "question": "According to the minister, until which year is there no sign of a downturn in AI‑server shipments?",
-   "options": [
-    "2026",
-    "2028",
-    "2025",
-    "2027"
-   ],
-   "answer": 3,
-   "explain_en": "The summary says there is no sign yet of a downturn until 2027.",
-   "explain_zh": "摘要中提到，直到2027年之前都沒有看到出貨量下滑的跡象。",
-   "news_title_en": "U.S. chip-export curbs cloud Taiwan's AI-server shipments",
-   "id": "2026-12-24-03"
-  },
-  {
-   "type": "comprehension",
-   "question": "According to the summary, when could the new insurance rules take effect?",
-   "options": [
-    "Mid‑2026",
-    "December 2022",
-    "End‑March 2027",
-    "January 2025"
-   ],
-   "answer": 2,
-   "explain_en": "The text says the change could take effect as early as end‑March 2027, pending sub‑rules and filing details.",
-   "explain_zh": "文中指出，若符合相關細則，這項變更最早可能在 2027 年 3 月底生效。",
-   "news_title_en": "FSC floats looser rules for insurance-product innovation",
-   "id": "2026-12-24-04"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"deregulation\" mean?",
-   "options": [
-    "Increasing taxes on insurers",
-    "Creating new insurance products",
-    "Allowing the government to set stricter rules",
-    "Removing or reducing rules and controls"
-   ],
-   "answer": 3,
-   "explain_en": "\"Deregulation\" means removing or reducing rules, letting insurers have more freedom to set premiums.",
-   "explain_zh": "「deregulation」指的是取消或減少規範，讓保險公司在設定保費時有更大的自由度。",
-   "news_title_en": "2027 pricing overhaul seen reshaping insurance products",
-   "id": "2026-12-24-05"
-  },
-  {
-   "type": "comprehension",
-   "question": "When could the FSC's pricing deregulation be launched according to the report?",
-   "options": [
-    "December 2027",
-    "End of March 2027",
-    "June 2027",
-    "January 2027"
+    "The process of constructing or expanding something",
+    "A financial profit margin",
+    "A government regulation"
    ],
    "answer": 1,
-   "explain_en": "The summary states the deregulation could launch as early as end-March 2027.",
-   "explain_zh": "摘要中說明，這項定價放寬最早可能在2027年三月底推出。",
-   "news_title_en": "2027 pricing overhaul seen reshaping insurance products",
-   "id": "2026-12-24-06"
+   "explain_en": "\"Build-out\" refers to the process of constructing or expanding the AI infrastructure and hardware supply chain.",
+   "explain_zh": "「build-out」指的是建設或擴充 AI 基礎設施與硬體供應鏈的過程。",
+   "news_title_en": "AI demand keeps Taiwan IT makers' revenue above NT$2 trillion",
+   "id": "2026-12-25-02"
+  },
+  {
+   "type": "comprehension",
+   "question": "According to the summary, which month had the highest combined monthly sales for Taiwan's IT manufacturers?",
+   "options": [
+    "October",
+    "November",
+    "September",
+    "December"
+   ],
+   "answer": 0,
+   "explain_en": "The summary states that October's sales were a record, higher than November's NT$2 trillion level.",
+   "explain_zh": "摘要說十月份的銷售創下紀錄，超過十一月份的兩兆新台幣水平。",
+   "news_title_en": "AI demand keeps Taiwan IT makers' revenue above NT$2 trillion",
+   "id": "2026-12-25-03"
+  },
+  {
+   "type": "vocab",
+   "question": "In the text, what does the word \"pre-emptive\" mean?",
+   "options": [
+    "Done after a problem happens",
+    "Done by accident",
+    "Done before a problem happens",
+    "Done by a committee"
+   ],
+   "answer": 2,
+   "explain_en": "\"Pre-emptive\" means taking action before an expected problem occurs, to prevent it.",
+   "explain_zh": "「pre-emptive」指的是在問題發生前先採取行動，以防止問題發生。",
+   "news_title_en": "Central bank delivers pre-emptive quarter-click hike to 2.125%",
+   "id": "2026-12-25-04"
+  },
+  {
+   "type": "comprehension",
+   "question": "On what date did Taiwan's central bank raise its rediscount rate?",
+   "options": [
+    "Dec 20",
+    "Dec 17",
+    "Dec 19",
+    "Dec 18"
+   ],
+   "answer": 1,
+   "explain_en": "The summary states the rate was raised on Dec 17.",
+   "explain_zh": "摘要中說明利率是在 12 月 17 日上調的。",
+   "news_title_en": "Central bank delivers pre-emptive quarter-click hike to 2.125%",
+   "id": "2026-12-25-05"
+  },
+  {
+   "type": "vocab",
+   "question": "In the text, what does the word \"threshold\" mean?",
+   "options": [
+    "a type of financial product",
+    "a profit margin",
+    "a government agency",
+    "the minimum level required"
+   ],
+   "answer": 3,
+   "explain_en": "Here \"threshold\" refers to the minimum amount of assets a client must have to qualify for a service.",
+   "explain_zh": "這裡的「threshold」指的是客戶必須達到的最低資產金額。",
+   "news_title_en": "FSC's Wealth Management 2.0 lifts high-asset AUM to NT$2.55 trillion",
+   "id": "2026-12-25-06"
+  },
+  {
+   "type": "comprehension",
+   "question": "How many lenders were approved after the AUM threshold was removed?",
+   "options": [
+    "30",
+    "15",
+    "25",
+    "20"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states that 25 lenders are now approved.",
+   "explain_zh": "摘要中說明，現在有 25 家金融機構獲得批准。",
+   "news_title_en": "FSC's Wealth Management 2.0 lifts high-asset AUM to NT$2.55 trillion",
+   "id": "2026-12-25-07"
+  },
+  {
+   "type": "vocab",
+   "question": "In the text, what does the word \"exemption\" mean?",
+   "options": [
+    "A tax that must be paid",
+    "A type of investment",
+    "A penalty for late payment",
+    "A reduction or removal of tax liability"
+   ],
+   "answer": 3,
+   "explain_en": "An exemption means a reduction or removal of tax that would otherwise be due.",
+   "explain_zh": "「exemption」指的是免除或減少本應繳納的稅金。",
+   "news_title_en": "Estate- and gift-tax exemptions raised for 2027 on CPI adjustment",
+   "id": "2026-12-25-08"
+  },
+  {
+   "type": "comprehension",
+   "question": "What will be the new estate-tax exemption amount starting Jan 1, 2027?",
+   "options": [
+    "NT$14.92 million",
+    "NT$2.73 million",
+    "NT$2.44 million",
+    "NT$13.33 million"
+   ],
+   "answer": 0,
+   "explain_en": "The summary states the estate-tax exemption rises to NT$14.92 million from Jan 1, 2027.",
+   "explain_zh": "摘要中說明，2027 年 1 月 1 日起遺產稅免稅額將提升至 1,492 萬新台幣。",
+   "news_title_en": "Estate- and gift-tax exemptions raised for 2027 on CPI adjustment",
+   "id": "2026-12-25-09"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"boom\" mean?",
+   "options": [
+    "a stable level",
+    "a decrease",
+    "a sudden increase",
+    "a financial loss"
+   ],
+   "answer": 2,
+   "explain_en": "Here \"boom\" refers to a rapid and large increase in exports.",
+   "explain_zh": "此處的「boom」指的是出口量快速且大幅上升。",
+   "news_title_en": "DGBAS lifts 2026 growth forecast to 13.28% on export boom",
+   "id": "2026-12-25-10"
+  },
+  {
+   "type": "comprehension",
+   "question": "What is the projected GDP growth rate for 2027 according to the summary?",
+   "options": [
+    "10.42%",
+    "6.51%",
+    "46.67%",
+    "13.28%"
+   ],
+   "answer": 1,
+   "explain_en": "The summary states that growth of 6.51% is projected for 2027.",
+   "explain_zh": "摘要中說明2027年的預估GDP成長率為6.51%。",
+   "news_title_en": "DGBAS lifts 2026 growth forecast to 13.28% on export boom",
+   "id": "2026-12-25-11"
   }
  ]
 }
