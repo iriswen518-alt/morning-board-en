@@ -1,125 +1,125 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-27",
  "questions": [
   {
    "type": "vocab",
    "question": "In the summary, what does the word \"rebound\" mean?",
    "options": [
-    "to recover after a decline",
-    "to fall sharply",
-    "to stay the same",
-    "to increase slowly"
-   ],
-   "answer": 0,
-   "explain_en": "Here \"rebound\" means the index recovered and went up after previously falling.",
-   "explain_zh": "此處的「rebound」指的是指數在下跌後回升。",
-   "news_title_en": "TAIEX rebounds 768 points to reclaim 38,000 as TSMC leads",
-   "id": "2026-12-25-00"
-  },
-  {
-   "type": "comprehension",
-   "question": "By how much did the turnover decrease compared to the previous session?",
-   "options": [
-    "about NT$100 billion",
-    "about NT$50 billion",
-    "about NT$200 billion",
-    "about NT$150 billion"
-   ],
-   "answer": 0,
-   "explain_en": "The summary says turnover was about NT$100 billion lighter than the prior session.",
-   "explain_zh": "摘要指出成交量比前一交易日少約100億新台幣。",
-   "news_title_en": "TAIEX rebounds 768 points to reclaim 38,000 as TSMC leads",
-   "id": "2026-12-25-01"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"build-out\" mean?",
-   "options": [
-    "A type of computer chip",
-    "The process of constructing or expanding something",
-    "A financial profit margin",
-    "A government regulation"
+    "A new product launch",
+    "A rise after a decline",
+    "A legal dispute",
+    "A holiday celebration"
    ],
    "answer": 1,
-   "explain_en": "\"Build-out\" refers to the process of constructing or expanding the AI infrastructure and hardware supply chain.",
-   "explain_zh": "「build-out」指的是建設或擴充 AI 基礎設施與硬體供應鏈的過程。",
-   "news_title_en": "AI demand keeps Taiwan IT makers' revenue above NT$2 trillion",
-   "id": "2026-12-25-02"
+   "explain_en": "Here \"rebound\" describes the index moving up again after falling earlier.",
+   "explain_zh": "此處的「rebound」指的是指數在先前下跌後再次上升。",
+   "news_title_en": "TAIEX ends holiday-shortened week back above 38,000 as TSMC leads rebound",
+   "id": "2026-12-27-00"
   },
   {
    "type": "comprehension",
-   "question": "According to the summary, which month had the highest combined monthly sales for Taiwan's IT manufacturers?",
+   "question": "By how many points did the TAIEX increase on Dec 24?",
    "options": [
-    "October",
-    "November",
-    "September",
-    "December"
+    "768.89 points",
+    "300.12 points",
+    "500.00 points",
+    "1,200.45 points"
    ],
    "answer": 0,
-   "explain_en": "The summary states that October's sales were a record, higher than November's NT$2 trillion level.",
-   "explain_zh": "摘要說十月份的銷售創下紀錄，超過十一月份的兩兆新台幣水平。",
-   "news_title_en": "AI demand keeps Taiwan IT makers' revenue above NT$2 trillion",
-   "id": "2026-12-25-03"
+   "explain_en": "The summary states the index jumped 768.89 points on that day.",
+   "explain_zh": "摘要中說明指數在當天上漲了768.89點。",
+   "news_title_en": "TAIEX ends holiday-shortened week back above 38,000 as TSMC leads rebound",
+   "id": "2026-12-27-01"
   },
   {
    "type": "vocab",
-   "question": "In the text, what does the word \"pre-emptive\" mean?",
+   "question": "In the summary, what does the word \"oversight\" mean?",
    "options": [
-    "Done after a problem happens",
-    "Done by accident",
-    "Done before a problem happens",
-    "Done by a committee"
+    "A financial profit",
+    "Supervision and monitoring",
+    "A mistake or error",
+    "A type of chip"
    ],
-   "answer": 2,
-   "explain_en": "\"Pre-emptive\" means taking action before an expected problem occurs, to prevent it.",
-   "explain_zh": "「pre-emptive」指的是在問題發生前先採取行動，以防止問題發生。",
-   "news_title_en": "Central bank delivers pre-emptive quarter-click hike to 2.125%",
-   "id": "2026-12-25-04"
+   "answer": 1,
+   "explain_en": "Here \"oversight\" refers to the supervision and monitoring of AI-chip activities.",
+   "explain_zh": "此處的「oversight」指的是對 AI 晶片活動的監督與管理。",
+   "news_title_en": "US House passes export-control modernization bill, sending chip rules to Trump",
+   "id": "2026-12-27-02"
   },
   {
    "type": "comprehension",
-   "question": "On what date did Taiwan's central bank raise its rediscount rate?",
+   "question": "How many votes did the US House give to the export-control modernization bill?",
    "options": [
-    "Dec 20",
-    "Dec 17",
-    "Dec 19",
-    "Dec 18"
+    "331-0",
+    "250-80",
+    "300-30",
+    "200-131"
    ],
-   "answer": 1,
-   "explain_en": "The summary states the rate was raised on Dec 17.",
-   "explain_zh": "摘要中說明利率是在 12 月 17 日上調的。",
-   "news_title_en": "Central bank delivers pre-emptive quarter-click hike to 2.125%",
-   "id": "2026-12-25-05"
+   "answer": 0,
+   "explain_en": "The summary states the bill passed by a vote of 331-0.",
+   "explain_zh": "摘要中說明該法案以 331 票贊成、0 票反對通過。",
+   "news_title_en": "US House passes export-control modernization bill, sending chip rules to Trump",
+   "id": "2026-12-27-03"
   },
   {
    "type": "vocab",
-   "question": "In the text, what does the word \"threshold\" mean?",
+   "question": "What does the phrase \"cross‑institution joint‑defence mechanisms\" mean as used in the text?",
    "options": [
-    "a type of financial product",
-    "a profit margin",
-    "a government agency",
-    "the minimum level required"
+    "A marketing strategy for banks",
+    "Ways banks work together to protect against fraud",
+    "A new type of banking software",
+    "A government law about taxes"
+   ],
+   "answer": 1,
+   "explain_en": "It refers to banks cooperating with each other to defend against fraud across institutions.",
+   "explain_zh": "指的是銀行之間合作，針對跨機構的詐騙進行防禦。",
+   "news_title_en": "FSC's bank-CEO liaison meeting puts e-banking security and anti-fraud front and centre",
+   "id": "2026-12-27-04"
+  },
+  {
+   "type": "comprehension",
+   "question": "According to the summary, when did the number of flagged accounts start to fall steadily?",
+   "options": [
+    "Since October 2025",
+    "Since December 2024",
+    "Since January 2026",
+    "Since November 2025"
    ],
    "answer": 3,
-   "explain_en": "Here \"threshold\" refers to the minimum amount of assets a client must have to qualify for a service.",
-   "explain_zh": "這裡的「threshold」指的是客戶必須達到的最低資產金額。",
-   "news_title_en": "FSC's Wealth Management 2.0 lifts high-asset AUM to NT$2.55 trillion",
-   "id": "2026-12-25-06"
+   "explain_en": "The summary states the flagged accounts have fallen steadily since November 2025.",
+   "explain_zh": "摘要中說明，警示帳戶的數量自2025年11月起持續下降。",
+   "news_title_en": "FSC's bank-CEO liaison meeting puts e-banking security and anti-fraud front and centre",
+   "id": "2026-12-27-05"
+  },
+  {
+   "type": "vocab",
+   "question": "In the text, what does the word \"succession\" mean?",
+   "options": [
+    "The process of passing wealth to the next generation",
+    "A type of investment product",
+    "A banking fee",
+    "A legal dispute over property"
+   ],
+   "answer": 0,
+   "explain_en": "Here \"succession\" refers to the transfer of wealth or leadership from one generation to the next.",
+   "explain_zh": "這裡的「succession」指的是財富或領導權從一代傳到下一代。",
+   "news_title_en": "Taipei Fubon Bank pushes \"wealth blueprint\" as family-governance gaps persist",
+   "id": "2026-12-27-06"
   },
   {
    "type": "comprehension",
-   "question": "How many lenders were approved after the AUM threshold was removed?",
+   "question": "According to the summary, what percentage of surveyed families have reached consensus on wealth transfer?",
    "options": [
-    "30",
-    "15",
-    "25",
-    "20"
+    "58%",
+    "40%",
+    "25%",
+    "16.9%"
    ],
-   "answer": 2,
-   "explain_en": "The summary states that 25 lenders are now approved.",
-   "explain_zh": "摘要中說明，現在有 25 家金融機構獲得批准。",
-   "news_title_en": "FSC's Wealth Management 2.0 lifts high-asset AUM to NT$2.55 trillion",
-   "id": "2026-12-25-07"
+   "answer": 3,
+   "explain_en": "The summary states that only about 16.9% of families have reached consensus on wealth transfer.",
+   "explain_zh": "摘要中提到只有約 16.9% 的家庭在財富移轉上達成共識。",
+   "news_title_en": "Taipei Fubon Bank pushes \"wealth blueprint\" as family-governance gaps persist",
+   "id": "2026-12-27-07"
   },
   {
    "type": "vocab",
@@ -128,58 +128,58 @@
     "A tax that must be paid",
     "A type of investment",
     "A penalty for late payment",
-    "A reduction or removal of tax liability"
+    "A reduction or removal of tax that would otherwise be owed"
    ],
    "answer": 3,
-   "explain_en": "An exemption means a reduction or removal of tax that would otherwise be due.",
-   "explain_zh": "「exemption」指的是免除或減少本應繳納的稅金。",
-   "news_title_en": "Estate- and gift-tax exemptions raised for 2027 on CPI adjustment",
-   "id": "2026-12-25-08"
+   "explain_en": "An exemption is a reduction or removal of tax that would otherwise be owed.",
+   "explain_zh": "「exemption」指的是免除或減免本應繳納的稅金。",
+   "news_title_en": "2027 estate- and gift-tax exemptions confirmed higher under CPI indexing",
+   "id": "2026-12-27-08"
   },
   {
    "type": "comprehension",
-   "question": "What will be the new estate-tax exemption amount starting Jan 1, 2027?",
+   "question": "When will the new estate‑tax exemption of NT$14.92 million take effect?",
    "options": [
-    "NT$14.92 million",
-    "NT$2.73 million",
-    "NT$2.44 million",
-    "NT$13.33 million"
+    "January 1, 2028",
+    "January 1, 2027",
+    "January 1, 2026",
+    "January 1, 2029"
    ],
-   "answer": 0,
-   "explain_en": "The summary states the estate-tax exemption rises to NT$14.92 million from Jan 1, 2027.",
-   "explain_zh": "摘要中說明，2027 年 1 月 1 日起遺產稅免稅額將提升至 1,492 萬新台幣。",
-   "news_title_en": "Estate- and gift-tax exemptions raised for 2027 on CPI adjustment",
-   "id": "2026-12-25-09"
+   "answer": 1,
+   "explain_en": "The summary states the new exemption is effective on Jan 1, 2027.",
+   "explain_zh": "摘要中說明新免稅額自 2027 年 1 月 1 日起生效。",
+   "news_title_en": "2027 estate- and gift-tax exemptions confirmed higher under CPI indexing",
+   "id": "2026-12-27-09"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"boom\" mean?",
+   "question": "In the summary, what does the word \"moderating\" mean?",
    "options": [
-    "a stable level",
-    "a decrease",
-    "a sudden increase",
-    "a financial loss"
+    "Increasing rapidly",
+    "Getting slower or less extreme",
+    "Staying the same",
+    "Growing larger"
    ],
-   "answer": 2,
-   "explain_en": "Here \"boom\" refers to a rapid and large increase in exports.",
-   "explain_zh": "此處的「boom」指的是出口量快速且大幅上升。",
-   "news_title_en": "DGBAS lifts 2026 growth forecast to 13.28% on export boom",
-   "id": "2026-12-25-10"
+   "answer": 1,
+   "explain_en": "Here \"moderating\" means the growth rate will become slower or less extreme.",
+   "explain_zh": "此處的「moderating」指的是成長率會變得較緩慢或較不劇烈。",
+   "news_title_en": "DGBAS sees 2026 growth near 13.3% and exports topping US$1 trillion in 2027",
+   "id": "2026-12-27-10"
   },
   {
    "type": "comprehension",
-   "question": "What is the projected GDP growth rate for 2027 according to the summary?",
+   "question": "According to the forecast, what is the expected value of Taiwan's merchandise exports in 2027?",
    "options": [
-    "10.42%",
-    "6.51%",
-    "46.67%",
-    "13.28%"
+    "About US$1.11 trillion",
+    "About US$938.6 billion",
+    "About US$1.5 trillion",
+    "About US$800 billion"
    ],
-   "answer": 1,
-   "explain_en": "The summary states that growth of 6.51% is projected for 2027.",
-   "explain_zh": "摘要中說明2027年的預估GDP成長率為6.51%。",
-   "news_title_en": "DGBAS lifts 2026 growth forecast to 13.28% on export boom",
-   "id": "2026-12-25-11"
+   "answer": 0,
+   "explain_en": "The summary states exports will break above US$1.11 trillion in 2027.",
+   "explain_zh": "摘要中提到2027年的商品出口將突破約 1.11 兆美元。",
+   "news_title_en": "DGBAS sees 2026 growth near 13.3% and exports topping US$1 trillion in 2027",
+   "id": "2026-12-27-11"
   }
  ]
 }
