@@ -1,155 +1,185 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the phrase \"profit-validation\" mean?",
+   "question": "In the summary, what does the phrase \"squared books\" mean?",
    "options": [
-    "Checking that companies are actually making profit",
-    "Validating profit forecasts with past data",
-    "Ensuring profits are taxed correctly",
-    "Predicting future profits based on trends"
-   ],
-   "answer": 0,
-   "explain_en": "The text uses \"profit-validation\" to describe a phase where investors focus on confirming that companies are truly generating profit, not just projected gains.",
-   "explain_zh": "文中「profit-validation」指的是投資人關注確認公司真的在賺錢，而不是僅僅預測未來的獲利。",
-   "news_title_en": "Taiwan stocks pause after reclaiming 38,000",
-   "id": "2026-12-28-00"
-  },
-  {
-   "type": "comprehension",
-   "question": "What was the total turnover of Taiwan stocks during the year-end and Christmas holidays?",
-   "options": [
-    "NT$38,000",
-    "NT$1.2bn",
-    "NT$586.4bn",
-    "NT$2027bn"
+    "to calculate the area of a square",
+    "to write down financial reports",
+    "to finalize or settle investment positions",
+    "to increase the number of shares owned"
    ],
    "answer": 2,
-   "explain_en": "The summary states that turnover shrank to NT$586.4 billion during the holidays.",
-   "explain_zh": "摘要中說明，年終與聖誕假期期間的成交額縮減至新台幣586.4億。",
-   "news_title_en": "Taiwan stocks pause after reclaiming 38,000",
-   "id": "2026-12-28-01"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"surging\" mean?",
-   "options": [
-    "increasing rapidly",
-    "being uncertain",
-    "staying the same",
-    "decreasing quickly"
-   ],
-   "answer": 0,
-   "explain_en": "\"Surging\" means increasing rapidly, as used for AI-chip orders.",
-   "explain_zh": "「surging」指快速增加，這裡形容 AI 晶片訂單的情況。",
-   "news_title_en": "AI demand drives foundry market up 37% in 2026",
-   "id": "2026-12-28-02"
+   "explain_en": "Here \"squared books\" means investors closed or settled their positions before year‑end.",
+   "explain_zh": "在此指投資人於年終前把持倉結清或平倉。",
+   "news_title_en": "Taiwan stocks end lower as year-end trading thins; TSMC flat at NT$2,120",
+   "id": "2026-12-29-00"
   },
   {
    "type": "comprehension",
-   "question": "According to the summary, what percentage of the new foundry revenue added in Q4 is TSMC expected to supply?",
+   "question": "What was the closing level of the TAIEX on December 28?",
    "options": [
-    "exactly 100%",
-    "nearly 90%",
-    "about 50%",
-    "around 30%"
+    "37,870.34",
+    "38,000.00",
+    "37,500.00",
+    "37,208.00"
    ],
-   "answer": 1,
-   "explain_en": "The summary states TSMC is set to supply nearly 90% of the new foundry revenue added in Q4.",
-   "explain_zh": "摘要中說 TSMC 預計將供應 Q4 新增代工收入的近 90%。",
-   "news_title_en": "AI demand drives foundry market up 37% in 2026",
-   "id": "2026-12-28-03"
+   "answer": 0,
+   "explain_en": "The summary states the TAIEX closed at 37,870.34 on Dec 28.",
+   "explain_zh": "摘要中說明台股指數在12月28日收於 37,870.34 點。",
+   "news_title_en": "Taiwan stocks end lower as year-end trading thins; TSMC flat at NT$2,120",
+   "id": "2026-12-29-01"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"drain\" mean?",
+   "question": "In the summary, what does the word \"moat\" mean?",
    "options": [
-    "Take out or remove a large amount of something",
-    "Secure the network against attacks",
-    "Increase the price of a token",
-    "Create a new cryptocurrency"
-   ],
-   "answer": 0,
-   "explain_en": "Here \"drain\" means to remove or take away a large amount of money from the company's funds.",
-   "explain_zh": "在此文中「drain」指的是把公司資金大量取走或抽走。",
-   "news_title_en": "Coinbase says ~US$80m of its own funds stolen",
-   "id": "2026-12-28-04"
-  },
-  {
-   "type": "comprehension",
-   "question": "How much money did attackers steal from Coinbase?",
-   "options": [
-    "US$80–86 million",
-    "US$1–2 million",
-    "US$10–15 million",
-    "US$100–120 million"
-   ],
-   "answer": 0,
-   "explain_en": "The summary states the attackers drained roughly US$80–86 million of company‑owned funds.",
-   "explain_zh": "摘要中說攻擊者大約偷走了 8,000‑8,600 萬美元的公司資金。",
-   "news_title_en": "Coinbase says ~US$80m of its own funds stolen",
-   "id": "2026-12-28-05"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the phrase \"fixed-amount investing\" mean?",
-   "options": [
-    "Investing only when the market is down",
-    "Investing in foreign currencies",
-    "Investing a set amount of money regularly",
-    "Investing all savings at once"
-   ],
-   "answer": 2,
-   "explain_en": "It refers to putting the same amount of money into investments on a regular schedule, like monthly.",
-   "explain_zh": "指的是定期投入相同金額的投資，例如每月固定投入。",
-   "news_title_en": "74% of Taiwanese adults plan to buy ETFs next year",
-   "id": "2026-12-28-06"
-  },
-  {
-   "type": "comprehension",
-   "question": "According to the survey, what percentage of Taiwanese adults plan to allocate to ETFs in the next year?",
-   "options": [
-    "50%",
-    "100%",
-    "53%",
-    "74%"
+    "A type of semiconductor material",
+    "A financial loss",
+    "A deep trench used for irrigation",
+    "A protective barrier that gives a company a competitive advantage"
    ],
    "answer": 3,
-   "explain_en": "The summary states that 74% of the surveyed adults intend to allocate to ETFs over the next year.",
-   "explain_zh": "摘要中說有 74% 的受訪者打算在明年投入 ETF。",
-   "news_title_en": "74% of Taiwanese adults plan to buy ETFs next year",
-   "id": "2026-12-28-07"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"collateralized\" mean?",
-   "options": [
-    "Used as security for a loan",
-    "Made of metal",
-    "A type of chip",
-    "Related to computers"
-   ],
-   "answer": 0,
-   "explain_en": "\"Collateralized\" means the debt is backed by assets that can be taken if the loan is not repaid.",
-   "explain_zh": "「collateralized」指的是債務有資產作為擔保，如果不還款，資產會被收回。",
-   "news_title_en": "US export-control curbs ripple into Nvidia's second-hand GPU market",
-   "id": "2026-12-28-08"
+   "explain_en": "Here \"moat\" refers to a strong advantage that protects TSMC from competitors, like a defensive barrier.",
+   "explain_zh": "這裡的「moat」指的是讓台積電在競爭中具備防禦性的強大優勢。",
+   "news_title_en": "TSMC exec says Taiwan's full chip ecosystem is its moat as AI fuels growth",
+   "id": "2026-12-29-02"
   },
   {
    "type": "comprehension",
-   "question": "According to the summary, why are resellers holding large spot inventories?",
+   "question": "According to the summary, how much global chip output is projected for this year?",
    "options": [
-    "Because demand has increased",
-    "Because they cannot legally sell them",
-    "Because they are waiting for price drops",
-    "Because the chips are defective"
+    "Around US$2.0 trillion",
+    "Above US$1.6 trillion, possibly reaching US$1.7 trillion",
+    "Exactly US$1.5 trillion",
+    "Below US$1.0 trillion"
    ],
    "answer": 1,
-   "explain_en": "The summary says resellers cannot legally offload the inventories due to new export-control restrictions.",
-   "explain_zh": "摘要指出，由於新的出口管制限制，轉售商無法合法地出售這些庫存。",
-   "news_title_en": "US export-control curbs ripple into Nvidia's second-hand GPU market",
-   "id": "2026-12-28-09"
+   "explain_en": "The summary states the projection is above US$1.6 trillion and could reach US$1.7 trillion.",
+   "explain_zh": "摘要中提到今年全球晶片產值預估超過 1.6 兆美元，可能達到 1.7 兆美元。",
+   "news_title_en": "TSMC exec says Taiwan's full chip ecosystem is its moat as AI fuels growth",
+   "id": "2026-12-29-03"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"tumbles\" mean?",
+   "options": [
+    "grows slowly",
+    "stays the same",
+    "drops dramatically",
+    "rises sharply"
+   ],
+   "answer": 2,
+   "explain_en": "\"Tumbles\" means to fall or drop sharply, as used to describe the profit decline.",
+   "explain_zh": "「tumbles」在文中指大幅下跌，表示獲利大幅下降。",
+   "news_title_en": "Listed financial holdings' November profit tumbles on stock-market slump",
+   "id": "2026-12-29-04"
+  },
+  {
+   "type": "comprehension",
+   "question": "Which company had the highest earnings per share (EPS) in November?",
+   "options": [
+    "Mega Financial",
+    "Taiwan Life",
+    "Fubon",
+    "Cathay"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states that Fubon led on EPS at NT$8.76, which is higher than Cathay's NT$7.83.",
+   "explain_zh": "摘要說明富邦的每股盈餘為 NT$8.76，最高於其他公司。",
+   "news_title_en": "Listed financial holdings' November profit tumbles on stock-market slump",
+   "id": "2026-12-29-05"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"payout\" mean?",
+   "options": [
+    "A government tax policy",
+    "A financial audit report",
+    "A type of stock exchange",
+    "The amount of money paid out to investors"
+   ],
+   "answer": 3,
+   "explain_en": "A payout is the money that a fund distributes to its shareholders, like dividends.",
+   "explain_zh": "「payout」指的是基金分配給投資人的金額，也就是股息。",
+   "news_title_en": "High-yield ETF payouts split as year-end approaches",
+   "id": "2026-12-29-06"
+  },
+  {
+   "type": "comprehension",
+   "question": "Which fund added about 16,000 accounts in a month?",
+   "options": [
+    "Uni-President Taiwan Growth (00981A)",
+    "Taiwan Stock Exchange",
+    "Yuanta 0056",
+    "Capital Taiwan Selected High Dividend (00919)"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states that Yuanta 0056 added about 16,000 accounts in a month.",
+   "explain_zh": "摘要中提到 Yuanta 0056 在一個月內新增了約 16,000 個帳戶。",
+   "news_title_en": "High-yield ETF payouts split as year-end approaches",
+   "id": "2026-12-29-07"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"deduct\" mean?",
+   "options": [
+    "to invest in stocks",
+    "to remove from your taxable income",
+    "to add to your income",
+    "to receive a bonus"
+   ],
+   "answer": 1,
+   "explain_en": "Here \"deduct\" means to subtract an amount from the taxable income, lowering the tax you owe.",
+   "explain_zh": "在此文中「deduct」是指從應稅收入中減除金額，降低應付稅額。",
+   "news_title_en": "FSC floats tax breaks for new Taiwan Individual Savings Accounts",
+   "id": "2026-12-29-08"
+  },
+  {
+   "type": "comprehension",
+   "question": "When could the tax deduction for TISA start, if the law is approved?",
+   "options": [
+    "January 1, 2025",
+    "January 1, 2027",
+    "January 1, 2026",
+    "January 1, 2028"
+   ],
+   "answer": 1,
+   "explain_en": "The summary says the deduction is tentatively from Jan 1 2027, pending legislative approval.",
+   "explain_zh": "摘要中提到，若立法通過，扣除額將於 2027 年 1 月 1 日起實施。",
+   "news_title_en": "FSC floats tax breaks for new Taiwan Individual Savings Accounts",
+   "id": "2026-12-29-09"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"tightening\" mean?",
+   "options": [
+    "Reducing government spending",
+    "Expanding the money supply",
+    "Increasing interest rates",
+    "Lowering taxes"
+   ],
+   "answer": 2,
+   "explain_en": "\"Tightening\" refers to the central bank raising interest rates to make borrowing more expensive.",
+   "explain_zh": "「tightening」指的是央行提高利率，使借款成本上升。",
+   "news_title_en": "Taiwan's central bank raises rates again and flags inflation above 2%",
+   "id": "2026-12-29-10"
+  },
+  {
+   "type": "comprehension",
+   "question": "What discount rate did Taiwan's central bank set on Dec 17?",
+   "options": [
+    "1.500%",
+    "2.250%",
+    "2.125%",
+    "1.875%"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states the discount rate was raised to 2.125% on Dec 17.",
+   "explain_zh": "摘要中說明，12月17日央行將貼現率調升至2.125%。",
+   "news_title_en": "Taiwan's central bank raises rates again and flags inflation above 2%",
+   "id": "2026-12-29-11"
   }
  ]
 }
