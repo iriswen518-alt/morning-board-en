@@ -1,185 +1,140 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the phrase \"squared books\" mean?",
+   "question": "In the summary, what does the word \"tumbled\" mean?",
    "options": [
-    "to calculate the area of a square",
-    "to write down financial reports",
-    "to finalize or settle investment positions",
-    "to increase the number of shares owned"
+    "Stayed the same",
+    "Fell sharply",
+    "Went up sharply",
+    "Moved slowly"
    ],
-   "answer": 2,
-   "explain_en": "Here \"squared books\" means investors closed or settled their positions before year‑end.",
-   "explain_zh": "在此指投資人於年終前把持倉結清或平倉。",
-   "news_title_en": "Taiwan stocks end lower as year-end trading thins; TSMC flat at NT$2,120",
-   "id": "2026-12-29-00"
+   "answer": 1,
+   "explain_en": "\"Tumbled\" means the index fell sharply, as shown by the drop of 853.20 points.",
+   "explain_zh": "「tumbled」在此指指數大幅下跌，正如下降了 853.20 點所示。",
+   "news_title_en": "TAIEX sinks over 850 points as U.S. chip-export curbs rattle tech leaders",
+   "id": "2026-12-30-00"
   },
   {
    "type": "comprehension",
-   "question": "What was the closing level of the TAIEX on December 28?",
+   "question": "What caused the TAIEX to drop according to the summary?",
    "options": [
-    "37,870.34",
-    "38,000.00",
-    "37,500.00",
-    "37,208.00"
+    "A natural disaster in Taiwan",
+    "A rise in oil prices",
+    "U.S. House passing tighter chip-export controls",
+    "Taiwan's new tax law"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states the drop happened after the U.S. House passed legislation tightening chip-export controls.",
+   "explain_zh": "摘要說明，指數下跌是因為美國眾議院通過了更嚴格的晶片出口管制法案。",
+   "news_title_en": "TAIEX sinks over 850 points as U.S. chip-export curbs rattle tech leaders",
+   "id": "2026-12-30-01"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the phrase \"pricing power\" mean?",
+   "options": [
+    "The power to lower prices to beat competitors",
+    "The authority to decide which customers get orders",
+    "The ability to set higher prices because of strong demand",
+    "The capacity to produce more chips quickly"
+   ],
+   "answer": 2,
+   "explain_en": "\"Pricing power\" means the company can raise prices because customers need its products.",
+   "explain_zh": "「pricing power」指的是公司因需求旺盛而能提高價格的能力。",
+   "news_title_en": "TSMC November revenue hits record NT$562 billion, up 63.5% on AI demand",
+   "id": "2026-12-30-02"
+  },
+  {
+   "type": "comprehension",
+   "question": "According to the summary, why does TSMC have no spare wafer capacity?",
+   "options": [
+    "Because AI demand has decreased sharply",
+    "Because new factories are under construction",
+    "Because equipment deliveries are still lagging demand",
+    "Because the company decided to cut production"
+   ],
+   "answer": 2,
+   "explain_en": "The summary says equipment deliveries are still lagging demand, leaving no spare capacity.",
+   "explain_zh": "摘要指出，設備交付仍落後於需求，導致沒有剩餘的晶圓產能。",
+   "news_title_en": "TSMC November revenue hits record NT$562 billion, up 63.5% on AI demand",
+   "id": "2026-12-30-03"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"scrutiny\" mean?",
+   "options": [
+    "A detailed examination",
+    "A casual conversation",
+    "A quick look",
+    "A financial reward"
    ],
    "answer": 0,
-   "explain_en": "The summary states the TAIEX closed at 37,870.34 on Dec 28.",
-   "explain_zh": "摘要中說明台股指數在12月28日收於 37,870.34 點。",
-   "news_title_en": "Taiwan stocks end lower as year-end trading thins; TSMC flat at NT$2,120",
-   "id": "2026-12-29-01"
+   "explain_en": "\"Scrutiny\" means a close and careful examination, as the commission will look closely at banks and other firms.",
+   "explain_zh": "「scrutiny」指的是仔細審查，意指主管機關會緊密檢查銀行等機構。",
+   "news_title_en": "FSC unveils 2027 financial-examination priorities, sharpening oversight",
+   "id": "2026-12-30-04"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"moat\" mean?",
+   "question": "In the summary, what does the word \"tilt\" mean?",
    "options": [
-    "A type of semiconductor material",
-    "A financial loss",
-    "A deep trench used for irrigation",
-    "A protective barrier that gives a company a competitive advantage"
+    "A small change in direction or focus",
+    "A type of financial instrument",
+    "A weather phenomenon",
+    "A legal penalty"
+   ],
+   "answer": 0,
+   "explain_en": "Here \"tilt\" means a slight shift in emphasis, referring to the market’s move toward AI-related stocks.",
+   "explain_zh": "這裡的「tilt」指的是輕微的偏向或傾斜，表示市場向 AI 相關股票傾斜。",
+   "news_title_en": "Growth ETFs outpace dividend funds in 2026 as AI tilt reshapes income playbook",
+   "id": "2026-12-30-05"
+  },
+  {
+   "type": "comprehension",
+   "question": "According to the summary, what was the year‑to‑date return of the Capital Taiwan Growth ETF (00981A)?",
+   "options": [
+    "About 44%",
+    "About 20%",
+    "About 100%",
+    "About 76%"
    ],
    "answer": 3,
-   "explain_en": "Here \"moat\" refers to a strong advantage that protects TSMC from competitors, like a defensive barrier.",
-   "explain_zh": "這裡的「moat」指的是讓台積電在競爭中具備防禦性的強大優勢。",
-   "news_title_en": "TSMC exec says Taiwan's full chip ecosystem is its moat as AI fuels growth",
-   "id": "2026-12-29-02"
-  },
-  {
-   "type": "comprehension",
-   "question": "According to the summary, how much global chip output is projected for this year?",
-   "options": [
-    "Around US$2.0 trillion",
-    "Above US$1.6 trillion, possibly reaching US$1.7 trillion",
-    "Exactly US$1.5 trillion",
-    "Below US$1.0 trillion"
-   ],
-   "answer": 1,
-   "explain_en": "The summary states the projection is above US$1.6 trillion and could reach US$1.7 trillion.",
-   "explain_zh": "摘要中提到今年全球晶片產值預估超過 1.6 兆美元，可能達到 1.7 兆美元。",
-   "news_title_en": "TSMC exec says Taiwan's full chip ecosystem is its moat as AI fuels growth",
-   "id": "2026-12-29-03"
+   "explain_en": "The summary states the Growth ETF returned about 76% year‑to‑date.",
+   "explain_zh": "摘要中提到成長型 ETF 的年初至今報酬約為 76%。",
+   "news_title_en": "Growth ETFs outpace dividend funds in 2026 as AI tilt reshapes income playbook",
+   "id": "2026-12-30-06"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"tumbles\" mean?",
+   "question": "In the news, what does the word \"exemption\" mean?",
    "options": [
-    "grows slowly",
-    "stays the same",
-    "drops dramatically",
-    "rises sharply"
+    "a government rule",
+    "a tax that must be paid",
+    "a permission to not pay a tax",
+    "a type of bond"
    ],
    "answer": 2,
-   "explain_en": "\"Tumbles\" means to fall or drop sharply, as used to describe the profit decline.",
-   "explain_zh": "「tumbles」在文中指大幅下跌，表示獲利大幅下降。",
-   "news_title_en": "Listed financial holdings' November profit tumbles on stock-market slump",
-   "id": "2026-12-29-04"
+   "explain_en": "An exemption is a permission to be free from a rule, here it means not having to pay the tax.",
+   "explain_zh": "「exemption」指的是免除、免稅的意思，也就是不需要繳稅。",
+   "news_title_en": "Legislature extends bond and bond-ETF transaction-tax exemption for 10 years",
+   "id": "2026-12-30-07"
   },
   {
    "type": "comprehension",
-   "question": "Which company had the highest earnings per share (EPS) in November?",
+   "question": "When does the tax exemption for actively managed bond ETFs begin?",
    "options": [
-    "Mega Financial",
-    "Taiwan Life",
-    "Fubon",
-    "Cathay"
+    "Jan. 1, 2028",
+    "Jan. 1, 2026",
+    "Jan. 1, 2027",
+    "Jan. 1, 2025"
    ],
    "answer": 2,
-   "explain_en": "The summary states that Fubon led on EPS at NT$8.76, which is higher than Cathay's NT$7.83.",
-   "explain_zh": "摘要說明富邦的每股盈餘為 NT$8.76，最高於其他公司。",
-   "news_title_en": "Listed financial holdings' November profit tumbles on stock-market slump",
-   "id": "2026-12-29-05"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"payout\" mean?",
-   "options": [
-    "A government tax policy",
-    "A financial audit report",
-    "A type of stock exchange",
-    "The amount of money paid out to investors"
-   ],
-   "answer": 3,
-   "explain_en": "A payout is the money that a fund distributes to its shareholders, like dividends.",
-   "explain_zh": "「payout」指的是基金分配給投資人的金額，也就是股息。",
-   "news_title_en": "High-yield ETF payouts split as year-end approaches",
-   "id": "2026-12-29-06"
-  },
-  {
-   "type": "comprehension",
-   "question": "Which fund added about 16,000 accounts in a month?",
-   "options": [
-    "Uni-President Taiwan Growth (00981A)",
-    "Taiwan Stock Exchange",
-    "Yuanta 0056",
-    "Capital Taiwan Selected High Dividend (00919)"
-   ],
-   "answer": 2,
-   "explain_en": "The summary states that Yuanta 0056 added about 16,000 accounts in a month.",
-   "explain_zh": "摘要中提到 Yuanta 0056 在一個月內新增了約 16,000 個帳戶。",
-   "news_title_en": "High-yield ETF payouts split as year-end approaches",
-   "id": "2026-12-29-07"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"deduct\" mean?",
-   "options": [
-    "to invest in stocks",
-    "to remove from your taxable income",
-    "to add to your income",
-    "to receive a bonus"
-   ],
-   "answer": 1,
-   "explain_en": "Here \"deduct\" means to subtract an amount from the taxable income, lowering the tax you owe.",
-   "explain_zh": "在此文中「deduct」是指從應稅收入中減除金額，降低應付稅額。",
-   "news_title_en": "FSC floats tax breaks for new Taiwan Individual Savings Accounts",
-   "id": "2026-12-29-08"
-  },
-  {
-   "type": "comprehension",
-   "question": "When could the tax deduction for TISA start, if the law is approved?",
-   "options": [
-    "January 1, 2025",
-    "January 1, 2027",
-    "January 1, 2026",
-    "January 1, 2028"
-   ],
-   "answer": 1,
-   "explain_en": "The summary says the deduction is tentatively from Jan 1 2027, pending legislative approval.",
-   "explain_zh": "摘要中提到，若立法通過，扣除額將於 2027 年 1 月 1 日起實施。",
-   "news_title_en": "FSC floats tax breaks for new Taiwan Individual Savings Accounts",
-   "id": "2026-12-29-09"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"tightening\" mean?",
-   "options": [
-    "Reducing government spending",
-    "Expanding the money supply",
-    "Increasing interest rates",
-    "Lowering taxes"
-   ],
-   "answer": 2,
-   "explain_en": "\"Tightening\" refers to the central bank raising interest rates to make borrowing more expensive.",
-   "explain_zh": "「tightening」指的是央行提高利率，使借款成本上升。",
-   "news_title_en": "Taiwan's central bank raises rates again and flags inflation above 2%",
-   "id": "2026-12-29-10"
-  },
-  {
-   "type": "comprehension",
-   "question": "What discount rate did Taiwan's central bank set on Dec 17?",
-   "options": [
-    "1.500%",
-    "2.250%",
-    "2.125%",
-    "1.875%"
-   ],
-   "answer": 2,
-   "explain_en": "The summary states the discount rate was raised to 2.125% on Dec 17.",
-   "explain_zh": "摘要中說明，12月17日央行將貼現率調升至2.125%。",
-   "news_title_en": "Taiwan's central bank raises rates again and flags inflation above 2%",
-   "id": "2026-12-29-11"
+   "explain_en": "The summary states the exemption for actively managed bond ETFs starts on Jan. 1, 2027.",
+   "explain_zh": "摘要中說明，主動管理債券ETF 的免稅期從 2027 年 1 月 1 日開始。",
+   "news_title_en": "Legislature extends bond and bond-ETF transaction-tax exemption for 10 years",
+   "id": "2026-12-30-08"
   }
  ]
 }
