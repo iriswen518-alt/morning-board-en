@@ -1,140 +1,95 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "questions": [
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"tumbled\" mean?",
-   "options": [
-    "Stayed the same",
-    "Fell sharply",
-    "Went up sharply",
-    "Moved slowly"
-   ],
-   "answer": 1,
-   "explain_en": "\"Tumbled\" means the index fell sharply, as shown by the drop of 853.20 points.",
-   "explain_zh": "「tumbled」在此指指數大幅下跌，正如下降了 853.20 點所示。",
-   "news_title_en": "TAIEX sinks over 850 points as U.S. chip-export curbs rattle tech leaders",
-   "id": "2026-12-30-00"
-  },
-  {
-   "type": "comprehension",
-   "question": "What caused the TAIEX to drop according to the summary?",
-   "options": [
-    "A natural disaster in Taiwan",
-    "A rise in oil prices",
-    "U.S. House passing tighter chip-export controls",
-    "Taiwan's new tax law"
-   ],
-   "answer": 2,
-   "explain_en": "The summary states the drop happened after the U.S. House passed legislation tightening chip-export controls.",
-   "explain_zh": "摘要說明，指數下跌是因為美國眾議院通過了更嚴格的晶片出口管制法案。",
-   "news_title_en": "TAIEX sinks over 850 points as U.S. chip-export curbs rattle tech leaders",
-   "id": "2026-12-30-01"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the phrase \"pricing power\" mean?",
-   "options": [
-    "The power to lower prices to beat competitors",
-    "The authority to decide which customers get orders",
-    "The ability to set higher prices because of strong demand",
-    "The capacity to produce more chips quickly"
-   ],
-   "answer": 2,
-   "explain_en": "\"Pricing power\" means the company can raise prices because customers need its products.",
-   "explain_zh": "「pricing power」指的是公司因需求旺盛而能提高價格的能力。",
-   "news_title_en": "TSMC November revenue hits record NT$562 billion, up 63.5% on AI demand",
-   "id": "2026-12-30-02"
-  },
-  {
-   "type": "comprehension",
-   "question": "According to the summary, why does TSMC have no spare wafer capacity?",
-   "options": [
-    "Because AI demand has decreased sharply",
-    "Because new factories are under construction",
-    "Because equipment deliveries are still lagging demand",
-    "Because the company decided to cut production"
-   ],
-   "answer": 2,
-   "explain_en": "The summary says equipment deliveries are still lagging demand, leaving no spare capacity.",
-   "explain_zh": "摘要指出，設備交付仍落後於需求，導致沒有剩餘的晶圓產能。",
-   "news_title_en": "TSMC November revenue hits record NT$562 billion, up 63.5% on AI demand",
-   "id": "2026-12-30-03"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the word \"scrutiny\" mean?",
-   "options": [
-    "A detailed examination",
-    "A casual conversation",
-    "A quick look",
-    "A financial reward"
-   ],
-   "answer": 0,
-   "explain_en": "\"Scrutiny\" means a close and careful examination, as the commission will look closely at banks and other firms.",
-   "explain_zh": "「scrutiny」指的是仔細審查，意指主管機關會緊密檢查銀行等機構。",
-   "news_title_en": "FSC unveils 2027 financial-examination priorities, sharpening oversight",
-   "id": "2026-12-30-04"
-  },
   {
    "type": "vocab",
    "question": "In the summary, what does the word \"tilt\" mean?",
    "options": [
-    "A small change in direction or focus",
-    "A type of financial instrument",
-    "A weather phenomenon",
-    "A legal penalty"
+    "A slight preference or leaning",
+    "A physical angle of a device",
+    "A sudden drop in price",
+    "A type of financial instrument"
    ],
    "answer": 0,
-   "explain_en": "Here \"tilt\" means a slight shift in emphasis, referring to the market’s move toward AI-related stocks.",
-   "explain_zh": "這裡的「tilt」指的是輕微的偏向或傾斜，表示市場向 AI 相關股票傾斜。",
-   "news_title_en": "Growth ETFs outpace dividend funds in 2026 as AI tilt reshapes income playbook",
-   "id": "2026-12-30-05"
+   "explain_en": "Here \"tilt\" refers to the analysts' slight preference for a bullish outlook.",
+   "explain_zh": "這裡的「tilt」指的是分析師對看漲的稍微偏好。",
+   "news_title_en": "FactSet survey trims UMaterials (4749-TW) target price to NT$918",
+   "id": "2026-12-31-00"
   },
   {
    "type": "comprehension",
-   "question": "According to the summary, what was the year‑to‑date return of the Capital Taiwan Growth ETF (00981A)?",
+   "question": "What was the median 12‑month target price for UMaterials after the FactSet poll?",
    "options": [
-    "About 44%",
-    "About 20%",
-    "About 100%",
-    "About 76%"
+    "NT$1,000",
+    "NT$950",
+    "NT$595",
+    "NT$918"
    ],
    "answer": 3,
-   "explain_en": "The summary states the Growth ETF returned about 76% year‑to‑date.",
-   "explain_zh": "摘要中提到成長型 ETF 的年初至今報酬約為 76%。",
-   "news_title_en": "Growth ETFs outpace dividend funds in 2026 as AI tilt reshapes income playbook",
-   "id": "2026-12-30-06"
+   "explain_en": "The poll cut the median target from NT$950 to NT$918.",
+   "explain_zh": "調查把中位數目標價從 NT$950 降到 NT$918。",
+   "news_title_en": "FactSet survey trims UMaterials (4749-TW) target price to NT$918",
+   "id": "2026-12-31-01"
   },
   {
    "type": "vocab",
-   "question": "In the news, what does the word \"exemption\" mean?",
+   "question": "In the text, what does the word \"poach\" mean?",
    "options": [
-    "a government rule",
-    "a tax that must be paid",
-    "a permission to not pay a tax",
-    "a type of bond"
+    "Hire employees from another company",
+    "Reduce prices",
+    "Harvest crops",
+    "Steal customers from competitors"
    ],
-   "answer": 2,
-   "explain_en": "An exemption is a permission to be free from a rule, here it means not having to pay the tax.",
-   "explain_zh": "「exemption」指的是免除、免稅的意思，也就是不需要繳稅。",
-   "news_title_en": "Legislature extends bond and bond-ETF transaction-tax exemption for 10 years",
-   "id": "2026-12-30-07"
+   "answer": 3,
+   "explain_en": "Here \"poach\" means to take customers away from other platforms.",
+   "explain_zh": "在文中 \"poach\" 指的是從其他平台奪取顧客。",
+   "news_title_en": "Beijing issues 10 rules to curb China's food-delivery subsidy war",
+   "id": "2026-12-31-02"
   },
   {
    "type": "comprehension",
-   "question": "When does the tax exemption for actively managed bond ETFs begin?",
+   "question": "According to the summary, how many days in advance must subsidy plans be disclosed?",
    "options": [
-    "Jan. 1, 2028",
-    "Jan. 1, 2026",
-    "Jan. 1, 2027",
-    "Jan. 1, 2025"
+    "Three days",
+    "Ten days",
+    "Seven days",
+    "Five days"
    ],
    "answer": 2,
-   "explain_en": "The summary states the exemption for actively managed bond ETFs starts on Jan. 1, 2027.",
-   "explain_zh": "摘要中說明，主動管理債券ETF 的免稅期從 2027 年 1 月 1 日開始。",
-   "news_title_en": "Legislature extends bond and bond-ETF transaction-tax exemption for 10 years",
-   "id": "2026-12-30-08"
+   "explain_en": "The rules require subsidy plans to be disclosed seven days before they start.",
+   "explain_zh": "規則要求補貼計畫必須提前七天披露。",
+   "news_title_en": "Beijing issues 10 rules to curb China's food-delivery subsidy war",
+   "id": "2026-12-31-03"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the phrase \"post-quantum cryptography (PQC)\" mean?",
+   "options": [
+    "A new type of encryption that is safe even against future quantum computers",
+    "A software tool for creating quantum computers",
+    "A system for measuring quantum particles in finance",
+    "A method for predicting stock market trends using quantum physics"
+   ],
+   "answer": 0,
+   "explain_en": "Post-quantum cryptography refers to encryption methods designed to remain secure even when quantum computers become powerful enough to break current cryptographic algorithms.",
+   "explain_zh": "「post-quantum cryptography (PQC)」指的是即使未來量子電腦足夠強大也能保持安全的加密方法。",
+   "news_title_en": "AI-driven crypto flaws may force global banks into $25bn 'Y2K-style' upgrade",
+   "id": "2026-12-31-04"
+  },
+  {
+   "type": "comprehension",
+   "question": "According to the summary, how much money might banks worldwide spend on accelerating the switch to post-quantum cryptography?",
+   "options": [
+    "$25 billion",
+    "$100 billion",
+    "$10 billion",
+    "$50 billion"
+   ],
+   "answer": 0,
+   "explain_en": "The summary states that BCG estimates banks may spend about $25 bn on accelerating the switch to post‑quantum cryptography.",
+   "explain_zh": "摘要中提到，BCG 估計全球銀行在加速轉換至後量子加密上可能花費約 250 億美元。",
+   "news_title_en": "AI-driven crypto flaws may force global banks into $25bn 'Y2K-style' upgrade",
+   "id": "2026-12-31-05"
   }
  ]
 }
