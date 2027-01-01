@@ -1,95 +1,155 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"tilt\" mean?",
+   "question": "In the summary, what does the word \"turnover\" mean?",
    "options": [
-    "A slight preference or leaning",
-    "A physical angle of a device",
-    "A sudden drop in price",
-    "A type of financial instrument"
+    "The change in the index value",
+    "The number of new companies listed on the exchange",
+    "The profit earned by a single company",
+    "The total amount of money traded in the market that day"
    ],
-   "answer": 0,
-   "explain_en": "Here \"tilt\" refers to the analysts' slight preference for a bullish outlook.",
-   "explain_zh": "這裡的「tilt」指的是分析師對看漲的稍微偏好。",
-   "news_title_en": "FactSet survey trims UMaterials (4749-TW) target price to NT$918",
-   "id": "2026-12-31-00"
+   "answer": 3,
+   "explain_en": "Turnover refers to the total value of all shares bought and sold during the trading session.",
+   "explain_zh": "「turnover」指的是當天所有成交的總金額。",
+   "news_title_en": "Taiwan's TAIEX closes 2026 at a record 28,963.6 on the final session",
+   "id": "2027-01-01-00"
   },
   {
    "type": "comprehension",
-   "question": "What was the median 12‑month target price for UMaterials after the FactSet poll?",
+   "question": "What was the closing level of the TAIEX on the last trading day of 2026?",
    "options": [
-    "NT$1,000",
-    "NT$950",
-    "NT$595",
-    "NT$918"
+    "28,500.0 points",
+    "27,800.4 points",
+    "29,100.2 points",
+    "28,963.6 points"
    ],
    "answer": 3,
-   "explain_en": "The poll cut the median target from NT$950 to NT$918.",
-   "explain_zh": "調查把中位數目標價從 NT$950 降到 NT$918。",
-   "news_title_en": "FactSet survey trims UMaterials (4749-TW) target price to NT$918",
-   "id": "2026-12-31-01"
+   "explain_en": "The summary states the index closed at an all‑time high of 28,963.6 points.",
+   "explain_zh": "摘要中說明指數收盤於 28,963.6 點，創下歷史新高。",
+   "news_title_en": "Taiwan's TAIEX closes 2026 at a record 28,963.6 on the final session",
+   "id": "2027-01-01-01"
   },
   {
    "type": "vocab",
-   "question": "In the text, what does the word \"poach\" mean?",
+   "question": "In the summary, what does the word “compulsory” mean?",
    "options": [
-    "Hire employees from another company",
-    "Reduce prices",
-    "Harvest crops",
-    "Steal customers from competitors"
+    "optional for the driver",
+    "expensive to buy",
+    "a type of motorcycle",
+    "required by law"
    ],
    "answer": 3,
-   "explain_en": "Here \"poach\" means to take customers away from other platforms.",
-   "explain_zh": "在文中 \"poach\" 指的是從其他平台奪取顧客。",
-   "news_title_en": "Beijing issues 10 rules to curb China's food-delivery subsidy war",
-   "id": "2026-12-31-02"
+   "explain_en": "The summary says \"compulsory auto‑liability insurance,\" meaning the insurance is required by law.",
+   "explain_zh": "文中「compulsory auto‑liability insurance」指的是依法必須投保的保險。",
+   "news_title_en": "FSC rolls out New Year financial measures: moped-training insurance reward and online-policy rules",
+   "id": "2027-01-01-02"
   },
   {
    "type": "comprehension",
-   "question": "According to the summary, how many days in advance must subsidy plans be disclosed?",
+   "question": "When did the Financial Supervisory Commission start the new measures?",
    "options": [
-    "Three days",
-    "Ten days",
-    "Seven days",
-    "Five days"
+    "1 January 2027",
+    "1 January 2026",
+    "1 February 2027",
+    "1 March 2027"
+   ],
+   "answer": 0,
+   "explain_en": "The summary states the measures were launched on 1 January 2027.",
+   "explain_zh": "摘要中說明這些措施於 2027 年 1 月 1 日開始實施。",
+   "news_title_en": "FSC rolls out New Year financial measures: moped-training insurance reward and online-policy rules",
+   "id": "2027-01-01-03"
+  },
+  {
+   "type": "vocab",
+   "question": "In the text, what does the word \"exemption\" mean?",
+   "options": [
+    "A tax that must be paid",
+    "A type of investment",
+    "A penalty for not paying tax",
+    "A reduction or removal of tax liability"
+   ],
+   "answer": 3,
+   "explain_en": "An exemption means a reduction or removal of tax that would otherwise be due.",
+   "explain_zh": "「exemption」指的是減免稅款，讓本來需要繳的稅被減少或免除。",
+   "news_title_en": "Taiwan raises 2027 estate- and gift-tax exemptions, reshaping succession planning",
+   "id": "2027-01-01-04"
+  },
+  {
+   "type": "comprehension",
+   "question": "What is the new estate‑tax exemption amount for inheritance cases arising in 2027?",
+   "options": [
+    "NT$2.73 million",
+    "NT$14.92 million",
+    "NT$13.33 million",
+    "NT$2.44 million"
+   ],
+   "answer": 1,
+   "explain_en": "The summary states the exemption rises to NT$14.92 million for 2027 inheritance cases.",
+   "explain_zh": "摘要中說明，2027 年的遺產稅免稅額提升至新台幣 1,492 萬元。",
+   "news_title_en": "Taiwan raises 2027 estate- and gift-tax exemptions, reshaping succession planning",
+   "id": "2027-01-01-05"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"burden\" mean?",
+   "options": [
+    "a heavy load",
+    "a feeling of happiness",
+    "a tax amount to pay",
+    "a type of investment"
    ],
    "answer": 2,
-   "explain_en": "The rules require subsidy plans to be disclosed seven days before they start.",
-   "explain_zh": "規則要求補貼計畫必須提前七天披露。",
-   "news_title_en": "Beijing issues 10 rules to curb China's food-delivery subsidy war",
-   "id": "2026-12-31-03"
-  },
-  {
-   "type": "vocab",
-   "question": "In the summary, what does the phrase \"post-quantum cryptography (PQC)\" mean?",
-   "options": [
-    "A new type of encryption that is safe even against future quantum computers",
-    "A software tool for creating quantum computers",
-    "A system for measuring quantum particles in finance",
-    "A method for predicting stock market trends using quantum physics"
-   ],
-   "answer": 0,
-   "explain_en": "Post-quantum cryptography refers to encryption methods designed to remain secure even when quantum computers become powerful enough to break current cryptographic algorithms.",
-   "explain_zh": "「post-quantum cryptography (PQC)」指的是即使未來量子電腦足夠強大也能保持安全的加密方法。",
-   "news_title_en": "AI-driven crypto flaws may force global banks into $25bn 'Y2K-style' upgrade",
-   "id": "2026-12-31-04"
+   "explain_en": "Here \"burden\" refers to the amount of tax that people have to pay, i.e., the tax burden.",
+   "explain_zh": "此處的「burden」指的是人們需要繳納的稅金，即稅負。",
+   "news_title_en": "Income-tax allowances and basic-living expense raised for 2027",
+   "id": "2027-01-01-06"
   },
   {
    "type": "comprehension",
-   "question": "According to the summary, how much money might banks worldwide spend on accelerating the switch to post-quantum cryptography?",
+   "question": "When will the new basic living expense allowance of NT$220,000 per person take effect?",
    "options": [
-    "$25 billion",
-    "$100 billion",
-    "$10 billion",
-    "$50 billion"
+    "1 January 2026",
+    "1 January 2027",
+    "December 2027",
+    "May 2027"
    ],
-   "answer": 0,
-   "explain_en": "The summary states that BCG estimates banks may spend about $25 bn on accelerating the switch to post‑quantum cryptography.",
-   "explain_zh": "摘要中提到，BCG 估計全球銀行在加速轉換至後量子加密上可能花費約 250 億美元。",
-   "news_title_en": "AI-driven crypto flaws may force global banks into $25bn 'Y2K-style' upgrade",
-   "id": "2026-12-31-05"
+   "answer": 1,
+   "explain_en": "The summary states the nine tax changes, including the basic living expense increase, take effect on 1 January 2027.",
+   "explain_zh": "摘要中說明，包含生活費用調升在內的九項稅制變動於2027年1月1日生效。",
+   "news_title_en": "Income-tax allowances and basic-living expense raised for 2027",
+   "id": "2027-01-01-07"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"capex\" mean?",
+   "options": [
+    "Capital experience, employee training costs",
+    "Capital expenditures, money spent on long‑term assets",
+    "Capital export, goods sold abroad",
+    "Capital exception, a special tax rule"
+   ],
+   "answer": 1,
+   "explain_en": "\"Capex\" is short for capital expenditures, the money a company spends to buy or improve long‑term assets.",
+   "explain_zh": "「capex」是 capital expenditures 的縮寫，指公司用於購買或升級長期資產的支出。",
+   "news_title_en": "Forecasters lift Taiwan's 2027 growth outlook on AI-led exports",
+   "id": "2027-01-01-08"
+  },
+  {
+   "type": "comprehension",
+   "question": "What is the 2027 GDP growth estimate given by the central bank?",
+   "options": [
+    "6.04%",
+    "8.00%",
+    "7.08%",
+    "6.51%"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states the central bank lifted its 2027 forecast to 7.08%.",
+   "explain_zh": "摘要中提到央行把2027年的成長預測提升至7.08%。",
+   "news_title_en": "Forecasters lift Taiwan's 2027 growth outlook on AI-led exports",
+   "id": "2027-01-01-09"
   }
  ]
 }
