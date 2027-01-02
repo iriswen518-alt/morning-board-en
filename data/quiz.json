@@ -1,155 +1,185 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "questions": [
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"turnover\" mean?",
+   "question": "In the summary, what does the phrase \"under‑weighted assets\" mean?",
    "options": [
-    "The change in the index value",
-    "The number of new companies listed on the exchange",
-    "The profit earned by a single company",
-    "The total amount of money traded in the market that day"
+    "Assets that are physically lighter in weight",
+    "Assets that are losing value quickly",
+    "Assets that are not allowed to be bought",
+    "Assets that have a smaller proportion in a portfolio than the target allocation"
    ],
    "answer": 3,
-   "explain_en": "Turnover refers to the total value of all shares bought and sold during the trading session.",
-   "explain_zh": "「turnover」指的是當天所有成交的總金額。",
-   "news_title_en": "Taiwan's TAIEX closes 2026 at a record 28,963.6 on the final session",
-   "id": "2027-01-01-00"
+   "explain_en": "It refers to assets that currently make up less of the portfolio than the investor wants, so they should be increased.",
+   "explain_zh": "指的是這類資產在投資組合中的比例低於目標，建議增加持有。",
+   "news_title_en": "Brokerages urge diversification beyond Taiwan for a choppy 2027",
+   "id": "2027-01-02-00"
   },
   {
    "type": "comprehension",
-   "question": "What was the closing level of the TAIEX on the last trading day of 2026?",
+   "question": "According to the summary, what does Capital Securities suggest investors do with their year‑end bonuses?",
    "options": [
-    "28,500.0 points",
-    "27,800.4 points",
-    "29,100.2 points",
-    "28,963.6 points"
+    "Spend them on travel and leisure",
+    "Add them to currently under‑weighted assets using phased or dollar‑cost entry",
+    "Invest them only in Taiwanese stocks",
+    "Hold them in cash until 2028"
    ],
-   "answer": 3,
-   "explain_en": "The summary states the index closed at an all‑time high of 28,963.6 points.",
-   "explain_zh": "摘要中說明指數收盤於 28,963.6 點，創下歷史新高。",
-   "news_title_en": "Taiwan's TAIEX closes 2026 at a record 28,963.6 on the final session",
-   "id": "2027-01-01-01"
+   "answer": 1,
+   "explain_en": "The summary says investors should use bonuses to buy more of the under‑weighted assets, entering the market gradually or via dollar‑cost averaging.",
+   "explain_zh": "摘要指出，投資人應把年終獎金投入目前持有不足的資產，採取分階段或平均成本的方式進場。",
+   "news_title_en": "Brokerages urge diversification beyond Taiwan for a choppy 2027",
+   "id": "2027-01-02-01"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word “compulsory” mean?",
+   "question": "In the summary, what does the word \"utilization\" mean?",
    "options": [
-    "optional for the driver",
-    "expensive to buy",
-    "a type of motorcycle",
-    "required by law"
+    "The number of employees working at the company",
+    "The speed at which chips are designed",
+    "The percentage of chips produced that are sold",
+    "The amount of time a factory is operating at full capacity"
    ],
    "answer": 3,
-   "explain_en": "The summary says \"compulsory auto‑liability insurance,\" meaning the insurance is required by law.",
-   "explain_zh": "文中「compulsory auto‑liability insurance」指的是依法必須投保的保險。",
-   "news_title_en": "FSC rolls out New Year financial measures: moped-training insurance reward and online-policy rules",
-   "id": "2027-01-01-02"
+   "explain_en": "Here \"utilization\" refers to how much of the production capacity is being used, expressed as a percentage.",
+   "explain_zh": "此處的「utilization」指的是產能的使用率，以百分比表示。",
+   "news_title_en": "TSMC to capture nearly 90% of global foundry revenue growth in Q4 2026",
+   "id": "2027-01-02-02"
   },
   {
    "type": "comprehension",
-   "question": "When did the Financial Supervisory Commission start the new measures?",
+   "question": "According to the summary, what share of the global foundry market's Q4 2026 revenue growth is expected to come from TSMC?",
    "options": [
-    "1 January 2027",
-    "1 January 2026",
-    "1 February 2027",
-    "1 March 2027"
+    "About 50%",
+    "About 70%",
+    "About 90%",
+    "About 100%"
+   ],
+   "answer": 2,
+   "explain_en": "The summary states that roughly 90% of the added revenue will come from TSMC.",
+   "explain_zh": "摘要中說明約有 90% 的新增營收將由台積電貢獻。",
+   "news_title_en": "TSMC to capture nearly 90% of global foundry revenue growth in Q4 2026",
+   "id": "2027-01-02-03"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the word \"hardship\" mean?",
+   "options": [
+    "A digital reward",
+    "A government agency",
+    "A type of insurance policy",
+    "A difficult financial situation"
+   ],
+   "answer": 3,
+   "explain_en": "Here \"hardship\" refers to a situation where someone is facing financial difficulty, so the loan relief is meant for people in need.",
+   "explain_zh": "「hardship」在此指的是財務困難的情況，表示此貸款減免是給有需要的人。",
+   "news_title_en": "FSC rolls out New Year financial measures, from policy-loan relief to online-sales data rules",
+   "id": "2027-01-02-04"
+  },
+  {
+   "type": "comprehension",
+   "question": "Until what date can life insurers accept hardship policy‑loan relief applications?",
+   "options": [
+    "30 June 2027",
+    "31 March 2027",
+    "31 December 2027",
+    "31 March 2028"
+   ],
+   "answer": 1,
+   "explain_en": "The summary states that the applications can be submitted through 31 March, meaning the deadline is 31 March 2027.",
+   "explain_zh": "摘要中說明申請期限到 3 月 31 日，即 2027 年 3 月 31 日。",
+   "news_title_en": "FSC rolls out New Year financial measures, from policy-loan relief to online-sales data rules",
+   "id": "2027-01-02-05"
+  },
+  {
+   "type": "vocab",
+   "question": "In the summary, what does the phrase \"ex-dividend\" mean?",
+   "options": [
+    "The date when a shareholder must own the stock to receive the dividend",
+    "The date when a shareholder will receive the next dividend payment",
+    "The date when the dividend amount is announced",
+    "The date when the ETF stops trading for the day"
    ],
    "answer": 0,
-   "explain_en": "The summary states the measures were launched on 1 January 2027.",
-   "explain_zh": "摘要中說明這些措施於 2027 年 1 月 1 日開始實施。",
-   "news_title_en": "FSC rolls out New Year financial measures: moped-training insurance reward and online-policy rules",
-   "id": "2027-01-01-03"
+   "explain_en": "An ex‑dividend date is the cutoff day you must own the security before to be eligible for the dividend.",
+   "explain_zh": "除息日是指在此日期前必須持有股票或ETF，才能取得本次股息。",
+   "news_title_en": "First wave of 2027 ETF ex-dividends lands in early January",
+   "id": "2027-01-02-06"
   },
   {
-   "type": "vocab",
-   "question": "In the text, what does the word \"exemption\" mean?",
+   "type": "comprehension",
+   "question": "How many ETFs are scheduled to go ex‑dividend on 4 January?",
    "options": [
-    "A tax that must be paid",
-    "A type of investment",
-    "A penalty for not paying tax",
-    "A reduction or removal of tax liability"
+    "Four",
+    "Twenty",
+    "Seventeen",
+    "Eight"
    ],
    "answer": 3,
-   "explain_en": "An exemption means a reduction or removal of tax that would otherwise be due.",
-   "explain_zh": "「exemption」指的是減免稅款，讓本來需要繳的稅被減少或免除。",
-   "news_title_en": "Taiwan raises 2027 estate- and gift-tax exemptions, reshaping succession planning",
-   "id": "2027-01-01-04"
-  },
-  {
-   "type": "comprehension",
-   "question": "What is the new estate‑tax exemption amount for inheritance cases arising in 2027?",
-   "options": [
-    "NT$2.73 million",
-    "NT$14.92 million",
-    "NT$13.33 million",
-    "NT$2.44 million"
-   ],
-   "answer": 1,
-   "explain_en": "The summary states the exemption rises to NT$14.92 million for 2027 inheritance cases.",
-   "explain_zh": "摘要中說明，2027 年的遺產稅免稅額提升至新台幣 1,492 萬元。",
-   "news_title_en": "Taiwan raises 2027 estate- and gift-tax exemptions, reshaping succession planning",
-   "id": "2027-01-01-05"
+   "explain_en": "The summary states that eight ETFs have ex‑dividend dates on 4 January.",
+   "explain_zh": "摘要中說明有八檔ETF在1月4日除息。",
+   "news_title_en": "First wave of 2027 ETF ex-dividends lands in early January",
+   "id": "2027-01-02-07"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"burden\" mean?",
+   "question": "In the summary, what does the word \"exemption\" mean?",
    "options": [
-    "a heavy load",
-    "a feeling of happiness",
-    "a tax amount to pay",
-    "a type of investment"
+    "A type of investment account",
+    "A reduction in tax that you do not have to pay",
+    "A bonus payment from the government",
+    "A penalty for late filing"
    ],
-   "answer": 2,
-   "explain_en": "Here \"burden\" refers to the amount of tax that people have to pay, i.e., the tax burden.",
-   "explain_zh": "此處的「burden」指的是人們需要繳納的稅金，即稅負。",
-   "news_title_en": "Income-tax allowances and basic-living expense raised for 2027",
-   "id": "2027-01-01-06"
+   "answer": 1,
+   "explain_en": "An exemption is an amount of income that is not taxed, so you pay less tax.",
+   "explain_zh": "「exemption」指的是免稅額，也就是可以不被課稅的收入金額，減少應付稅額。",
+   "news_title_en": "Finance Ministry's New Year tax changes lift allowances across the board",
+   "id": "2027-01-02-08"
   },
   {
    "type": "comprehension",
-   "question": "When will the new basic living expense allowance of NT$220,000 per person take effect?",
+   "question": "What is the personal income‑tax exemption amount for people aged 70 or older starting 1 January 2027?",
    "options": [
-    "1 January 2026",
-    "1 January 2027",
-    "December 2027",
-    "May 2027"
+    "NT$220,000",
+    "NT$151,500",
+    "NT$101,000",
+    "NT$136,000"
    ],
    "answer": 1,
-   "explain_en": "The summary states the nine tax changes, including the basic living expense increase, take effect on 1 January 2027.",
-   "explain_zh": "摘要中說明，包含生活費用調升在內的九項稅制變動於2027年1月1日生效。",
-   "news_title_en": "Income-tax allowances and basic-living expense raised for 2027",
-   "id": "2027-01-01-07"
+   "explain_en": "The summary states the exemption rises to NT$151,500 for those aged 70+.",
+   "explain_zh": "摘要中說明，70歲以上的個人免稅額提升至新臺幣 151,500 元。",
+   "news_title_en": "Finance Ministry's New Year tax changes lift allowances across the board",
+   "id": "2027-01-02-09"
   },
   {
    "type": "vocab",
-   "question": "In the summary, what does the word \"capex\" mean?",
+   "question": "In the summary, what does the word \"upbeat\" mean?",
    "options": [
-    "Capital experience, employee training costs",
-    "Capital expenditures, money spent on long‑term assets",
-    "Capital export, goods sold abroad",
-    "Capital exception, a special tax rule"
+    "optimistic and positive",
+    "sad and pessimistic",
+    "confused and uncertain",
+    "neutral and indifferent"
    ],
-   "answer": 1,
-   "explain_en": "\"Capex\" is short for capital expenditures, the money a company spends to buy or improve long‑term assets.",
-   "explain_zh": "「capex」是 capital expenditures 的縮寫，指公司用於購買或升級長期資產的支出。",
-   "news_title_en": "Forecasters lift Taiwan's 2027 growth outlook on AI-led exports",
-   "id": "2027-01-01-08"
+   "answer": 0,
+   "explain_en": "\"Upbeat\" describes a hopeful or positive attitude, as the minister sounded optimistic about growth.",
+   "explain_zh": "「upbeat」表示樂觀、正面的態度，正如部長對成長前景感到有信心。",
+   "news_title_en": "Minister sees Taiwan's 2026 GDP growth topping 6%, aiming for 7%",
+   "id": "2027-01-02-10"
   },
   {
    "type": "comprehension",
-   "question": "What is the 2027 GDP growth estimate given by the central bank?",
+   "question": "According to the summary, how many consecutive months has the NDC's November monitoring indicator shown a \"red\" signal?",
    "options": [
-    "6.04%",
-    "8.00%",
-    "7.08%",
-    "6.51%"
+    "14 months",
+    "10 months",
+    "12 months",
+    "8 months"
    ],
    "answer": 2,
-   "explain_en": "The summary states the central bank lifted its 2027 forecast to 7.08%.",
-   "explain_zh": "摘要中提到央行把2027年的成長預測提升至7.08%。",
-   "news_title_en": "Forecasters lift Taiwan's 2027 growth outlook on AI-led exports",
-   "id": "2027-01-01-09"
+   "explain_en": "The text states the indicator flashed \"red\" for a 12th straight month.",
+   "explain_zh": "文中說該指標已連續第12個月顯示「紅色」信號。",
+   "news_title_en": "Minister sees Taiwan's 2026 GDP growth topping 6%, aiming for 7%",
+   "id": "2027-01-02-11"
   }
  ]
 }
